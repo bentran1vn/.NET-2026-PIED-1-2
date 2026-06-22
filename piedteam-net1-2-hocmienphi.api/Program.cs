@@ -115,6 +115,7 @@ app.Run();
             // POST /api/applyRequest/{id}/review
             // Khi duyệt đơn, thì Admin có thể chọn duyệt hoặc từ chối
             // Nếu từ chối thì phải có lý do từ chối
+            // Khi mà duyệt dơn xong, thì role của User phải được đổi thành Mentor
             // Khi duyệt đơn, thì hệ thống phải thông báo cho User về kết quả của đơn apply đó
 
 // Kĩ thuật snapshot:

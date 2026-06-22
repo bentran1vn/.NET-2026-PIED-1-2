@@ -13,4 +13,12 @@ public class Request
             // thì họ cũng phải đề cập tới
             // những Lĩnh vực mà họ có thể Mentor
     }
+    
+    public class ReviewApplyRequestRequest
+    {
+        public bool IsApproved { get; set; }
+        public string? Reason { get; set; }
+        // Nếu IsApproved = true thì Reason có thể null
+        // Nếu IsApproved = false thì Reason là bắt buộc
+    }
 }

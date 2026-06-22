@@ -1,4 +1,5 @@
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
 using piedteam_net1_2_hocmienphi.repository;
 using piedteam_net1_2_hocmienphi.repository.entity;
 using piedteam_net1_2_hocmienphi.repository.enums;
@@ -95,7 +96,12 @@ public class ApplyRequestController : ControllerBase
     [HttpGet("")]
     public IActionResult GetAllApplyRequest(
         string? searchTerm = null,
-        ApplyRequestStatus? status = null)
+        ApplyRequestStatus? status = null,
+        DateTimeOffset? fromDate = null,
+        DateTimeOffset? toDate = null,
+        Guid[]? categoryIds = null,
+        int pageIndex = 1,
+        int pageSize = 10)
     {
         var query = _dbContext.ApplyRequests
             .Where(x => x.IsDeleted == false);
@@ -113,6 +119,26 @@ public class ApplyRequestController : ControllerBase
         //x.User.FirstName.Contains(searchTerm) ||
         // x.User.LastName.Contains(searchTerm))
         // Lúc này thì nó sẽ tự động join sang table User để tìm kiếm
+        
+        //DateTimeOffset? fromDate = null,
+        // DateTimeOffset? toDate = null,
+        
+        // categoryIds: Là những CategoryId mà FE muốn tìm kiếm | muốn filter
+        // Tôi muốn tìm những lá đơn thuộc loại Category này
+        // Tìm hiểu thêm Any
+        // Ví dụ: Tôi muốn tìm những lá đơn thuộc loại Category "Kinh tế"
+            // Mentor A apply có thể loại là Kinh tế -> Lấy
+            // Mentor B apply có thể loại là Nấu ăn và Kinh tế -> Lấy
+        
+        if (categoryIds != null && categoryIds.Length > 0)
+        {
+            query = query.Where(x => 
+                x.ApplyRequestCategories
+                    .Any(apC => 
+                            categoryIds.Contains(apC.CategoryId)
+                        )
+                );
+        }
 
         if (status != null)
         {
@@ -143,26 +169,147 @@ public class ApplyRequestController : ControllerBase
                 }).ToList() 
             });
         
+        selectedQuery = selectedQuery
+            .Skip((pageIndex - 1) * pageSize)
+            .Take(pageSize);
+        
         var result = selectedQuery.ToList();
         
         return Ok(result);
     }
     
     [HttpGet("me")]
-    public IActionResult GetMyApplyRequest()
+    public IActionResult GetMyApplyRequest(Guid userId,
+        ApplyRequestStatus? status = null,
+        int pageIndex = 1,
+        int pageSize = 10)
     {
-        return Ok();
+        var query = _dbContext.ApplyRequests
+            .Where(x => x.IsDeleted == false);
+        
+        query = query.Where(x => x.UserId == userId);
+        
+        // Đó giờ chúng ta chỉ tìm kiếm điều kiện ở table hiện tại thôi
+        // x.Description.Contains(searchTerm) ||
+        // Còn 2 thằng sau thì nó update lên 1 tí:
+        //x.User.FirstName.Contains(searchTerm) ||
+        // x.User.LastName.Contains(searchTerm))
+        // Lúc này thì nó sẽ tự động join sang table User để tìm kiếm
+
+        if (status != null)
+        {
+            query = query.Where(x => x.Status == status);
+        }
+        
+        var selectedQuery = 
+            query.Select(x => 
+                new Response.GetApplyRequestResponse()
+                {
+                    Id = x.Id,
+                    Description = x.Description,
+                    CvLink = x.CvLink,
+                    Status = x.Status,
+                    RejectReason = x.RejectReason,
+                    User = new service.UserService.Response.GetUserResponse()
+                    {
+                        FirstName = x.User.FirstName,
+                        LastName = x.User.LastName,
+                        Age = x.User.Age,
+                        Email = x.User.Email
+                    },
+                    Categories = x.ApplyRequestCategories.Select(apC => 
+                        new service.CategoryService.Response.GetAllParentCategoryResponse()
+                        {
+                            Id = apC.Category.Id,
+                            Name = apC.Category.Name
+                        }).ToList() 
+                });
+        
+        selectedQuery = selectedQuery
+            .Skip((pageIndex - 1) * pageSize)
+            .Take(pageSize);
+        
+        var result = selectedQuery.ToList();
+        
+        return Ok(result);
     }
     
     [HttpGet("{id}")]
     public IActionResult GetApplyRequestDetail(Guid id)
     {
-        return Ok();
+        var query = _dbContext.ApplyRequests
+            .Where(x => x.IsDeleted == false);
+        
+        query = query.Where(x => x.Id == id);
+        
+        var selectedQuery = 
+            query.Select(x => 
+                new Response.GetApplyRequestResponse()
+                {
+                    Id = x.Id,
+                    Description = x.Description,
+                    CvLink = x.CvLink,
+                    Status = x.Status,
+                    RejectReason = x.RejectReason,
+                    User = new service.UserService.Response.GetUserResponse()
+                    {
+                        FirstName = x.User.FirstName,
+                        LastName = x.User.LastName,
+                        Age = x.User.Age,
+                        Email = x.User.Email
+                    },
+                    Categories = x.ApplyRequestCategories.Select(apC => 
+                        new service.CategoryService.Response.GetAllParentCategoryResponse()
+                        {
+                            Id = apC.Category.Id,
+                            Name = apC.Category.Name
+                        }).ToList() 
+                });
+        
+        var result = selectedQuery.FirstOrDefault();
+        
+        return Ok(result);
     }
     
     [HttpPost("{id}/review")] 
-    public IActionResult ReviewApplyRequest(Guid id)
+    public IActionResult ReviewApplyRequest(Guid id, Request.ReviewApplyRequestRequest requestBody)
     {
+        var query = _dbContext.ApplyRequests
+            .Where(x => x.IsDeleted == false);
+        
+        query = query.Where(x => x.Id == id);
+        
+        query = query
+            .Include(x => x.User);
+        
+        var applyRequest = query.FirstOrDefault();
+        
+        if(applyRequest == null)
+        {
+            return NotFound();
+        }
+
+        if (requestBody.IsApproved)
+        {
+            applyRequest.Status = ApplyRequestStatus.Approved;
+            applyRequest.User.Role = "Mentor";
+            // Nãy anh lừa em, ở trong Select x.User 1 cái là ngon ơ luôn, tự join luôn
+                // tại sao ở đây api call 1 cái lại bị null
+            // Auto Join nó chỉ hoạt động khi mình sử dụng Select thôi
+            // Còn ở đây nếu mà muốn chấm ra User xài ngon ơ á thì mình phải sử dụng
+                // Include để join thủ công
+                
+            // Viết tiếp đoạn này, tạo mới entity Mentor và Category cho mentor đó
+        }
+        else
+        {
+            applyRequest.Status = ApplyRequestStatus.Rejected;
+            applyRequest.RejectReason = requestBody.Reason;
+        }
+        
+        _dbContext.ApplyRequests.Update(applyRequest);
+        _dbContext.SaveChanges();
+        
         return Ok();
     }
 }
