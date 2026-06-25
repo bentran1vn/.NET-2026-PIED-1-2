@@ -278,9 +278,10 @@ public class ApplyRequestController : ControllerBase
             .Where(x => x.IsDeleted == false);
         
         query = query.Where(x => x.Id == id);
-        
+
         query = query
-            .Include(x => x.User);
+            .Include(x => x.User)
+            .Include(x => x.ApplyRequestCategories);
         
         var applyRequest = query.FirstOrDefault();
         
@@ -300,6 +301,25 @@ public class ApplyRequestController : ControllerBase
                 // Include để join thủ công
                 
             // Viết tiếp đoạn này, tạo mới entity Mentor và Category cho mentor đó
+            var mentor = new Mentor()
+            {
+                Id = Guid.NewGuid(),
+                UserId = applyRequest.UserId,
+            };
+            
+            _dbContext.Mentors.Add(mentor);
+            _dbContext.SaveChanges();
+
+            var mentorCategories = applyRequest.ApplyRequestCategories
+                .Select(x => new MentorCategory()
+                {
+                    Id = Guid.NewGuid(),
+                    MentorId = mentor.Id,
+                    CategoryId = x.CategoryId
+                });
+            
+            _dbContext.MentorCategories.AddRange(mentorCategories);
+            _dbContext.SaveChanges();
         }
         else
         {
