@@ -120,7 +120,7 @@ public class UserController : ControllerBase
         return Ok(result);
     }
     
-    [HttpPost("")] // Body: Dữ liệu sẽ được truyền qua body, nên không cần phải đặt tham số trong URL
+    [HttpPost("register")] // Body: Dữ liệu sẽ được truyền qua body, nên không cần phải đặt tham số trong URL
     public IActionResult CreateUser(Request.CreateUserRequest requestBody)
     //Request.CreateUserRequest request
     {
@@ -271,11 +271,18 @@ public class UserController : ControllerBase
             new Claim(ClaimTypes.Role, user.Role),
             // Quan trọng: Claim này (new Claim(ClaimTypes.Role, user.Role),)
             // sẽ giúp mình phân quyền,
-            new Claim("UserId", user.Id.ToString()),
-            new Claim("Role", user.Role),
+            new Claim("email", user.Email),
+            new Claim("userId", user.Id.ToString()),
+            new Claim("role", user.Role),
         };
         
         var token = JwtService.GenerateToken(claims, _jwtOptions);
+        
+        // Phần này chỉ là phần cách mà server tạo ra 1 cái Token
+        // Nhưng mà, ... Chưa đủ
+        
+        // Chúng ta còn phải cấu hình cách mà server xử lí 1 cái Token
+        // Liệu rằng Token này có thực sự là của mình hay không
         
         return Ok(token);
     }

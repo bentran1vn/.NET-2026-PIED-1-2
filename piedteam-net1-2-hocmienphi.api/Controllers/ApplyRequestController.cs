@@ -1,5 +1,7 @@
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
+using piedteam_net1_2_hocmienphi.api.Extensions;
 using piedteam_net1_2_hocmienphi.repository;
 using piedteam_net1_2_hocmienphi.repository.entity;
 using piedteam_net1_2_hocmienphi.repository.enums;
@@ -93,6 +95,9 @@ public class ApplyRequestController : ControllerBase
         return Ok();
     }
     
+    // Tôi sẽ Apply Authorization theo policy
+        // (quy tắc, tiêu chuẩn, luật lệ) tên là AdminPolicy
+    [Authorize(Policy = JwtExtensions.AdminPolicy)]
     [HttpGet("")]
     public IActionResult GetAllApplyRequest(
         string? searchTerm = null,
@@ -178,12 +183,29 @@ public class ApplyRequestController : ControllerBase
         return Ok(result);
     }
     
+    // Lấy ra những đơn apply của tôi !
+    // Khi mà đã Authenticate và Authorize thì có nghĩ là gì ?
+        // bạn chính là user trong hệ thống của chúng tôi
+        // và bạn có quyền hạn truy cập các api mà chúng tôi cho phép
+        // Vì hệ thống đã biết chúng ta là ai rồi thế nên chúng ta có thể lược bỏ
+        // và không cần truyền những field không cần thiết ví dụ: Guid userId,
+        // Vậy thì hệ thống biết người là ai, userId, email, firstName, lastName
+            // bằng cách nào ?
+        // Hệ thống sẽ biết được, tại vì chúng ta đã ghi những thông tin đó
+            // vào Payload mà (Xem lại ở phần Login)
+    [Authorize(Policy = JwtExtensions.MentorPolicy)]
     [HttpGet("me")]
-    public IActionResult GetMyApplyRequest(Guid userId,
+    public IActionResult GetMyApplyRequest(
         ApplyRequestStatus? status = null,
         int pageIndex = 1,
         int pageSize = 10)
     {
+        var userIdString = HttpContext.User.Claims.FirstOrDefault(
+            x => x.Type.Equals("userId")
+        )!.Value;
+
+        var userId = Guid.Parse(userIdString);
+        
         var query = _dbContext.ApplyRequests
             .Where(x => x.IsDeleted == false);
         

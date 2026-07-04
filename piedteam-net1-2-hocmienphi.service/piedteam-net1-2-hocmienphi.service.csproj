@@ -11,4 +11,8 @@
       <ProjectReference Include="..\piedteam-net1-2-hocmienphi.repository\piedteam-net1-2-hocmienphi.repository.csproj" />
     </ItemGroup>
 
+    <ItemGroup>
+      <PackageReference Include="System.IdentityModel.Tokens.Jwt" Version="8.19.1" />
+    </ItemGroup>
+
 </Project>

@@ -1,4 +1,5 @@
 using Microsoft.EntityFrameworkCore;
+using piedteam_net1_2_hocmienphi.api.Extensions;
 using piedteam_net1_2_hocmienphi.repository;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -16,15 +17,22 @@ builder.Services.AddDbContext<AppDbContext>(
     )
 );
 
+builder.Services.AddJwtServices(builder.Configuration);
+builder.Services.AddSwaggerServices();
+
+// Từ dòng app này trở lên trên, khai báo những đồ chơi mà mình xài, không cần quan tâm thứ tự
 var app = builder.Build();
+// Từ dòng app này trở xuống, apply những đồ chơi vào sever, quan trọng thứ tự apply
 
 // Configure the HTTP request pipeline.
 if (app.Environment.IsDevelopment())
 {
-    app.UseSwagger();
-    app.UseSwaggerUI();
+    // app.UseSwagger();
+    // app.UseSwaggerUI();
+    app.UseSwaggerApi();
 }
 
+app.UseAuthentication();
 app.UseAuthorization();
 
 app.MapControllers();
