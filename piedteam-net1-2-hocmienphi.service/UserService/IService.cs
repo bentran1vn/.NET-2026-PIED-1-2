@@ -1,0 +1,8 @@
+namespace piedteam_net1_2_hocmienphi.service.UserService;
+
+public interface IService
+{ 
+    public Task<List<Response.GetUserResponse>> GetAllUser(string? searchTerm, int pageIndex, int pageSize);
+
+    public Task<string> CreateUser(Request.CreateUserRequest requestBody);
+}

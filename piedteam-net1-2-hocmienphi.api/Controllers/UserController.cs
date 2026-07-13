@@ -14,11 +14,31 @@ namespace piedteam_net1_2_hocmienphi.api.Controllers;
 public class UserController : ControllerBase
 {
     private readonly AppDbContext _dbContext;
+
+    private readonly IService _userService;
+    /*
+     * DI - Dependency Injection
+     * Nó là 1 tự khoá - lí thuyết rất quan trọng, sương sống của .NET.
+     * Các thư viện đều sử dụng DI. Không biết DI thì không code được.
+     * Lí thuyết sâu xa thì rất là nhiều, nhưng sử dụng thì chỉ có vài dòng.
+     * Lấy ví dụ:
+     * + private readonly AppDbContext _dbContext; (Khai báo sử dụng)
+     * + public UserController(AppDbContext dbContext, IConfiguration configuration) (Tiêm vào)
+       {
+           _dbContext = dbContext;
+           configuration.GetSection(nameof(JwtOptions)).Bind(_jwtOptions);
+       }
+       Giải thích DI bằng từ từ.
+     */
     private readonly JwtOptions _jwtOptions = new();
 
-    public UserController(AppDbContext dbContext, IConfiguration configuration)
+    public UserController(
+        AppDbContext dbContext,
+        IConfiguration configuration,
+        IService userService)
     {
         _dbContext = dbContext;
+        _userService = userService;
         configuration.GetSection(nameof(JwtOptions)).Bind(_jwtOptions);
     }
 
@@ -183,40 +203,8 @@ public class UserController : ControllerBase
          * Xài WhenAny khi mình muốn kiểm tra Service nào nhanh nhất
          *   + Thông thường sẽ được xài trong Load Balancer. 1 trong hệ thống lớn thì sẽ có nhiều service.
          *   + 1 Request sẽ được call tới 3 Service cùng 1 lúc, luôn luôn đảm bảo có sẽ có 1 thằng trả ra kết quả
-         */ 
-        
-        var query = _dbContext.Users.Where(x => x.IsDeleted == false);
-
-        if (!string.IsNullOrEmpty(searchTerm))
-        {
-            var sanitizerText = searchTerm.Trim().ToLower();
-            
-            query = query
-                .Where(x => 
-                    x.FirstName.ToLower().Contains(sanitizerText) ||
-                    x.LastName.ToLower().Contains(sanitizerText) ||
-                    x.Email.ToLower().Contains(sanitizerText)
-                );
-            
-            // FirstName: Tan, SearchTerm: an -> Tan.Contains(an) -> True
-        }
-        
-        query = query.OrderBy(x => x.Email);
-
-        var selectedQuery = query.Select(x => new Response.GetUserResponse()
-        {
-            FirstName = x.FirstName,
-            LastName = x.LastName,
-            Age = x.Age,
-            Email = x.Email
-        });
-        
-        selectedQuery = selectedQuery
-            .Skip((pageIndex - 1) * pageSize)
-            .Take(pageSize);
-        
-        var result = await selectedQuery.ToListAsync();
-        
+         */
+        var result = await _userService.GetAllUser(searchTerm, pageIndex, pageSize);
         // Lấy tất cả User trong database
         return Ok(result);
     }
@@ -225,22 +213,8 @@ public class UserController : ControllerBase
     public async Task<IActionResult> CreateUser(Request.CreateUserRequest requestBody)
     //Request.CreateUserRequest request
     {
-        var newUser = new User()
-        {
-            Id = Guid.NewGuid(),
-            FirstName = requestBody.FirstName,
-            LastName = requestBody.LastName,
-            Age = "",
-            Email = requestBody.Email,
-            Password = requestBody.Password,
-            Phone = "",
-            Role = "Student"
-        };
-        
-        _dbContext.Users.Add(newUser);
-
-        await _dbContext.SaveChangesAsync();
-        return Ok("Add User thành công");
+        var result = await _userService.CreateUser(requestBody);
+        return Ok(result);
     }
     
     [HttpGet("{id}")] // Route Param: Id sẽ thay đổi khi FE truyền vào
@@ -401,3 +375,21 @@ public class UserController : ControllerBase
 // Get User By Id
 // Update User
 // Delete User
+
+public class Student
+{
+    public string Name; // Repository
+    
+    public Student(string name)
+    //Constructor Injection
+    {
+        this.Name = name;
+    }
+    public void SetName(string name)
+    // Setter Injection
+    {
+        this.Name = name;
+    }
+
+    
+}
