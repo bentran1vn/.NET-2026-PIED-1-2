@@ -1,7 +1,9 @@
 using Microsoft.EntityFrameworkCore;
 using piedteam_net1_2_hocmienphi.api.Extensions;
 using piedteam_net1_2_hocmienphi.repository;
-using piedteam_net1_2_hocmienphi.service.UserService;
+
+using UserService = piedteam_net1_2_hocmienphi.service.UserService;
+using MailService = piedteam_net1_2_hocmienphi.service.Utils.Mail;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -21,7 +23,8 @@ builder.Services.AddDbContext<AppDbContext>(
 builder.Services.AddJwtServices(builder.Configuration);
 builder.Services.AddSwaggerServices();
 
-builder.Services.AddScoped<IService, Service>();
+builder.Services.AddScoped<UserService.IService, UserService.Service>();
+builder.Services.AddScoped<MailService.IService, MailService.Service>();
 
 // Từ dòng app này trở lên trên, khai báo những đồ chơi mà mình xài, không cần quan tâm thứ tự
 var app = builder.Build();

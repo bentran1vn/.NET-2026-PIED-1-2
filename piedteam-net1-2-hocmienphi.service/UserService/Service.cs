@@ -2,15 +2,19 @@ using Microsoft.EntityFrameworkCore;
 using piedteam_net1_2_hocmienphi.repository;
 using piedteam_net1_2_hocmienphi.repository.entity;
 
+using MailService = piedteam_net1_2_hocmienphi.service.Utils.Mail;
+
 namespace piedteam_net1_2_hocmienphi.service.UserService;
 
 public class Service : IService
 {
     private readonly AppDbContext _dbContext;
+    private readonly MailService.IService _mailService;
 
-    public Service(AppDbContext dbContext)
+    public Service(AppDbContext dbContext, MailService.IService mailService)
     {
         _dbContext = dbContext;
+        _mailService = mailService;
     }
 
     public async Task<List<Response.GetUserResponse>> GetAllUser(string? searchTerm, int pageIndex, int pageSize)
@@ -67,6 +71,15 @@ public class Service : IService
         _dbContext.Users.Add(newUser);
 
         await _dbContext.SaveChangesAsync();
+
+        var mailContent = new MailService.MailContent()
+        {
+            Body = MailService.MailTemplates.GetHelloMailTemplate(newUser.FirstName + " " + newUser.LastName),
+            To = newUser.Email,
+            Subject = "Welcome to Hoc Mien Phi System"
+        };
+
+        await _mailService.SendMail(mailContent);
 
         return "Add User thành công";
     }
