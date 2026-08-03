@@ -285,6 +285,7 @@ public class UserController : ControllerBase
     [HttpPost("Login")]
     public IActionResult Login(string email, string password)
     {
+        throw new Exception("hi");
         /*
          * // Lấy tất cả User trong database
            // Theo ae tại sao phải Login

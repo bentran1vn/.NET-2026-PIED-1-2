@@ -1,5 +1,6 @@
 using Microsoft.EntityFrameworkCore;
 using piedteam_net1_2_hocmienphi.api.Extensions;
+using piedteam_net1_2_hocmienphi.api.Middlewares;
 using piedteam_net1_2_hocmienphi.repository;
 
 using UserService = piedteam_net1_2_hocmienphi.service.UserService;
@@ -26,9 +27,15 @@ builder.Services.AddSwaggerServices();
 builder.Services.AddScoped<UserService.IService, UserService.Service>();
 builder.Services.AddScoped<MailService.IService, MailService.Service>();
 
+builder.Services.AddTransient<GlobalExceptionHandlerMiddleware>();
+
 // Từ dòng app này trở lên trên, khai báo những đồ chơi mà mình xài, không cần quan tâm thứ tự
 var app = builder.Build();
 // Từ dòng app này trở xuống, apply những đồ chơi vào sever, quan trọng thứ tự apply
+
+app.UseMiddleware<GlobalExceptionHandlerMiddleware>();
+// Phải đặt ở bên dưới app
+// Để mọi request đều phải đi qua nó, có trường nào quăng lỗi còn xử lí nhanh luôn
 
 // Configure the HTTP request pipeline.
 if (app.Environment.IsDevelopment())
@@ -42,6 +49,9 @@ app.UseAuthentication();
 app.UseAuthorization();
 
 app.MapControllers();
+// Phải đặt phía sau Authen Author, vì xác thực phần quyền rồi,
+// tui mới cho vô Controller chứ
+
 
 app.Run();
 

@@ -56,6 +56,10 @@ public class Service : IService
 
     public async Task<string> CreateUser(Request.CreateUserRequest requestBody)
     {
+        var existUser = await _dbContext.Users.AnyAsync(x => x.Email == requestBody.Email);
+
+        if (existUser) throw new Exception("User Exist");
+        
         var newUser = new User()
         {
             Id = Guid.NewGuid(),
