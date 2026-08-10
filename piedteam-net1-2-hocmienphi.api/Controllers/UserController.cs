@@ -3,6 +3,7 @@ using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using piedteam_net1_2_hocmienphi.repository;
 using piedteam_net1_2_hocmienphi.repository.entity;
+using piedteam_net1_2_hocmienphi.service.Models;
 using piedteam_net1_2_hocmienphi.service.UserService;
 using piedteam_net1_2_hocmienphi.service.Utils.JwtService;
 
@@ -263,84 +264,10 @@ public class UserController : ControllerBase
     }
     
     [HttpPost("Login")]
-    public IActionResult Login(string email, string password)
+    public async Task <IActionResult> Login(string email, string password)
     {
-        throw new Exception("hi");
-        /*
-         * // Lấy tất cả User trong database
-           // Theo ae tại sao phải Login
-           // Giới hạn quyền hạn được gọi đến các resource
-           // Ví dụ: Bạn phải là User (Đã đăng kí hệ thông) thì bạn mới được mua hàng
-           
-           // Authentication và Authorization
-           
-           // Authen: Bạn có được quyền vào hệ thống của tôi không
-           // Author: Sau khi vào hệ thống của tôi rồi, thì bạn có quyền gì
-               // Admin thì có quyền tạo
-               // Mentor thì có quyền tạo lịch rảnh
-               
-           // Vậy thì thông thường, chúng ta thường dùng kĩ thuật gì để xác thực và phân quyền
-           // Thông thường mình hay sử dụng JWT để xác thực và phân quyền
-           
-           // JWT là gì: Json Web Token: Là 1 chuỗi token được mã hoá,
-               // truyền giữa Client (Frontend) và Server (Backend)
-               // để xác thực và phân quyền cho người dùng
-           
-           // JWT thường gồm 3 phần
-           // Header: Chứa thông tin về thuật toán mã hoá và loại token
-           // Payload: Chứa thông tin về người dùng và các quyền hạn của người dùng
-           // Signature: Chứa chữ ký số để xác thực token (sign(header+payload, secret))
-         */
-        
-        /*
-         * // Đầu tiên tìm kiếm cái tài khoản với email đó, có tồn tại hay không
-           // Nếu mà có, thì mình mới tình tiếp được
-               // TIếp tục so sánh với password người dùng nhập vào, với password có trong database
-                   // Nếu mà trùng, ok bạn chính là chủ nhân của tài khoản, tôi sẽ trả ra Jwt token cho bạn
-                       // để xác thực và phần quyền
-                   // Nếu mà không trùng, mày không phải chủ nhân của tài khoản, cút
-           // Nếu mà không tồn tại email thì cút    
-         */
-        
-        var query = _dbContext.Users.Where(x => x.IsDeleted == false);
-        
-        query = query.Where(x => x.Email == email);
-
-        var user = query.FirstOrDefault();
-        
-        if(user == null)
-        {
-            return BadRequest("Email không tồn tại");
-        }
-        
-        if(user.Password != password)
-        {
-            return BadRequest("Password không đúng");
-        }
-        
-        // Claims đại diện cho các thông tin nằm trong payload của Jwt
-        var claims = new List<Claim>
-        {
-            new Claim(ClaimTypes.NameIdentifier, user.Id.ToString()),
-            new Claim(ClaimTypes.Name, user.FirstName + " " + user.LastName),
-            new Claim(ClaimTypes.Email, user.Email),
-            new Claim(ClaimTypes.Role, user.Role),
-            // Quan trọng: Claim này (new Claim(ClaimTypes.Role, user.Role),)
-            // sẽ giúp mình phân quyền,
-            new Claim("email", user.Email),
-            new Claim("userId", user.Id.ToString()),
-            new Claim("role", user.Role),
-        };
-        
-        var token = JwtService.GenerateToken(claims, _jwtOptions);
-        
-        // Phần này chỉ là phần cách mà server tạo ra 1 cái Token
-        // Nhưng mà, ... Chưa đủ
-        
-        // Chúng ta còn phải cấu hình cách mà server xử lí 1 cái Token
-        // Liệu rằng Token này có thực sự là của mình hay không
-        
-        return Ok(token);
+        var result = await _userService.Login(email, password);
+        return Ok(ResponseBuilder.SuccessResponse(result, "Login Successfully", HttpContext.TraceIdentifier));
     }
     
     [HttpPost("ForgotPassword")]

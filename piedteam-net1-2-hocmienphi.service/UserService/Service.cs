@@ -1,7 +1,10 @@
+using System.Security.Claims;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.Extensions.Configuration;
+using Org.BouncyCastle.Security;
 using piedteam_net1_2_hocmienphi.repository;
 using piedteam_net1_2_hocmienphi.repository.entity;
-
+using piedteam_net1_2_hocmienphi.service.Utils.JwtService;
 using MailService = piedteam_net1_2_hocmienphi.service.Utils.Mail;
 using MediaService = piedteam_net1_2_hocmienphi.service.Utils.MediaService;
 
@@ -12,12 +15,15 @@ public class Service : IService
     private readonly AppDbContext _dbContext;
     private readonly MailService.IService _mailService;
     private readonly MediaService.IService _mediaService;
+    private readonly JwtOptions _jwtOptions = new();
+    
 
-    public Service(AppDbContext dbContext, MailService.IService mailService, MediaService.IService mediaService)
+    public Service(AppDbContext dbContext, MailService.IService mailService, MediaService.IService mediaService, IConfiguration configuration)
     {
         _dbContext = dbContext;
         _mailService = mailService;
         _mediaService = mediaService;
+        configuration.GetSection(nameof(JwtOptions)).Bind(_jwtOptions);
     }
 
     public async Task<List<Response.GetUserResponse>> GetAllUser(string? searchTerm, int pageIndex, int pageSize)
@@ -100,26 +106,63 @@ public class Service : IService
         
         var user = query.FirstOrDefault();
 
-        if (user != null)
-        {
-            // _dbContext.Categories.Remove(category);
-            // _dbContext.SaveChanges();
-            user.FirstName = requestBody.FirstName;
-            user.LastName = requestBody.LastName;
-            user.Age = requestBody.Age;
-            user.Email = requestBody.Email;
-            user.Phone = requestBody.Phone;
-            user.Password = requestBody.Password;
+        if (user == null) throw new KeyNotFoundException("User not found");
+        
+        // _dbContext.Categories.Remove(category);
+        // _dbContext.SaveChanges();
+        user.FirstName = requestBody.FirstName;
+        user.LastName = requestBody.LastName;
+        user.Age = requestBody.Age;
+        user.Email = requestBody.Email;
+        user.Phone = requestBody.Phone;
+        user.Password = requestBody.Password;
 
-            if (requestBody.Avatar != null)
-            {
-                var avatarUrl= await _mediaService.UploadImageAsync(requestBody.Avatar);
-                user.Avatar = avatarUrl;
-            }
-            
-            _dbContext.Users.Update(user);
-            await _dbContext.SaveChangesAsync();
+        if (requestBody.Avatar != null)
+        {
+            var avatarUrl= await _mediaService.UploadImageAsync(requestBody.Avatar);
+            user.Avatar = avatarUrl;
         }
+            
+        _dbContext.Users.Update(user);
+        await _dbContext.SaveChangesAsync();
+        
         return "Đây là User có id là " + id;
+    }
+    
+    public async Task<string> Login(string email, string password)
+    {
+        var query = _dbContext.Users.Where(x => x.IsDeleted == false);
+        
+        query = query.Where(x => x.Email == email);
+
+        var user = await query.FirstOrDefaultAsync();
+        
+        if(user == null)
+        {
+            throw new KeyNotFoundException("User not found");
+        }
+        
+        if(user.Password != password)
+        {
+            throw new UnauthorizedAccessException("UnAuthorize !");
+        }
+        
+        // Claims đại diện cho các thông tin nằm trong payload của Jwt
+        var claims = new List<Claim>
+        {
+            new Claim(ClaimTypes.NameIdentifier, user.Id.ToString()),
+            new Claim(ClaimTypes.Name, user.FirstName + " " + user.LastName),
+            new Claim(ClaimTypes.Email, user.Email),
+            new Claim(ClaimTypes.Role, user.Role),
+            // Quan trọng: Claim này (new Claim(ClaimTypes.Role, user.Role),)
+            // sẽ giúp mình phân quyền,
+            new Claim("email", user.Email),
+            new Claim("userId", user.Id.ToString()),
+            new Claim("role", user.Role),
+        };
+        
+        var token = JwtService.GenerateToken(claims, _jwtOptions);
+        
+        return token;
     }
 }

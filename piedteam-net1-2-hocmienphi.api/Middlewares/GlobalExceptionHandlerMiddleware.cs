@@ -1,3 +1,5 @@
+using piedteam_net1_2_hocmienphi.service.Models;
+
 namespace piedteam_net1_2_hocmienphi.api.Middlewares;
 
 public class GlobalExceptionHandlerMiddleware : IMiddleware
@@ -24,8 +26,50 @@ public class GlobalExceptionHandlerMiddleware : IMiddleware
         }
         catch (Exception ex)
         {
-            Console.WriteLine("Loi tu middleware");
-            Console.WriteLine(ex.Message);
+            var statusCode = MapStatusCode(ex);
+            var errorMessage = GetErrorMessage(ex, statusCode);
+            var detailError = BuildErrorDetail(ex);
+            
+            // HttpContext context. Context này đại diện cho request và response,
+            // nếu muốn độ lại status code của response thì tương tác với Context
+
+            context.Response.StatusCode = statusCode;
+            context.Response.ContentType = "application/json";
+
+            var response = ResponseBuilder.ErrorResponse(detailError, errorMessage, context.TraceIdentifier);
+
+            await context.Response.WriteAsJsonAsync(response);
         }
+    }
+    
+    // Co duoc Exception, thi minh can 2 thu de tra ra.
+        // Code: 400,422,500
+        // Message cua Exception
+
+    private static int MapStatusCode(Exception ex)
+    {
+        return ex switch
+        {
+            ArgumentException => StatusCodes.Status400BadRequest,
+            UnauthorizedAccessException => StatusCodes.Status401Unauthorized,
+            KeyNotFoundException => StatusCodes.Status404NotFound,
+            _ => StatusCodes.Status500InternalServerError
+        };
+    }
+    
+    private static string GetErrorMessage(Exception ex, int statusCode)
+    {
+        return statusCode >= 500 ? "Unexpected error occurred" : ex.Message;
+    }
+
+    private static object? BuildErrorDetail(Exception ex)
+    {
+        return new
+        {
+            detail = ex.Message,
+            exceptionType = ex.GetType().FullName,
+            innerDetail = ex.InnerException?.Message,
+            rootCauseDetail = ex.GetBaseException().Message
+        };
     }
 }

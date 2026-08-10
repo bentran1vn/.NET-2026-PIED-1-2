@@ -7,6 +7,7 @@ public interface IService
     public Task<string> CreateUser(Request.CreateUserRequest requestBody);
 
     public Task<string> UpdateUserById(Guid id, Request.UpdateUserRequest requestBody);
-    
-    
+
+    public Task<string> Login(string email, string password);
+
 }
