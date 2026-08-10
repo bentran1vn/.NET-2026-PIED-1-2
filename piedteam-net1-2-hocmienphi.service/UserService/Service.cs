@@ -3,6 +3,7 @@ using piedteam_net1_2_hocmienphi.repository;
 using piedteam_net1_2_hocmienphi.repository.entity;
 
 using MailService = piedteam_net1_2_hocmienphi.service.Utils.Mail;
+using MediaService = piedteam_net1_2_hocmienphi.service.Utils.MediaService;
 
 namespace piedteam_net1_2_hocmienphi.service.UserService;
 
@@ -10,11 +11,13 @@ public class Service : IService
 {
     private readonly AppDbContext _dbContext;
     private readonly MailService.IService _mailService;
+    private readonly MediaService.IService _mediaService;
 
-    public Service(AppDbContext dbContext, MailService.IService mailService)
+    public Service(AppDbContext dbContext, MailService.IService mailService, MediaService.IService mediaService)
     {
         _dbContext = dbContext;
         _mailService = mailService;
+        _mediaService = mediaService;
     }
 
     public async Task<List<Response.GetUserResponse>> GetAllUser(string? searchTerm, int pageIndex, int pageSize)
@@ -86,5 +89,37 @@ public class Service : IService
         await _mailService.SendMail(mailContent);
 
         return "Add User thành công";
+    }
+    
+    public async Task<string> UpdateUserById(Guid id, Request.UpdateUserRequest requestBody)
+    {
+        var query = _dbContext.Users
+            .Where(x => x.IsDeleted == false);
+        
+        query = query.Where(x => x.Id == id);
+        
+        var user = query.FirstOrDefault();
+
+        if (user != null)
+        {
+            // _dbContext.Categories.Remove(category);
+            // _dbContext.SaveChanges();
+            user.FirstName = requestBody.FirstName;
+            user.LastName = requestBody.LastName;
+            user.Age = requestBody.Age;
+            user.Email = requestBody.Email;
+            user.Phone = requestBody.Phone;
+            user.Password = requestBody.Password;
+
+            if (requestBody.Avatar != null)
+            {
+                var avatarUrl= await _mediaService.UploadImageAsync(requestBody.Avatar);
+                user.Avatar = avatarUrl;
+            }
+            
+            _dbContext.Users.Update(user);
+            await _dbContext.SaveChangesAsync();
+        }
+        return "Đây là User có id là " + id;
     }
 }

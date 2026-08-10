@@ -258,28 +258,8 @@ public class UserController : ControllerBase
     [HttpPut("{id}")]
     public async Task<IActionResult> UpdateUserById(Guid id, Request.UpdateUserRequest requestBody)
     {
-        var query = _dbContext.Users
-            .Where(x => x.IsDeleted == false);
-        
-        query = query.Where(x => x.Id == id);
-        
-        var user = query.FirstOrDefault();
-
-        if (user != null)
-        {
-            // _dbContext.Categories.Remove(category);
-            // _dbContext.SaveChanges();
-            user.FirstName = requestBody.FirstName;
-            user.LastName = requestBody.LastName;
-            user.Age = requestBody.Age;
-            user.Email = requestBody.Email;
-            user.Phone = requestBody.Phone;
-            user.Password = requestBody.Password;
-            
-            _dbContext.Users.Update(user);
-            await _dbContext.SaveChangesAsync();
-        }
-        return Ok("Đây là User có id là " + id);
+        var result = await _userService.UpdateUserById(id, requestBody);
+        return Ok(result);
     }
     
     [HttpPost("Login")]

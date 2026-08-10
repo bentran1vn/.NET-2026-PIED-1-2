@@ -5,13 +5,14 @@ using piedteam_net1_2_hocmienphi.repository;
 
 using UserService = piedteam_net1_2_hocmienphi.service.UserService;
 using MailService = piedteam_net1_2_hocmienphi.service.Utils.Mail;
+using MediaService = piedteam_net1_2_hocmienphi.service.Utils.MediaService;
+using CloudinaryService = piedteam_net1_2_hocmienphi.service.Utils.CloudinaryService;
 
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 
 builder.Services.AddControllers();
-// Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
@@ -26,6 +27,7 @@ builder.Services.AddSwaggerServices();
 
 builder.Services.AddScoped<UserService.IService, UserService.Service>();
 builder.Services.AddScoped<MailService.IService, MailService.Service>();
+builder.Services.AddScoped<MediaService.IService, CloudinaryService.Service>();
 
 builder.Services.AddTransient<GlobalExceptionHandlerMiddleware>();
 
