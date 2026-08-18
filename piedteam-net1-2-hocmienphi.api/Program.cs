@@ -2,7 +2,8 @@ using Microsoft.EntityFrameworkCore;
 using piedteam_net1_2_hocmienphi.api.Extensions;
 using piedteam_net1_2_hocmienphi.api.Middlewares;
 using piedteam_net1_2_hocmienphi.repository;
-
+using piedteam_net1_2_hocmienphi.service.Utils.BackgroundJob;
+using Quartz;
 using UserService = piedteam_net1_2_hocmienphi.service.UserService;
 using MailService = piedteam_net1_2_hocmienphi.service.Utils.Mail;
 using MediaService = piedteam_net1_2_hocmienphi.service.Utils.MediaService;
@@ -30,6 +31,32 @@ builder.Services.AddScoped<MailService.IService, MailService.Service>();
 builder.Services.AddScoped<MediaService.IService, CloudinaryService.Service>();
 
 builder.Services.AddTransient<GlobalExceptionHandlerMiddleware>();
+
+builder.Services.AddQuartz(options =>
+{
+    var sendAdvertisingJobKey = new JobKey(nameof(SendAdvertisingJob));
+    var triggerName = sendAdvertisingJobKey + "-trigger";
+
+    options
+        .AddJob<SendAdvertisingJob>(sendAdvertisingJobKey)
+        .AddTrigger(trigger => 
+            trigger
+                .ForJob(sendAdvertisingJobKey)
+                .WithIdentity(triggerName)
+                .WithCronSchedule("0 47 22 * * ?", cronBuilder => 
+                    cronBuilder.InTimeZone(TimeZoneUtils.GetVietnamTimeZone())   
+                )
+                // 7h sang moi ngay theo gio server
+                // Giay | Phut | Gio | Ngay | Thang | Ngay trong tuan
+                // Value: Số, *(Mọi ngày, mọi tháng, lặp lại), ?
+        );
+});
+
+builder.Services.AddQuartzHostedService(opts =>
+{
+    opts.WaitForJobsToComplete = true;
+    // Chay xong job thi moi duoc shutdown.
+});
 
 // Từ dòng app này trở lên trên, khai báo những đồ chơi mà mình xài, không cần quan tâm thứ tự
 var app = builder.Build();

@@ -16,7 +16,8 @@ namespace piedteam_net1_2_hocmienphi.repository.entity
         public string Password { get; set; }
         public string Phone { get; set; }
         public string Role { get; set; } // Admin, Mentor, Student
-        
+        public DateOnly SendDate { get; set; }
+
         public Mentor? Mentor { get; set; }
         public ICollection<ApplyRequest> ApplyRequests { get; set; }
         public ICollection<Booking> Bookings { get; set; }

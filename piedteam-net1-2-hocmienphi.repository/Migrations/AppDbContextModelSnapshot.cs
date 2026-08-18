@@ -253,6 +253,9 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                         .IsRequired()
                         .HasColumnType("text");
 
+                    b.Property<DateOnly>("SendDate")
+                        .HasColumnType("date");
+
                     b.HasKey("Id");
 
                     b.HasIndex("Email")
@@ -263,7 +266,7 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                     b.HasData(
                         new
                         {
-                            Id = new Guid("fad87918-6e72-46ad-b243-087917c095f1"),
+                            Id = new Guid("cd795262-9b60-44d1-8260-5778ffac12cd"),
                             Age = "10",
                             Email = "email0@gmail.com",
                             FirstName = "FirstName0",
@@ -271,11 +274,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName0",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("369232df-9fd9-4280-8482-ecdf225934e8"),
+                            Id = new Guid("e60233c5-bcab-4c67-81b9-3d4995abad72"),
                             Age = "10",
                             Email = "email1@gmail.com",
                             FirstName = "FirstName1",
@@ -283,11 +287,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName1",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("b809e285-f6d8-4f47-8578-e5c00d0961c2"),
+                            Id = new Guid("b5f44028-a4fa-4b83-a98f-1f8a815fd070"),
                             Age = "10",
                             Email = "email2@gmail.com",
                             FirstName = "FirstName2",
@@ -295,11 +300,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName2",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("00d3887b-698f-41b0-9d69-983094109109"),
+                            Id = new Guid("0fc0ed29-b542-472d-85ec-c9fb3c1ba54c"),
                             Age = "10",
                             Email = "email3@gmail.com",
                             FirstName = "FirstName3",
@@ -307,11 +313,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName3",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("62a3cfac-f483-4ac7-ae25-d731020fd187"),
+                            Id = new Guid("a11fa8da-a61c-41a3-93db-715852cf3395"),
                             Age = "10",
                             Email = "email4@gmail.com",
                             FirstName = "FirstName4",
@@ -319,11 +326,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName4",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("584c0c81-ddc0-4a80-b1f0-bf6740847f76"),
+                            Id = new Guid("f78c6a80-9419-4fb1-9051-a7836d9b7f2e"),
                             Age = "10",
                             Email = "email5@gmail.com",
                             FirstName = "FirstName5",
@@ -331,11 +339,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName5",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("d0cf4ebe-b3a2-41da-938a-303d2e6e37f5"),
+                            Id = new Guid("94685114-8ffc-4e88-813f-f812adfda39a"),
                             Age = "10",
                             Email = "email6@gmail.com",
                             FirstName = "FirstName6",
@@ -343,11 +352,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName6",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("104a06df-bb76-46da-b935-d1108137dc21"),
+                            Id = new Guid("64993c4e-1794-4c92-b044-601be3f6277a"),
                             Age = "10",
                             Email = "email7@gmail.com",
                             FirstName = "FirstName7",
@@ -355,11 +365,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName7",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("5eca3759-97e0-41b7-bd90-1fc64573e555"),
+                            Id = new Guid("758c3850-4735-49a6-af07-fea18e5f852a"),
                             Age = "10",
                             Email = "email8@gmail.com",
                             FirstName = "FirstName8",
@@ -367,11 +378,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName8",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("7a787adc-3af1-4a58-a2d0-d7fc7f0832e7"),
+                            Id = new Guid("f98b388f-db93-43cb-8687-e0fb30fe74c3"),
                             Age = "10",
                             Email = "email9@gmail.com",
                             FirstName = "FirstName9",
@@ -379,11 +391,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName9",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("6647916c-d55a-4347-9cc7-a0736c99f13b"),
+                            Id = new Guid("f0e05368-56cc-4c89-9ee9-0224bdd57361"),
                             Age = "10",
                             Email = "email10@gmail.com",
                             FirstName = "FirstName10",
@@ -391,11 +404,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName10",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("47a70823-41e7-4bdc-83be-1b95de1b2929"),
+                            Id = new Guid("82ec5b7e-2781-4bcd-a1a3-2eaf833c67e2"),
                             Age = "10",
                             Email = "email11@gmail.com",
                             FirstName = "FirstName11",
@@ -403,11 +417,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName11",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("e8bebf65-d539-45f6-bef3-1aaa2d2a95c4"),
+                            Id = new Guid("03ecd52a-dc95-424e-a973-cdd7034d8b39"),
                             Age = "10",
                             Email = "email12@gmail.com",
                             FirstName = "FirstName12",
@@ -415,11 +430,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName12",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("769cfff3-b4ae-47fc-aa3e-45a9da9f8ae6"),
+                            Id = new Guid("9bfd208a-69ae-4982-be1c-c5c7b243b078"),
                             Age = "10",
                             Email = "email13@gmail.com",
                             FirstName = "FirstName13",
@@ -427,11 +443,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName13",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("9f6d99eb-8a82-4938-ad86-d9384f75a00c"),
+                            Id = new Guid("24b6445e-4ad0-45d2-a39a-86a104a87200"),
                             Age = "10",
                             Email = "email14@gmail.com",
                             FirstName = "FirstName14",
@@ -439,11 +456,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName14",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("84fe6e57-5a29-4751-9dd9-07d34856927b"),
+                            Id = new Guid("fb4bf56a-c300-408b-9791-3e7e0603ba13"),
                             Age = "10",
                             Email = "email15@gmail.com",
                             FirstName = "FirstName15",
@@ -451,11 +469,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName15",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("cef09c59-697f-41c2-93ad-abd1823c3671"),
+                            Id = new Guid("1e6f5a8d-8d04-4d22-afc3-cacb5e68ae06"),
                             Age = "10",
                             Email = "email16@gmail.com",
                             FirstName = "FirstName16",
@@ -463,11 +482,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName16",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("1a8118eb-d88a-487c-b652-d8588e85bfd9"),
+                            Id = new Guid("1453e3a1-493b-4923-99f2-7d84752fdcb7"),
                             Age = "10",
                             Email = "email17@gmail.com",
                             FirstName = "FirstName17",
@@ -475,11 +495,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName17",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("43c05b0b-7e9c-4e71-800b-78a3b7fad4df"),
+                            Id = new Guid("fd7e3e72-ffa9-408b-a85f-28370d832659"),
                             Age = "10",
                             Email = "email18@gmail.com",
                             FirstName = "FirstName18",
@@ -487,11 +508,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName18",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("3f4d2cef-4612-44c0-b39f-838921795993"),
+                            Id = new Guid("e5609eed-26c8-41f8-8af2-6b3cf3c1a4f6"),
                             Age = "10",
                             Email = "email19@gmail.com",
                             FirstName = "FirstName19",
@@ -499,11 +521,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName19",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("f919b7aa-a65b-436d-b8fd-b4a2f6010378"),
+                            Id = new Guid("3bc92f51-ae30-43a0-8b16-9aac71b8bbd3"),
                             Age = "10",
                             Email = "email20@gmail.com",
                             FirstName = "FirstName20",
@@ -511,11 +534,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName20",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("0f31a217-9bbc-4be9-9c96-a49cf5beda96"),
+                            Id = new Guid("8f7c4daf-8d12-4502-ab03-48754a06c3d9"),
                             Age = "10",
                             Email = "email21@gmail.com",
                             FirstName = "FirstName21",
@@ -523,11 +547,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName21",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("cba762e7-95b2-4d2c-b412-09144e4a6a60"),
+                            Id = new Guid("d16beb32-dab3-4bd7-b0bf-63db358bc11f"),
                             Age = "10",
                             Email = "email22@gmail.com",
                             FirstName = "FirstName22",
@@ -535,11 +560,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName22",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("4bd8b789-4a71-46af-b157-cf9594428d5c"),
+                            Id = new Guid("c720c523-5b04-4f2d-9701-2915cc738d4f"),
                             Age = "10",
                             Email = "email23@gmail.com",
                             FirstName = "FirstName23",
@@ -547,11 +573,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName23",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("439d95bc-e535-4ba8-9f10-35cffd9f0fb7"),
+                            Id = new Guid("7263fe8e-f257-40aa-9c72-54b4308aa2e9"),
                             Age = "10",
                             Email = "email24@gmail.com",
                             FirstName = "FirstName24",
@@ -559,11 +586,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName24",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("33c42240-5739-4d35-a707-e9e1b099891b"),
+                            Id = new Guid("9a45c8c7-70e6-4ffb-b707-9b69318e0084"),
                             Age = "10",
                             Email = "email25@gmail.com",
                             FirstName = "FirstName25",
@@ -571,11 +599,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName25",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("5d2cdb8f-eb76-4847-b739-f6657c7227f1"),
+                            Id = new Guid("a28c3513-b03c-4ac7-8767-a1eff849e833"),
                             Age = "10",
                             Email = "email26@gmail.com",
                             FirstName = "FirstName26",
@@ -583,11 +612,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName26",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("0e0b1733-4a03-407c-b25c-b0f79cd3e37e"),
+                            Id = new Guid("ce21670a-170e-495a-a565-d86415314610"),
                             Age = "10",
                             Email = "email27@gmail.com",
                             FirstName = "FirstName27",
@@ -595,11 +625,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName27",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("32888652-d912-4c09-a10d-b3b7d7f5dd23"),
+                            Id = new Guid("b54aea52-3ad8-4ef7-8834-4b85feeb5c2f"),
                             Age = "10",
                             Email = "email28@gmail.com",
                             FirstName = "FirstName28",
@@ -607,11 +638,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName28",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("3c533eae-f72c-4444-bfca-a771ee6485bf"),
+                            Id = new Guid("47147305-af12-428b-b9f2-72f86e58ff27"),
                             Age = "10",
                             Email = "email29@gmail.com",
                             FirstName = "FirstName29",
@@ -619,11 +651,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName29",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("1f9a91c9-3ff7-4494-ab66-c63568c8cb2f"),
+                            Id = new Guid("ac33a2ef-5fc9-42bb-a14e-d65573b28396"),
                             Age = "10",
                             Email = "email30@gmail.com",
                             FirstName = "FirstName30",
@@ -631,11 +664,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName30",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("986fe6ba-2a1b-4bfe-a009-cda2f85f1785"),
+                            Id = new Guid("c9efe1f0-e4a3-4d27-904a-6f450a839263"),
                             Age = "10",
                             Email = "email31@gmail.com",
                             FirstName = "FirstName31",
@@ -643,11 +677,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName31",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("4bb70b82-2ea3-4fa7-b045-24939d8381e1"),
+                            Id = new Guid("5d76ced5-5040-4306-ad84-d57096364cfe"),
                             Age = "10",
                             Email = "email32@gmail.com",
                             FirstName = "FirstName32",
@@ -655,11 +690,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName32",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("a6adec9b-1266-485c-848b-21ccda92fdeb"),
+                            Id = new Guid("58b30db3-4100-4828-9236-4d8cab0eaf4a"),
                             Age = "10",
                             Email = "email33@gmail.com",
                             FirstName = "FirstName33",
@@ -667,11 +703,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName33",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("4b0bb109-e999-433f-8c04-95432d07e053"),
+                            Id = new Guid("89a34795-91f6-4c3d-9e72-a8b0ca1268be"),
                             Age = "10",
                             Email = "email34@gmail.com",
                             FirstName = "FirstName34",
@@ -679,11 +716,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName34",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("713b4210-a7c0-4f77-ba99-2204ba09613f"),
+                            Id = new Guid("6b2c90e3-e9a6-474f-a11e-040b37f87bf6"),
                             Age = "10",
                             Email = "email35@gmail.com",
                             FirstName = "FirstName35",
@@ -691,11 +729,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName35",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("20154384-e488-4c36-b935-75878cb74a3c"),
+                            Id = new Guid("fa8932cd-4a0f-44ea-aca6-7ae535bd386e"),
                             Age = "10",
                             Email = "email36@gmail.com",
                             FirstName = "FirstName36",
@@ -703,11 +742,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName36",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("0337e0dc-6ef0-41d4-8d4e-90df4b0e098d"),
+                            Id = new Guid("617d1a16-bea9-4883-90a0-a26235d6578e"),
                             Age = "10",
                             Email = "email37@gmail.com",
                             FirstName = "FirstName37",
@@ -715,11 +755,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName37",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("4d702a0f-0a52-4c6e-a004-44e068d9962c"),
+                            Id = new Guid("861b3f57-ed96-467a-a42d-ea4547557410"),
                             Age = "10",
                             Email = "email38@gmail.com",
                             FirstName = "FirstName38",
@@ -727,11 +768,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName38",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("93046b1e-9f7e-424f-93bc-8589d095c22d"),
+                            Id = new Guid("e541e75b-c767-45fd-b0ee-c22a135dbed7"),
                             Age = "10",
                             Email = "email39@gmail.com",
                             FirstName = "FirstName39",
@@ -739,11 +781,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName39",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("0a97c58a-be23-43af-b2d8-01dfccf28cc5"),
+                            Id = new Guid("77912df2-54ca-4a91-8aef-6e45b9e98b21"),
                             Age = "10",
                             Email = "email40@gmail.com",
                             FirstName = "FirstName40",
@@ -751,11 +794,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName40",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("1a216cde-315a-4c82-9f63-c2544f2832a7"),
+                            Id = new Guid("2691954c-37ab-4c40-b96d-c92d9aa9c468"),
                             Age = "10",
                             Email = "email41@gmail.com",
                             FirstName = "FirstName41",
@@ -763,11 +807,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName41",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("7b273129-fc5f-4479-90ae-7b4ce9569af0"),
+                            Id = new Guid("39b107f5-611f-44b3-9c52-7b312ea1aa93"),
                             Age = "10",
                             Email = "email42@gmail.com",
                             FirstName = "FirstName42",
@@ -775,11 +820,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName42",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("b63b16c5-781a-462d-9e3c-c5c53ab05619"),
+                            Id = new Guid("068c33c3-1d05-4815-810f-184c9e9db512"),
                             Age = "10",
                             Email = "email43@gmail.com",
                             FirstName = "FirstName43",
@@ -787,11 +833,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName43",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("2dfc8af8-b212-42ed-8511-55b85a9952db"),
+                            Id = new Guid("aaee18a7-bbe0-4b87-9a6a-2ddb188af9cf"),
                             Age = "10",
                             Email = "email44@gmail.com",
                             FirstName = "FirstName44",
@@ -799,11 +846,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName44",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("c48c794d-b667-4946-a9bc-8c57dc6ebf75"),
+                            Id = new Guid("0b0606a0-5275-4a88-812b-07c3cb12586f"),
                             Age = "10",
                             Email = "email45@gmail.com",
                             FirstName = "FirstName45",
@@ -811,11 +859,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName45",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("5ca147f7-0746-4962-9c2b-c909c512b8cc"),
+                            Id = new Guid("d0960086-3907-4e72-96d6-35de13d6337c"),
                             Age = "10",
                             Email = "email46@gmail.com",
                             FirstName = "FirstName46",
@@ -823,11 +872,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName46",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("8a400b47-d4e5-479f-a835-3c5fa7ebfe17"),
+                            Id = new Guid("c5707257-2fc5-45d1-be91-ab62896b3602"),
                             Age = "10",
                             Email = "email47@gmail.com",
                             FirstName = "FirstName47",
@@ -835,11 +885,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName47",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("87aa273a-d315-4cba-a10e-c5d4243af9dd"),
+                            Id = new Guid("2514c271-41cd-46d3-981a-87c990b2bd80"),
                             Age = "10",
                             Email = "email48@gmail.com",
                             FirstName = "FirstName48",
@@ -847,11 +898,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName48",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("4bf30b1c-15d6-4159-93f6-6ddeba2bc9d7"),
+                            Id = new Guid("530556d8-6505-4c11-8b83-3a4eaee38620"),
                             Age = "10",
                             Email = "email49@gmail.com",
                             FirstName = "FirstName49",
@@ -859,11 +911,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName49",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("e472668d-3f1c-41d6-9e46-682bf51a5c77"),
+                            Id = new Guid("e7a52e24-27ae-4bc6-a3ce-85840a44c8b1"),
                             Age = "10",
                             Email = "email50@gmail.com",
                             FirstName = "FirstName50",
@@ -871,11 +924,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName50",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("cd0bbbf9-87a8-41d2-82dc-efeb713d23d3"),
+                            Id = new Guid("aeabda4c-38f2-426b-92e5-fc6a0d865878"),
                             Age = "10",
                             Email = "email51@gmail.com",
                             FirstName = "FirstName51",
@@ -883,11 +937,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName51",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("7f903a97-f47b-4aac-bf6d-caac5395ec82"),
+                            Id = new Guid("11054b57-2e7b-4af1-8feb-111d58c28e60"),
                             Age = "10",
                             Email = "email52@gmail.com",
                             FirstName = "FirstName52",
@@ -895,11 +950,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName52",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("e9b78d4b-c349-4dc1-8ffd-2c934e3c947f"),
+                            Id = new Guid("20de8e3d-65f5-402f-aa62-35c926b0594a"),
                             Age = "10",
                             Email = "email53@gmail.com",
                             FirstName = "FirstName53",
@@ -907,11 +963,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName53",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("8ebb390f-981b-4d10-aca1-f5d5fe65affa"),
+                            Id = new Guid("3f868747-5f40-45a5-a310-63a8236667a0"),
                             Age = "10",
                             Email = "email54@gmail.com",
                             FirstName = "FirstName54",
@@ -919,11 +976,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName54",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("b462e4fc-9ff3-48e4-a65a-965733cc09ae"),
+                            Id = new Guid("8b96428d-8194-49d8-9de3-2e2b4a3bbdb2"),
                             Age = "10",
                             Email = "email55@gmail.com",
                             FirstName = "FirstName55",
@@ -931,11 +989,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName55",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("cee0c99c-b107-4845-8e3c-0e02207eea1a"),
+                            Id = new Guid("39026d10-2c1e-4838-a1a3-e6bcf8c55e73"),
                             Age = "10",
                             Email = "email56@gmail.com",
                             FirstName = "FirstName56",
@@ -943,11 +1002,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName56",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("5865ab5b-8a2f-44ad-af49-fddcfc09aa85"),
+                            Id = new Guid("270b4926-7e1b-448c-8379-f6b690ab05c9"),
                             Age = "10",
                             Email = "email57@gmail.com",
                             FirstName = "FirstName57",
@@ -955,11 +1015,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName57",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("2d658c3c-a849-42fc-aa8b-1dc4405e4f53"),
+                            Id = new Guid("e81f152b-71e3-4754-8411-a8d958856f76"),
                             Age = "10",
                             Email = "email58@gmail.com",
                             FirstName = "FirstName58",
@@ -967,11 +1028,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName58",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("7f622e76-001e-4328-bfb7-9afc209196e4"),
+                            Id = new Guid("3ddf18ee-870b-468a-814d-4f89a154dea7"),
                             Age = "10",
                             Email = "email59@gmail.com",
                             FirstName = "FirstName59",
@@ -979,11 +1041,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName59",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("3844e81d-10e9-44f3-be1a-b1d14cfdffda"),
+                            Id = new Guid("551909a6-7989-47ad-a0d3-a80b92f75ace"),
                             Age = "10",
                             Email = "email60@gmail.com",
                             FirstName = "FirstName60",
@@ -991,11 +1054,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName60",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("ab614629-5692-4146-8028-0a8da2ac6e0f"),
+                            Id = new Guid("bec6f28a-5463-471d-b914-95ca0e30e54c"),
                             Age = "10",
                             Email = "email61@gmail.com",
                             FirstName = "FirstName61",
@@ -1003,11 +1067,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName61",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("63421868-51ed-4a30-8574-9f77316d7037"),
+                            Id = new Guid("1e43d349-a6b7-469c-9d2e-b1184df14224"),
                             Age = "10",
                             Email = "email62@gmail.com",
                             FirstName = "FirstName62",
@@ -1015,11 +1080,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName62",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("fe2afc57-a796-4619-93fa-84cee542894f"),
+                            Id = new Guid("4e29c832-1720-4ecf-9b81-4c3acb4778df"),
                             Age = "10",
                             Email = "email63@gmail.com",
                             FirstName = "FirstName63",
@@ -1027,11 +1093,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName63",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("5f5c40b9-e492-46cb-9685-612c40cedf3e"),
+                            Id = new Guid("0bd043e2-ccdc-41ac-92ec-cca09d2be323"),
                             Age = "10",
                             Email = "email64@gmail.com",
                             FirstName = "FirstName64",
@@ -1039,11 +1106,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName64",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("6c682925-aac2-409c-9235-912ed146bc0b"),
+                            Id = new Guid("5431560b-84e2-4b56-8a12-8795f330f837"),
                             Age = "10",
                             Email = "email65@gmail.com",
                             FirstName = "FirstName65",
@@ -1051,11 +1119,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName65",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("92dfa728-fcb0-4fcd-9096-93e610c868ed"),
+                            Id = new Guid("2ca26930-692f-493d-9b98-b8f58e1a20fb"),
                             Age = "10",
                             Email = "email66@gmail.com",
                             FirstName = "FirstName66",
@@ -1063,11 +1132,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName66",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("61ef1a9c-6065-41a8-a70e-4472b50306fe"),
+                            Id = new Guid("7c64f6bf-0b87-474e-a3ab-2341ccc2cb12"),
                             Age = "10",
                             Email = "email67@gmail.com",
                             FirstName = "FirstName67",
@@ -1075,11 +1145,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName67",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("94d6c476-c44f-4216-856e-b868c6a22638"),
+                            Id = new Guid("9f6e1ff9-d253-434c-9aee-efb48708a4f1"),
                             Age = "10",
                             Email = "email68@gmail.com",
                             FirstName = "FirstName68",
@@ -1087,11 +1158,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName68",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("99a56b70-f3a5-4e20-b76a-5f135e95d106"),
+                            Id = new Guid("345b3a38-dd93-4d54-95bb-6c16dc388d12"),
                             Age = "10",
                             Email = "email69@gmail.com",
                             FirstName = "FirstName69",
@@ -1099,11 +1171,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName69",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("ea3dc8f4-d221-47f4-af0c-c92815416145"),
+                            Id = new Guid("c9e39345-59ec-419b-bcfb-3f41cc72923c"),
                             Age = "10",
                             Email = "email70@gmail.com",
                             FirstName = "FirstName70",
@@ -1111,11 +1184,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName70",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("17b7c463-441f-45ba-9de8-444d41a532a4"),
+                            Id = new Guid("5af6916e-e0d0-4879-99eb-841adfccc7e7"),
                             Age = "10",
                             Email = "email71@gmail.com",
                             FirstName = "FirstName71",
@@ -1123,11 +1197,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName71",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("673c4dff-7423-494f-afd9-f4ed6b8b667b"),
+                            Id = new Guid("ef4ddb08-618f-401f-9a12-be0dc01a9c91"),
                             Age = "10",
                             Email = "email72@gmail.com",
                             FirstName = "FirstName72",
@@ -1135,11 +1210,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName72",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("1dd079c3-dce2-49a4-92d1-4aa104813723"),
+                            Id = new Guid("13faacc1-6530-4747-b23b-6d03e80daf46"),
                             Age = "10",
                             Email = "email73@gmail.com",
                             FirstName = "FirstName73",
@@ -1147,11 +1223,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName73",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("359f6061-253a-4a0c-bafc-23ad72083b7e"),
+                            Id = new Guid("07b63689-95dc-44ef-8033-436dfe357c88"),
                             Age = "10",
                             Email = "email74@gmail.com",
                             FirstName = "FirstName74",
@@ -1159,11 +1236,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName74",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("c2207f4c-e2a8-4a24-bd77-7171ba54bd2b"),
+                            Id = new Guid("bdee1674-3de8-4180-b150-3fb2acb33f1b"),
                             Age = "10",
                             Email = "email75@gmail.com",
                             FirstName = "FirstName75",
@@ -1171,11 +1249,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName75",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("96d54081-d267-4baf-909f-e9c50d956bb5"),
+                            Id = new Guid("308f8cce-a524-4083-9415-c298474474fe"),
                             Age = "10",
                             Email = "email76@gmail.com",
                             FirstName = "FirstName76",
@@ -1183,11 +1262,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName76",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("e895f625-ceaa-4518-87ef-6d46e48fb1c3"),
+                            Id = new Guid("1f21d2db-3841-4d78-ac8e-404e8b5c16aa"),
                             Age = "10",
                             Email = "email77@gmail.com",
                             FirstName = "FirstName77",
@@ -1195,11 +1275,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName77",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("51db4ec7-8bdc-4169-b9a1-07200d23dcbc"),
+                            Id = new Guid("de495f5c-542d-464d-b6b6-295b9a3a8915"),
                             Age = "10",
                             Email = "email78@gmail.com",
                             FirstName = "FirstName78",
@@ -1207,11 +1288,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName78",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("ad6613a5-f3a6-47a7-a58e-167da5ce1d04"),
+                            Id = new Guid("82acb112-bf26-4238-a4bd-74e78f04a31e"),
                             Age = "10",
                             Email = "email79@gmail.com",
                             FirstName = "FirstName79",
@@ -1219,11 +1301,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName79",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("8a415430-8516-45df-9195-62dcc20ab2c7"),
+                            Id = new Guid("64124a7a-daaf-4192-9e35-77a0d4d32b45"),
                             Age = "10",
                             Email = "email80@gmail.com",
                             FirstName = "FirstName80",
@@ -1231,11 +1314,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName80",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("3e21ea05-1f94-4319-824c-c477834d61ef"),
+                            Id = new Guid("1ae33538-7f08-499d-a6e6-9d13fa55826c"),
                             Age = "10",
                             Email = "email81@gmail.com",
                             FirstName = "FirstName81",
@@ -1243,11 +1327,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName81",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("cc40a85c-f915-41c6-a6ed-b599d611082e"),
+                            Id = new Guid("42525203-b18c-4f45-add5-738a6fc40b71"),
                             Age = "10",
                             Email = "email82@gmail.com",
                             FirstName = "FirstName82",
@@ -1255,11 +1340,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName82",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("27b2e200-e4a0-41e0-9888-52fca49ea20e"),
+                            Id = new Guid("83f912ab-39d7-4c88-9b63-04a2b375fa9a"),
                             Age = "10",
                             Email = "email83@gmail.com",
                             FirstName = "FirstName83",
@@ -1267,11 +1353,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName83",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("e4df47f7-5701-476b-8dff-f1a9e77a9494"),
+                            Id = new Guid("69170ef0-68b8-4e2b-9fc6-5d5c8b64ea7d"),
                             Age = "10",
                             Email = "email84@gmail.com",
                             FirstName = "FirstName84",
@@ -1279,11 +1366,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName84",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("fdf19b16-6ea8-47d7-9083-e92597a7d2a9"),
+                            Id = new Guid("36ab0961-10eb-4a4d-aa19-ddb2d24ed6d3"),
                             Age = "10",
                             Email = "email85@gmail.com",
                             FirstName = "FirstName85",
@@ -1291,11 +1379,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName85",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("c00ce366-5d61-430c-861e-5cd60d167090"),
+                            Id = new Guid("9b899d65-bdcd-4ea2-a4dd-e257ff892c23"),
                             Age = "10",
                             Email = "email86@gmail.com",
                             FirstName = "FirstName86",
@@ -1303,11 +1392,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName86",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("71aa6424-14e5-4a2c-a112-894ce1dbcef7"),
+                            Id = new Guid("ab63bac7-ddfe-448c-9677-275d5b38f362"),
                             Age = "10",
                             Email = "email87@gmail.com",
                             FirstName = "FirstName87",
@@ -1315,11 +1405,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName87",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("23c6cee6-8a54-48cd-9a67-6a02d9f67d10"),
+                            Id = new Guid("4d88761e-f447-480d-86e0-47fddbbecfad"),
                             Age = "10",
                             Email = "email88@gmail.com",
                             FirstName = "FirstName88",
@@ -1327,11 +1418,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName88",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("93f3b1fc-4eec-4362-9484-c583b728bab3"),
+                            Id = new Guid("7f14127a-b1bb-4c93-867c-c2e26ddd9c88"),
                             Age = "10",
                             Email = "email89@gmail.com",
                             FirstName = "FirstName89",
@@ -1339,11 +1431,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName89",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("ed0b4dfa-5301-4a9f-bb7e-1fe1a7c20e11"),
+                            Id = new Guid("93f41171-1784-4af5-81a9-8977f56975f1"),
                             Age = "10",
                             Email = "email90@gmail.com",
                             FirstName = "FirstName90",
@@ -1351,11 +1444,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName90",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("efe84740-d801-4b9f-b1f9-a09cf50953db"),
+                            Id = new Guid("a6feca54-b649-4267-b59b-23d77b451f6f"),
                             Age = "10",
                             Email = "email91@gmail.com",
                             FirstName = "FirstName91",
@@ -1363,11 +1457,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName91",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("43a676d4-85f8-4a83-92d1-39b0077a9ef8"),
+                            Id = new Guid("580df338-f116-4701-8847-cc8a03e5857d"),
                             Age = "10",
                             Email = "email92@gmail.com",
                             FirstName = "FirstName92",
@@ -1375,11 +1470,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName92",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("f3cbbb53-9a3b-48ba-b548-4d47bb56b265"),
+                            Id = new Guid("b1ba1102-2a31-4c0c-876b-b27d54203995"),
                             Age = "10",
                             Email = "email93@gmail.com",
                             FirstName = "FirstName93",
@@ -1387,11 +1483,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName93",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("27105ac0-dd00-49ec-9c37-6bd35df756b2"),
+                            Id = new Guid("51a4b976-888e-46a0-8c9b-86dbc0e54d67"),
                             Age = "10",
                             Email = "email94@gmail.com",
                             FirstName = "FirstName94",
@@ -1399,11 +1496,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName94",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("68f1105b-3437-4c84-a367-4efccab9efdd"),
+                            Id = new Guid("979e5ee5-4f94-42b2-be79-8dba2acfae96"),
                             Age = "10",
                             Email = "email95@gmail.com",
                             FirstName = "FirstName95",
@@ -1411,11 +1509,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName95",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("f45c0653-7a97-4146-b770-a31870348487"),
+                            Id = new Guid("4271159b-b72e-4cc4-b4e1-e1f0e89e6ddc"),
                             Age = "10",
                             Email = "email96@gmail.com",
                             FirstName = "FirstName96",
@@ -1423,11 +1522,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName96",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("e716a6c1-6eda-49bf-9e48-2aa52deba808"),
+                            Id = new Guid("11e208ea-9524-4caa-8f35-dbce745a6765"),
                             Age = "10",
                             Email = "email97@gmail.com",
                             FirstName = "FirstName97",
@@ -1435,11 +1535,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName97",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("23cc9c64-56cb-4b31-9bda-3ea4bfa20ca7"),
+                            Id = new Guid("a5ae3d59-4ff8-47bf-a8f8-8480927bb984"),
                             Age = "10",
                             Email = "email98@gmail.com",
                             FirstName = "FirstName98",
@@ -1447,11 +1548,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName98",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("4383a54e-bb35-418b-aa30-1e74c75853a2"),
+                            Id = new Guid("b01d5d69-66eb-4096-8083-e66d0b2dae8d"),
                             Age = "10",
                             Email = "email99@gmail.com",
                             FirstName = "FirstName99",
@@ -1459,11 +1561,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName99",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("86f4f288-de8f-467c-80e1-f17b2fb117b9"),
+                            Id = new Guid("7e5e4492-947b-4064-81aa-2da34c603889"),
                             Age = "10",
                             Email = "email100@gmail.com",
                             FirstName = "FirstName100",
@@ -1471,11 +1574,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName100",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("2cd0acab-9160-4186-b6d7-bbf06eceef03"),
+                            Id = new Guid("5a78edf2-aae3-400e-a528-462da04516a6"),
                             Age = "10",
                             Email = "email101@gmail.com",
                             FirstName = "FirstName101",
@@ -1483,11 +1587,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName101",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("928cb3df-3139-4cfc-9b16-a43352b125ae"),
+                            Id = new Guid("42ac868a-b658-4e89-9214-9ac675903d7e"),
                             Age = "10",
                             Email = "email102@gmail.com",
                             FirstName = "FirstName102",
@@ -1495,11 +1600,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName102",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("c1b622b1-6dc3-443a-9a25-1f730ec439a2"),
+                            Id = new Guid("336cadd6-5412-4687-b3b4-71dc769bb284"),
                             Age = "10",
                             Email = "email103@gmail.com",
                             FirstName = "FirstName103",
@@ -1507,11 +1613,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName103",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("68972128-4b0c-4c8c-ab7c-4c6ce8566528"),
+                            Id = new Guid("f78206aa-c617-4612-8f43-f472fb155025"),
                             Age = "10",
                             Email = "email104@gmail.com",
                             FirstName = "FirstName104",
@@ -1519,11 +1626,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName104",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("3be9d25d-46f2-4b6c-bec0-8a76d6cd7fc2"),
+                            Id = new Guid("d5cfb9a3-a628-4a8a-a64d-c3af3d1c6e13"),
                             Age = "10",
                             Email = "email105@gmail.com",
                             FirstName = "FirstName105",
@@ -1531,11 +1639,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName105",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("5d077a79-5485-467a-927f-45109669674d"),
+                            Id = new Guid("a6aaf906-93cb-4767-b3c3-f36302de75f7"),
                             Age = "10",
                             Email = "email106@gmail.com",
                             FirstName = "FirstName106",
@@ -1543,11 +1652,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName106",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("77d5d1c4-9b9c-4cae-9a8c-e2eb11bcdb29"),
+                            Id = new Guid("eeb00d74-8b0d-4613-9adc-781e179bf096"),
                             Age = "10",
                             Email = "email107@gmail.com",
                             FirstName = "FirstName107",
@@ -1555,11 +1665,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName107",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("b2d8f897-843b-4c25-a4b8-bc3a3190d24f"),
+                            Id = new Guid("f56fbfaa-69d1-44f6-8df3-5bdcd978efa2"),
                             Age = "10",
                             Email = "email108@gmail.com",
                             FirstName = "FirstName108",
@@ -1567,11 +1678,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName108",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("5a3b4dd6-9ba3-43e8-8a63-54e1cef036cd"),
+                            Id = new Guid("0cf8abd8-bacf-4404-a1d4-2dc7cd55da20"),
                             Age = "10",
                             Email = "email109@gmail.com",
                             FirstName = "FirstName109",
@@ -1579,11 +1691,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName109",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("7903f869-ebdd-45ac-8377-e2b0406c9d0e"),
+                            Id = new Guid("781479e4-b86e-4d89-a838-2228ba7cfc19"),
                             Age = "10",
                             Email = "email110@gmail.com",
                             FirstName = "FirstName110",
@@ -1591,11 +1704,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName110",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("1510782c-fb40-4f52-b1d5-bd7012d6a3a2"),
+                            Id = new Guid("1087bd84-5d3e-41b1-9b4e-25105297861f"),
                             Age = "10",
                             Email = "email111@gmail.com",
                             FirstName = "FirstName111",
@@ -1603,11 +1717,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName111",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("0c62a377-cb0f-4e80-a589-b423437eac6d"),
+                            Id = new Guid("6cf024a6-aa99-4772-8706-77475f509e62"),
                             Age = "10",
                             Email = "email112@gmail.com",
                             FirstName = "FirstName112",
@@ -1615,11 +1730,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName112",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("3490806e-0fd1-48d5-8620-8c8e65af654c"),
+                            Id = new Guid("d510adaf-8f1e-4355-97e8-94043729194f"),
                             Age = "10",
                             Email = "email113@gmail.com",
                             FirstName = "FirstName113",
@@ -1627,11 +1743,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName113",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("5d5ca779-4191-43c7-89b7-3f36d5e952b8"),
+                            Id = new Guid("5b11b8a7-c8dc-4152-8edd-cfded777ce94"),
                             Age = "10",
                             Email = "email114@gmail.com",
                             FirstName = "FirstName114",
@@ -1639,11 +1756,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName114",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("3c9c9090-5a5e-471c-aafa-1bfedbbf4fb4"),
+                            Id = new Guid("a32cb809-96ab-4fb8-b2ef-bdfb04b0e224"),
                             Age = "10",
                             Email = "email115@gmail.com",
                             FirstName = "FirstName115",
@@ -1651,11 +1769,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName115",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("08774f95-6cd2-4c89-ad86-b36be60d26b3"),
+                            Id = new Guid("97b9de4f-b834-4207-acb6-0c20d85cba81"),
                             Age = "10",
                             Email = "email116@gmail.com",
                             FirstName = "FirstName116",
@@ -1663,11 +1782,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName116",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("3679a31d-60cb-4690-9d15-00e68cf9fa6a"),
+                            Id = new Guid("58a22b70-ee17-4ddc-a53c-415e9639df42"),
                             Age = "10",
                             Email = "email117@gmail.com",
                             FirstName = "FirstName117",
@@ -1675,11 +1795,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName117",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("92fd2662-d32a-4acc-8ff4-5002d168550c"),
+                            Id = new Guid("4a5aa670-0eed-4c99-aa49-bd96b70de740"),
                             Age = "10",
                             Email = "email118@gmail.com",
                             FirstName = "FirstName118",
@@ -1687,11 +1808,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName118",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("90131624-784e-46fd-8c35-4268dfcafb18"),
+                            Id = new Guid("60f5d9c8-10e7-4dad-810c-fc73973dc06f"),
                             Age = "10",
                             Email = "email119@gmail.com",
                             FirstName = "FirstName119",
@@ -1699,11 +1821,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName119",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("c9a8e85a-537d-4653-9f65-5067ce3c59c3"),
+                            Id = new Guid("42da86ba-7384-4f40-abe8-d820f867d207"),
                             Age = "10",
                             Email = "email120@gmail.com",
                             FirstName = "FirstName120",
@@ -1711,11 +1834,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName120",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("88e83b48-7058-4cfe-8ac7-b56d9b7b999a"),
+                            Id = new Guid("cc4090cb-0736-4e89-8d1c-2943ca581f1b"),
                             Age = "10",
                             Email = "email121@gmail.com",
                             FirstName = "FirstName121",
@@ -1723,11 +1847,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName121",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("6114fd00-75aa-4973-a2d3-e7631c42a16d"),
+                            Id = new Guid("49b92475-ea73-4735-853c-93408f16391a"),
                             Age = "10",
                             Email = "email122@gmail.com",
                             FirstName = "FirstName122",
@@ -1735,11 +1860,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName122",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("a377bda9-65c0-4bea-a3ec-3f7b0a8a163d"),
+                            Id = new Guid("c5dc6bf0-c9ff-4c40-9428-71d59351bf15"),
                             Age = "10",
                             Email = "email123@gmail.com",
                             FirstName = "FirstName123",
@@ -1747,11 +1873,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName123",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("814f10e9-5c9a-4d0d-8d80-204e31b62a57"),
+                            Id = new Guid("1edb4f89-eb48-4b27-a769-6f14ff4b3cc1"),
                             Age = "10",
                             Email = "email124@gmail.com",
                             FirstName = "FirstName124",
@@ -1759,11 +1886,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName124",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("1bba866e-37d6-450f-b5a1-d11b7fc1a15b"),
+                            Id = new Guid("0a49d6f8-b8aa-47be-8f03-ca76a8b2e893"),
                             Age = "10",
                             Email = "email125@gmail.com",
                             FirstName = "FirstName125",
@@ -1771,11 +1899,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName125",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("9a8a2ae0-32b4-4746-8c71-d9ea8500d0a1"),
+                            Id = new Guid("85470ff9-0caf-416d-9bbd-3b4edd25a759"),
                             Age = "10",
                             Email = "email126@gmail.com",
                             FirstName = "FirstName126",
@@ -1783,11 +1912,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName126",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("bcdb554a-d2b5-4921-99ce-71c93f5f49f5"),
+                            Id = new Guid("0e8e49ed-cd74-46de-a3af-a4d9c76299e5"),
                             Age = "10",
                             Email = "email127@gmail.com",
                             FirstName = "FirstName127",
@@ -1795,11 +1925,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName127",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("478ad6c3-d8f9-4091-965b-fc20b2eb6799"),
+                            Id = new Guid("f537abf8-bb6f-44e0-9651-4356c891e845"),
                             Age = "10",
                             Email = "email128@gmail.com",
                             FirstName = "FirstName128",
@@ -1807,11 +1938,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName128",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("a27a0e99-b087-41f7-889c-7c09a5ac37ec"),
+                            Id = new Guid("589bf80d-dd2f-4197-a02b-1505bb84fd35"),
                             Age = "10",
                             Email = "email129@gmail.com",
                             FirstName = "FirstName129",
@@ -1819,11 +1951,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName129",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("9b5e0338-7758-4f1e-8153-74c5d0b2f531"),
+                            Id = new Guid("a71c9bf7-9960-40c9-bf50-570a12c85ec6"),
                             Age = "10",
                             Email = "email130@gmail.com",
                             FirstName = "FirstName130",
@@ -1831,11 +1964,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName130",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("e6003deb-8e92-49e2-a2af-d1903aff17b9"),
+                            Id = new Guid("4b987626-dfe5-4933-af0a-a36f4266acbf"),
                             Age = "10",
                             Email = "email131@gmail.com",
                             FirstName = "FirstName131",
@@ -1843,11 +1977,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName131",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("98e1953a-2455-4eb0-8381-10cdfe08f1c7"),
+                            Id = new Guid("986f5432-1ad9-4048-81d4-8d0a2f258b1f"),
                             Age = "10",
                             Email = "email132@gmail.com",
                             FirstName = "FirstName132",
@@ -1855,11 +1990,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName132",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("1b976d92-edb1-4217-88fc-48356b4e9b18"),
+                            Id = new Guid("06074616-8815-4b7a-8d7f-48beb722ed6d"),
                             Age = "10",
                             Email = "email133@gmail.com",
                             FirstName = "FirstName133",
@@ -1867,11 +2003,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName133",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("5fefa065-f17e-413c-aea1-1c07d5787ba3"),
+                            Id = new Guid("fe4e0f20-d938-4ff7-9cbc-62909ccf5e05"),
                             Age = "10",
                             Email = "email134@gmail.com",
                             FirstName = "FirstName134",
@@ -1879,11 +2016,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName134",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("50d7b6c2-8474-4794-89a2-7565f97f0606"),
+                            Id = new Guid("899ad0d2-cc02-4004-81b4-b484a53f3c11"),
                             Age = "10",
                             Email = "email135@gmail.com",
                             FirstName = "FirstName135",
@@ -1891,11 +2029,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName135",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("98533041-039c-4174-b356-8f169e1efaf1"),
+                            Id = new Guid("bd160fcf-5042-480d-936a-5da3130d9188"),
                             Age = "10",
                             Email = "email136@gmail.com",
                             FirstName = "FirstName136",
@@ -1903,11 +2042,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName136",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("491813fe-e157-4c02-a709-eca153c4cd88"),
+                            Id = new Guid("0608179f-3958-4bad-be96-d4a687f36dff"),
                             Age = "10",
                             Email = "email137@gmail.com",
                             FirstName = "FirstName137",
@@ -1915,11 +2055,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName137",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("aa51a0e3-1259-4a9e-b6f0-2bab1a177e7e"),
+                            Id = new Guid("4cd83183-0b92-48e1-b6c6-47738c95a37d"),
                             Age = "10",
                             Email = "email138@gmail.com",
                             FirstName = "FirstName138",
@@ -1927,11 +2068,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName138",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("11119867-4d63-4e22-843f-c470d6bcbeb7"),
+                            Id = new Guid("0fbaf83b-27d2-4ecd-bd92-513836a8212a"),
                             Age = "10",
                             Email = "email139@gmail.com",
                             FirstName = "FirstName139",
@@ -1939,11 +2081,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName139",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("b7e6cd54-7663-4526-925b-acbec4c4429c"),
+                            Id = new Guid("62b99138-0777-4603-a323-ed9aa0fb6cb1"),
                             Age = "10",
                             Email = "email140@gmail.com",
                             FirstName = "FirstName140",
@@ -1951,11 +2094,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName140",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("0866fab0-326a-4cf7-9e89-14e60ca9188a"),
+                            Id = new Guid("27c49aec-8047-4b16-bf8e-3df6cc79aaec"),
                             Age = "10",
                             Email = "email141@gmail.com",
                             FirstName = "FirstName141",
@@ -1963,11 +2107,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName141",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("5d288028-47dc-43d8-9474-5bde4e354480"),
+                            Id = new Guid("c9abb793-4f04-4ed4-a9d3-932800c37d2e"),
                             Age = "10",
                             Email = "email142@gmail.com",
                             FirstName = "FirstName142",
@@ -1975,11 +2120,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName142",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("44d3cc59-9557-4e3a-a0a0-b1199a53a0ae"),
+                            Id = new Guid("205407e5-7e9d-4fc3-8849-223be85be157"),
                             Age = "10",
                             Email = "email143@gmail.com",
                             FirstName = "FirstName143",
@@ -1987,11 +2133,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName143",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("7cfa7263-4361-47de-9307-a2937e2b5cfa"),
+                            Id = new Guid("ece7d5bb-bf05-4a8d-9be6-d45ab7fb90b1"),
                             Age = "10",
                             Email = "email144@gmail.com",
                             FirstName = "FirstName144",
@@ -1999,11 +2146,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName144",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("e28c96b9-a9b8-44c7-9457-8d9d2433495a"),
+                            Id = new Guid("65e4ec1c-e2c4-485c-8985-7fa9e61034af"),
                             Age = "10",
                             Email = "email145@gmail.com",
                             FirstName = "FirstName145",
@@ -2011,11 +2159,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName145",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("18dcfc48-531b-4aa6-879b-e20a2ee1783e"),
+                            Id = new Guid("b0d646bb-57e0-45fc-946f-1c41ef3f1a30"),
                             Age = "10",
                             Email = "email146@gmail.com",
                             FirstName = "FirstName146",
@@ -2023,11 +2172,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName146",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("b2aa14c0-be5c-4a0a-a6a2-2efe1a4f63ff"),
+                            Id = new Guid("39c5c01b-5718-4503-95f8-d37aaa964883"),
                             Age = "10",
                             Email = "email147@gmail.com",
                             FirstName = "FirstName147",
@@ -2035,11 +2185,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName147",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("c3cf9f2c-2c02-4afa-8492-fdadf7bd95cd"),
+                            Id = new Guid("f22ab8b4-58fe-4b66-b391-7c0410ef10ba"),
                             Age = "10",
                             Email = "email148@gmail.com",
                             FirstName = "FirstName148",
@@ -2047,11 +2198,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName148",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("f0e35b2b-1b65-4021-bfd7-81f0062286b0"),
+                            Id = new Guid("a18b675f-b648-4e43-9e57-86b6977601cb"),
                             Age = "10",
                             Email = "email149@gmail.com",
                             FirstName = "FirstName149",
@@ -2059,11 +2211,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName149",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("686d2230-11d9-4cf3-be5f-1774d9921f26"),
+                            Id = new Guid("88d0bbb8-96ef-4e89-a60a-9a14c2f12964"),
                             Age = "10",
                             Email = "email150@gmail.com",
                             FirstName = "FirstName150",
@@ -2071,11 +2224,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName150",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("946eaafe-9ce4-433c-bd91-66029a0e8588"),
+                            Id = new Guid("f63668ec-20cf-451a-a9d5-5bbc67c12c75"),
                             Age = "10",
                             Email = "email151@gmail.com",
                             FirstName = "FirstName151",
@@ -2083,11 +2237,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName151",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("043b77c6-0e9a-43e8-8e63-7afcdab44496"),
+                            Id = new Guid("869f1aaf-9f98-42a3-a60f-73cf781ae7c3"),
                             Age = "10",
                             Email = "email152@gmail.com",
                             FirstName = "FirstName152",
@@ -2095,11 +2250,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName152",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("beef1c2e-f23d-4089-b1fb-bfb59b293c99"),
+                            Id = new Guid("8c3708a0-eb2d-41ad-9ac3-16eab23d380a"),
                             Age = "10",
                             Email = "email153@gmail.com",
                             FirstName = "FirstName153",
@@ -2107,11 +2263,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName153",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("7b92936f-5178-4543-9f5a-27fcdffd455a"),
+                            Id = new Guid("a63c9d87-27c4-4606-8973-61f7db034656"),
                             Age = "10",
                             Email = "email154@gmail.com",
                             FirstName = "FirstName154",
@@ -2119,11 +2276,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName154",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("2a69793a-ce9d-4321-94e6-def862c7439e"),
+                            Id = new Guid("6af69106-e894-4efa-8d27-f00a6dcf5690"),
                             Age = "10",
                             Email = "email155@gmail.com",
                             FirstName = "FirstName155",
@@ -2131,11 +2289,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName155",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("e232836d-c27c-44e1-84ab-0f3308a19159"),
+                            Id = new Guid("ae21c86b-27a5-4234-9c62-b51fc154f475"),
                             Age = "10",
                             Email = "email156@gmail.com",
                             FirstName = "FirstName156",
@@ -2143,11 +2302,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName156",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("be7b7452-91cb-47d5-ae71-39197d863119"),
+                            Id = new Guid("fac87d5f-758c-4198-97f8-79c6ef36c9ac"),
                             Age = "10",
                             Email = "email157@gmail.com",
                             FirstName = "FirstName157",
@@ -2155,11 +2315,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName157",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("b0caa969-baa9-4cec-9dcd-c46aa79a62b4"),
+                            Id = new Guid("81542ce3-daa6-49c6-b93d-80e56a5ff854"),
                             Age = "10",
                             Email = "email158@gmail.com",
                             FirstName = "FirstName158",
@@ -2167,11 +2328,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName158",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("cc6cc308-cfa5-497f-b2e9-fb40625af93a"),
+                            Id = new Guid("f63a1a46-581d-498a-ab0f-cef8cecc3313"),
                             Age = "10",
                             Email = "email159@gmail.com",
                             FirstName = "FirstName159",
@@ -2179,11 +2341,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName159",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("fbd9d2d2-b8dc-4127-ad76-e09c0080090c"),
+                            Id = new Guid("ec7b7718-989a-4f39-9cfe-0531358816ed"),
                             Age = "10",
                             Email = "email160@gmail.com",
                             FirstName = "FirstName160",
@@ -2191,11 +2354,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName160",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("87f35c5d-4d1e-4124-a31d-b80821fae026"),
+                            Id = new Guid("e534accc-37b0-4cd7-9852-e65625792763"),
                             Age = "10",
                             Email = "email161@gmail.com",
                             FirstName = "FirstName161",
@@ -2203,11 +2367,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName161",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("fd7cfb4c-1bb4-4720-b48a-1ef99c994649"),
+                            Id = new Guid("22d25ee0-05ea-40f7-85f8-e602e575fe70"),
                             Age = "10",
                             Email = "email162@gmail.com",
                             FirstName = "FirstName162",
@@ -2215,11 +2380,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName162",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("8f79f605-269b-4b4e-82cf-265232a80faa"),
+                            Id = new Guid("683abf8b-dcd8-42e8-9ebb-4522092bc16b"),
                             Age = "10",
                             Email = "email163@gmail.com",
                             FirstName = "FirstName163",
@@ -2227,11 +2393,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName163",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("ce3f4be3-0e15-404b-8988-10d1516e0bae"),
+                            Id = new Guid("1d2501a9-c204-4091-b86f-dad2072854df"),
                             Age = "10",
                             Email = "email164@gmail.com",
                             FirstName = "FirstName164",
@@ -2239,11 +2406,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName164",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("bea8f0ee-f91a-4b31-b785-a32bea58477a"),
+                            Id = new Guid("70919324-acfd-457d-aee5-433e87f8e11d"),
                             Age = "10",
                             Email = "email165@gmail.com",
                             FirstName = "FirstName165",
@@ -2251,11 +2419,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName165",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("20c55751-7cc9-40fe-a084-be5739f72909"),
+                            Id = new Guid("c1160523-67b7-4b61-bb44-0ab0065f2596"),
                             Age = "10",
                             Email = "email166@gmail.com",
                             FirstName = "FirstName166",
@@ -2263,11 +2432,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName166",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("e1216759-936c-4eb9-8424-d834aa186efb"),
+                            Id = new Guid("5c281aa2-8d28-475f-adb9-e739b16077fc"),
                             Age = "10",
                             Email = "email167@gmail.com",
                             FirstName = "FirstName167",
@@ -2275,11 +2445,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName167",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("6170d646-7946-4866-8541-49fd6bcfb131"),
+                            Id = new Guid("804c8bf9-9870-463f-a86d-417d86043f44"),
                             Age = "10",
                             Email = "email168@gmail.com",
                             FirstName = "FirstName168",
@@ -2287,11 +2458,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName168",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("fc25fa58-36be-448b-b085-cf887ab209d8"),
+                            Id = new Guid("0c84d06e-7875-4db7-b000-9cc3a0e66263"),
                             Age = "10",
                             Email = "email169@gmail.com",
                             FirstName = "FirstName169",
@@ -2299,11 +2471,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName169",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("05011ef1-cc4d-40fc-967e-74a68ed0f619"),
+                            Id = new Guid("d3101fae-6d58-4fcf-8a8c-60db60d69b5b"),
                             Age = "10",
                             Email = "email170@gmail.com",
                             FirstName = "FirstName170",
@@ -2311,11 +2484,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName170",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("9ea208b3-82ae-48b2-b769-c14742ab6c89"),
+                            Id = new Guid("9004fe2a-3dae-4567-89bf-c49079a4f9ce"),
                             Age = "10",
                             Email = "email171@gmail.com",
                             FirstName = "FirstName171",
@@ -2323,11 +2497,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName171",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("c796a53d-d857-4b3d-a17d-20b36ff04a6c"),
+                            Id = new Guid("f0c0abd6-66b5-481d-ae07-0b71437011fd"),
                             Age = "10",
                             Email = "email172@gmail.com",
                             FirstName = "FirstName172",
@@ -2335,11 +2510,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName172",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("5634bf30-7a85-4f80-bb4a-e73ff6f733a8"),
+                            Id = new Guid("12ac907b-ec21-4a3a-a019-6e371baff8a4"),
                             Age = "10",
                             Email = "email173@gmail.com",
                             FirstName = "FirstName173",
@@ -2347,11 +2523,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName173",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("1725557a-c0ab-4c4e-b82a-699f39c030ac"),
+                            Id = new Guid("732bd803-93ae-480d-86e7-fe57d8176d79"),
                             Age = "10",
                             Email = "email174@gmail.com",
                             FirstName = "FirstName174",
@@ -2359,11 +2536,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName174",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("961efdce-7d4a-4573-a2a6-c9c8281d8976"),
+                            Id = new Guid("b4fe149d-de56-46db-aa04-ab2731823b97"),
                             Age = "10",
                             Email = "email175@gmail.com",
                             FirstName = "FirstName175",
@@ -2371,11 +2549,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName175",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("fde86a68-1e60-44af-a661-c2a888238b5c"),
+                            Id = new Guid("66fadd97-2491-4d65-b3c0-7005ffba57fa"),
                             Age = "10",
                             Email = "email176@gmail.com",
                             FirstName = "FirstName176",
@@ -2383,11 +2562,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName176",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("e5026b2e-a82d-41f4-9792-f49d82641e13"),
+                            Id = new Guid("253a505b-f45a-4352-8fce-13d74b74259a"),
                             Age = "10",
                             Email = "email177@gmail.com",
                             FirstName = "FirstName177",
@@ -2395,11 +2575,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName177",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("001226b0-4e6e-4206-93d9-432f96abe382"),
+                            Id = new Guid("28b3167d-b8cf-4343-affe-67c19b5bf9c9"),
                             Age = "10",
                             Email = "email178@gmail.com",
                             FirstName = "FirstName178",
@@ -2407,11 +2588,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName178",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("25e5aa0b-a30e-4fef-a2c7-3b70ffeff633"),
+                            Id = new Guid("9218332e-5a1e-42af-b933-93801c0c3418"),
                             Age = "10",
                             Email = "email179@gmail.com",
                             FirstName = "FirstName179",
@@ -2419,11 +2601,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName179",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("ae37a031-194d-4dfd-91be-b1123b65a5da"),
+                            Id = new Guid("d60bf930-83e6-4c2a-a1ac-171aaacb79c5"),
                             Age = "10",
                             Email = "email180@gmail.com",
                             FirstName = "FirstName180",
@@ -2431,11 +2614,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName180",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("8ee56a59-02e3-417b-85d5-65328c10c923"),
+                            Id = new Guid("3e4c59b2-93e2-410d-89d6-5388db19a56d"),
                             Age = "10",
                             Email = "email181@gmail.com",
                             FirstName = "FirstName181",
@@ -2443,11 +2627,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName181",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("b174dedc-54b0-45ac-8821-7759f96f0689"),
+                            Id = new Guid("b3f3adf3-88f3-404b-9ab0-4ace5d4ac610"),
                             Age = "10",
                             Email = "email182@gmail.com",
                             FirstName = "FirstName182",
@@ -2455,11 +2640,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName182",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("d05003c3-cb91-4c75-9fff-d469c0d06598"),
+                            Id = new Guid("50e8d7ef-e86e-4f6b-bf80-47dadaecd829"),
                             Age = "10",
                             Email = "email183@gmail.com",
                             FirstName = "FirstName183",
@@ -2467,11 +2653,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName183",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("905f515b-bb81-4660-878c-dee4834ab37b"),
+                            Id = new Guid("1b8c97d1-0940-460d-a735-c7dcb6df87d1"),
                             Age = "10",
                             Email = "email184@gmail.com",
                             FirstName = "FirstName184",
@@ -2479,11 +2666,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName184",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("24f6e504-d570-415e-8866-2820efa94ea8"),
+                            Id = new Guid("b6e44a3f-5930-45e4-b7e5-629d47bf7d48"),
                             Age = "10",
                             Email = "email185@gmail.com",
                             FirstName = "FirstName185",
@@ -2491,11 +2679,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName185",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("d38b2f92-eb01-48ea-9d66-fb6bc9c798f0"),
+                            Id = new Guid("8e4519c5-7769-4594-a6ce-90864ed72f96"),
                             Age = "10",
                             Email = "email186@gmail.com",
                             FirstName = "FirstName186",
@@ -2503,11 +2692,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName186",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("a9e5b343-4435-4a3b-8f4d-f42e25b209ab"),
+                            Id = new Guid("39aee8bc-50a2-4328-98df-11b8d065220a"),
                             Age = "10",
                             Email = "email187@gmail.com",
                             FirstName = "FirstName187",
@@ -2515,11 +2705,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName187",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("3db80f86-2f01-4814-823c-c7905e8860ab"),
+                            Id = new Guid("1bdaa94d-fd91-4607-93fe-89755cb94c4b"),
                             Age = "10",
                             Email = "email188@gmail.com",
                             FirstName = "FirstName188",
@@ -2527,11 +2718,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName188",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("ab48ec3a-5f02-41e7-8e4f-66e9a729d0dc"),
+                            Id = new Guid("c0cc2339-4b6d-4e29-b97d-f9757ad37cc2"),
                             Age = "10",
                             Email = "email189@gmail.com",
                             FirstName = "FirstName189",
@@ -2539,11 +2731,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName189",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("d3655e22-43b0-4f2e-a063-e08f03c78aa3"),
+                            Id = new Guid("cb649de1-c98b-4707-82a9-42adef467e16"),
                             Age = "10",
                             Email = "email190@gmail.com",
                             FirstName = "FirstName190",
@@ -2551,11 +2744,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName190",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("0ee1c497-f263-42b5-88a7-7fa07e8c96a5"),
+                            Id = new Guid("80bcbb29-b507-45ea-b269-72906bb7f9f4"),
                             Age = "10",
                             Email = "email191@gmail.com",
                             FirstName = "FirstName191",
@@ -2563,11 +2757,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName191",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("69015ab9-5c57-47a5-b67e-ca60bfe59fc8"),
+                            Id = new Guid("ecbdd74e-1d13-4311-8538-9ee60a8cd8f8"),
                             Age = "10",
                             Email = "email192@gmail.com",
                             FirstName = "FirstName192",
@@ -2575,11 +2770,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName192",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("830d4907-c787-4ec1-952c-1bcb3b1f0e8c"),
+                            Id = new Guid("ea379fd7-376c-410a-b1e3-0c764e36b0dd"),
                             Age = "10",
                             Email = "email193@gmail.com",
                             FirstName = "FirstName193",
@@ -2587,11 +2783,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName193",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("e0f4ad67-cd7d-4752-b271-09c0aae9798b"),
+                            Id = new Guid("7565de7a-d009-4493-ae61-cb73df8d11f3"),
                             Age = "10",
                             Email = "email194@gmail.com",
                             FirstName = "FirstName194",
@@ -2599,11 +2796,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName194",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("0684ee22-fdf5-4fa3-a190-15cf8950da83"),
+                            Id = new Guid("5b9d2c0a-2528-4e5d-91bd-89ec632d7b77"),
                             Age = "10",
                             Email = "email195@gmail.com",
                             FirstName = "FirstName195",
@@ -2611,11 +2809,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName195",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("6a905a41-2156-4270-90e1-74d922d4d2ef"),
+                            Id = new Guid("d1e78e71-0b9a-4e4a-b282-a5cbddf51f23"),
                             Age = "10",
                             Email = "email196@gmail.com",
                             FirstName = "FirstName196",
@@ -2623,11 +2822,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName196",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("7aaed116-7c11-48af-891d-cbaceb8453e7"),
+                            Id = new Guid("99ce4db8-b2e6-4ca3-b0a2-69d31ebfb74d"),
                             Age = "10",
                             Email = "email197@gmail.com",
                             FirstName = "FirstName197",
@@ -2635,11 +2835,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName197",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("7652e811-c1d9-4e06-b2f4-523d95f108d1"),
+                            Id = new Guid("aa9490e3-9570-4f5f-b851-cee6bd5bd9e3"),
                             Age = "10",
                             Email = "email198@gmail.com",
                             FirstName = "FirstName198",
@@ -2647,11 +2848,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName198",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("2b9b60cd-839b-45a1-a9ab-bf967bb3318f"),
+                            Id = new Guid("8242ba9f-b429-4bb5-abf2-dd94591c6b07"),
                             Age = "10",
                             Email = "email199@gmail.com",
                             FirstName = "FirstName199",
@@ -2659,11 +2861,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName199",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("c61191b1-af3a-4e4d-a404-fdfab374e04f"),
+                            Id = new Guid("912d2a10-c1a4-47ae-8f26-2ec7de88ec2b"),
                             Age = "10",
                             Email = "email200@gmail.com",
                             FirstName = "FirstName200",
@@ -2671,11 +2874,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName200",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("24f9bcf8-92bc-45f3-ba85-88fa6783d703"),
+                            Id = new Guid("97ebe014-77a4-47b3-9f58-f8d5956be4b3"),
                             Age = "10",
                             Email = "email201@gmail.com",
                             FirstName = "FirstName201",
@@ -2683,11 +2887,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName201",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("f992d16a-d2a0-4d9b-9688-7d1b3f752460"),
+                            Id = new Guid("bf620cd4-890b-419d-9599-8e6d991b84f5"),
                             Age = "10",
                             Email = "email202@gmail.com",
                             FirstName = "FirstName202",
@@ -2695,11 +2900,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName202",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("dad18294-a007-432f-8bf1-8d785da20f7f"),
+                            Id = new Guid("ea52dd60-16b6-4f46-a0e8-908ea33cfb06"),
                             Age = "10",
                             Email = "email203@gmail.com",
                             FirstName = "FirstName203",
@@ -2707,11 +2913,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName203",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("9ebc33b7-72f8-4482-8d1e-8479279bee9d"),
+                            Id = new Guid("bb6c7111-ec59-4670-acfc-48b2cfa04219"),
                             Age = "10",
                             Email = "email204@gmail.com",
                             FirstName = "FirstName204",
@@ -2719,11 +2926,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName204",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("379959c1-2435-4cda-a3c6-c8f28cfe615a"),
+                            Id = new Guid("6621040d-e9c7-41e6-a23f-4935e542c22b"),
                             Age = "10",
                             Email = "email205@gmail.com",
                             FirstName = "FirstName205",
@@ -2731,11 +2939,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName205",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("41d7033f-03bb-4bb2-bdee-1c6ae2ce9e22"),
+                            Id = new Guid("65e1827b-90de-4f56-ac85-1fd9a4722b58"),
                             Age = "10",
                             Email = "email206@gmail.com",
                             FirstName = "FirstName206",
@@ -2743,11 +2952,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName206",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("6223853c-9a18-4f29-afa3-f1d04e17b666"),
+                            Id = new Guid("57119bb6-8898-4f62-88fa-cb0f650ff025"),
                             Age = "10",
                             Email = "email207@gmail.com",
                             FirstName = "FirstName207",
@@ -2755,11 +2965,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName207",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("e30e21dc-fb62-47ee-8a74-17fa1ee39108"),
+                            Id = new Guid("4d0ed447-13de-49fa-a8f0-06142181aa38"),
                             Age = "10",
                             Email = "email208@gmail.com",
                             FirstName = "FirstName208",
@@ -2767,11 +2978,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName208",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("771ff489-14ad-4f6b-a13a-85bcaf18aacb"),
+                            Id = new Guid("4898b852-73a6-4c78-a9a0-0147b87505e3"),
                             Age = "10",
                             Email = "email209@gmail.com",
                             FirstName = "FirstName209",
@@ -2779,11 +2991,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName209",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("f7487727-3f73-43f1-8360-c496693a2e68"),
+                            Id = new Guid("c1ad86e1-5496-42e4-9a4e-ee078ca35d88"),
                             Age = "10",
                             Email = "email210@gmail.com",
                             FirstName = "FirstName210",
@@ -2791,11 +3004,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName210",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("5a4af53f-aba1-4a05-9cff-f669a013df21"),
+                            Id = new Guid("26709da0-1e75-44ab-a18e-37a573f74c33"),
                             Age = "10",
                             Email = "email211@gmail.com",
                             FirstName = "FirstName211",
@@ -2803,11 +3017,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName211",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("e4184596-722b-4dfb-b971-0a87afc08fdd"),
+                            Id = new Guid("65bb42b4-7761-4bd1-9935-367334cf9316"),
                             Age = "10",
                             Email = "email212@gmail.com",
                             FirstName = "FirstName212",
@@ -2815,11 +3030,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName212",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("6cee1ccc-ff2f-4f57-bdda-fe876d99ffc0"),
+                            Id = new Guid("e83ecb59-f26e-4b76-a118-7add541e35d1"),
                             Age = "10",
                             Email = "email213@gmail.com",
                             FirstName = "FirstName213",
@@ -2827,11 +3043,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName213",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("de7f94bb-ecbd-41e5-bd80-e227a3642787"),
+                            Id = new Guid("3ac05a57-8c02-47e2-afa1-c88409fc5b4d"),
                             Age = "10",
                             Email = "email214@gmail.com",
                             FirstName = "FirstName214",
@@ -2839,11 +3056,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName214",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("62b4009a-2316-4207-9b9c-f31949286c97"),
+                            Id = new Guid("2262f2ec-0b67-4ec0-b2fb-7e7c8bbdee17"),
                             Age = "10",
                             Email = "email215@gmail.com",
                             FirstName = "FirstName215",
@@ -2851,11 +3069,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName215",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("a19b766c-4f2b-423d-9bc8-3c805e8fbdd9"),
+                            Id = new Guid("4d18b11a-a9cf-48db-931d-ba6d52c38522"),
                             Age = "10",
                             Email = "email216@gmail.com",
                             FirstName = "FirstName216",
@@ -2863,11 +3082,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName216",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("587358cc-1eea-4f2d-a017-fca4a9582f79"),
+                            Id = new Guid("ed2ec052-775e-45d4-a909-44c3a92cbbe8"),
                             Age = "10",
                             Email = "email217@gmail.com",
                             FirstName = "FirstName217",
@@ -2875,11 +3095,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName217",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("d3c0e46d-e3c0-4a00-ae66-661464391c4a"),
+                            Id = new Guid("13f169a3-c1c8-4380-9f05-db0d99674e1f"),
                             Age = "10",
                             Email = "email218@gmail.com",
                             FirstName = "FirstName218",
@@ -2887,11 +3108,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName218",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("c3c2b4ca-7552-46e7-babc-e5c45d045854"),
+                            Id = new Guid("9a3e79d3-15d5-4ee0-a212-28f826a83b8c"),
                             Age = "10",
                             Email = "email219@gmail.com",
                             FirstName = "FirstName219",
@@ -2899,11 +3121,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName219",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("5cdf8bf0-2039-42b7-8899-6437ade5d160"),
+                            Id = new Guid("e5836687-4718-42ed-9bb1-ccdcc2ee254c"),
                             Age = "10",
                             Email = "email220@gmail.com",
                             FirstName = "FirstName220",
@@ -2911,11 +3134,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName220",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("28e5986c-d562-43a5-b932-8b644e86cccf"),
+                            Id = new Guid("0187c927-5fd5-4219-a125-5f1f13a390f9"),
                             Age = "10",
                             Email = "email221@gmail.com",
                             FirstName = "FirstName221",
@@ -2923,11 +3147,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName221",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("099dbb8b-8130-4f6c-a802-b011b38b2dbd"),
+                            Id = new Guid("ba73958e-2182-4666-a542-55c282c417ae"),
                             Age = "10",
                             Email = "email222@gmail.com",
                             FirstName = "FirstName222",
@@ -2935,11 +3160,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName222",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("4114ef5f-8b3c-4e57-8c93-619e141202fa"),
+                            Id = new Guid("1f249224-94e0-4110-a231-a5c81abae507"),
                             Age = "10",
                             Email = "email223@gmail.com",
                             FirstName = "FirstName223",
@@ -2947,11 +3173,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName223",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("2c4683f9-7d3a-4c27-9310-3c2e1624a928"),
+                            Id = new Guid("0cf451f6-e0cf-47cc-bca5-13777e5ed57c"),
                             Age = "10",
                             Email = "email224@gmail.com",
                             FirstName = "FirstName224",
@@ -2959,11 +3186,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName224",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("c30a15ff-9e6c-48d2-b254-955d14d348a4"),
+                            Id = new Guid("31c60f03-28a5-4343-aabd-06483d698328"),
                             Age = "10",
                             Email = "email225@gmail.com",
                             FirstName = "FirstName225",
@@ -2971,11 +3199,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName225",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("41d4b954-6ad5-429e-862b-7bbb9ee729d1"),
+                            Id = new Guid("29aff32a-bef9-48b9-a9be-a47a682b24da"),
                             Age = "10",
                             Email = "email226@gmail.com",
                             FirstName = "FirstName226",
@@ -2983,11 +3212,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName226",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("b85ab62e-9ed0-4d5e-a53b-dc2552ee8cc1"),
+                            Id = new Guid("506af933-4c8a-4a3f-a40d-be2580c994f1"),
                             Age = "10",
                             Email = "email227@gmail.com",
                             FirstName = "FirstName227",
@@ -2995,11 +3225,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName227",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("7f5e60d2-c78c-4595-a149-c388e5047eb7"),
+                            Id = new Guid("c2fc1983-f95f-4d99-9fe6-4b0ba17dbf60"),
                             Age = "10",
                             Email = "email228@gmail.com",
                             FirstName = "FirstName228",
@@ -3007,11 +3238,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName228",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("f7213e7d-2cb6-41f9-913a-f826ead09ba9"),
+                            Id = new Guid("f46ab28a-b499-4941-8e7d-57433f58bf08"),
                             Age = "10",
                             Email = "email229@gmail.com",
                             FirstName = "FirstName229",
@@ -3019,11 +3251,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName229",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("b0306b62-b131-44a6-952b-d2a389969575"),
+                            Id = new Guid("24428d05-c6ca-41b2-9aa9-c58349f8b0ed"),
                             Age = "10",
                             Email = "email230@gmail.com",
                             FirstName = "FirstName230",
@@ -3031,11 +3264,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName230",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("53868677-6a1d-45f2-8121-079e14eb3a98"),
+                            Id = new Guid("dedfaf09-aebf-4ca5-8085-fb7df6004fec"),
                             Age = "10",
                             Email = "email231@gmail.com",
                             FirstName = "FirstName231",
@@ -3043,11 +3277,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName231",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("58bb9fe0-7474-4f4c-a93f-6058b274be1d"),
+                            Id = new Guid("0f56b2c1-5e6d-47a6-92a5-472676941ba5"),
                             Age = "10",
                             Email = "email232@gmail.com",
                             FirstName = "FirstName232",
@@ -3055,11 +3290,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName232",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("22ff97e6-359a-46ee-8c2d-4e7fa59a9205"),
+                            Id = new Guid("57697d13-49da-4184-aa2e-c9f8eb35452c"),
                             Age = "10",
                             Email = "email233@gmail.com",
                             FirstName = "FirstName233",
@@ -3067,11 +3303,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName233",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("f9e17a83-3ad3-4e40-8032-5121cc955a1d"),
+                            Id = new Guid("1763cc15-e1e2-4b64-b976-ed6e0e057474"),
                             Age = "10",
                             Email = "email234@gmail.com",
                             FirstName = "FirstName234",
@@ -3079,11 +3316,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName234",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("e88d508a-e9b3-43d0-9b17-e478fdb98cbd"),
+                            Id = new Guid("46ed8d93-1dee-436b-8371-0dd50a44915f"),
                             Age = "10",
                             Email = "email235@gmail.com",
                             FirstName = "FirstName235",
@@ -3091,11 +3329,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName235",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("aa0f4e42-42b4-4976-9c8c-620c6e3163ae"),
+                            Id = new Guid("2fb7d085-0860-4314-87f2-6a1728984e55"),
                             Age = "10",
                             Email = "email236@gmail.com",
                             FirstName = "FirstName236",
@@ -3103,11 +3342,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName236",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("ccba9821-1d91-4e10-a2bf-b3f3ca632762"),
+                            Id = new Guid("8499e410-9f1f-4e14-9b62-9cc32175e29b"),
                             Age = "10",
                             Email = "email237@gmail.com",
                             FirstName = "FirstName237",
@@ -3115,11 +3355,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName237",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("689ba54e-e61b-4002-852c-f1b1b788ca16"),
+                            Id = new Guid("a480d5a9-dc91-4d34-b73f-3a15997c543c"),
                             Age = "10",
                             Email = "email238@gmail.com",
                             FirstName = "FirstName238",
@@ -3127,11 +3368,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName238",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("fb8d6efa-c5c4-44b9-ab57-6a0b26ff68fb"),
+                            Id = new Guid("4047a121-3393-4ada-ae9b-fe4809167ce4"),
                             Age = "10",
                             Email = "email239@gmail.com",
                             FirstName = "FirstName239",
@@ -3139,11 +3381,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName239",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("d1e97cfd-12d9-474c-beef-d8a23ffcf2f5"),
+                            Id = new Guid("a803fc88-6aee-4ffa-9d9b-afd9ace69049"),
                             Age = "10",
                             Email = "email240@gmail.com",
                             FirstName = "FirstName240",
@@ -3151,11 +3394,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName240",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("4016f0ca-0fa0-4f69-bfd8-66e4868374e6"),
+                            Id = new Guid("fc7f6a61-fc3c-420f-8dff-5351f8124294"),
                             Age = "10",
                             Email = "email241@gmail.com",
                             FirstName = "FirstName241",
@@ -3163,11 +3407,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName241",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("d45cc3b6-39eb-4f19-b2ea-2cb5454e6108"),
+                            Id = new Guid("953ad91c-f53e-4d5d-9227-3ee11318ee91"),
                             Age = "10",
                             Email = "email242@gmail.com",
                             FirstName = "FirstName242",
@@ -3175,11 +3420,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName242",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("c90c2e9d-cf95-4405-ac58-910a7089e7d8"),
+                            Id = new Guid("050299c8-d6f0-49e0-9b92-c0390e7d9dc0"),
                             Age = "10",
                             Email = "email243@gmail.com",
                             FirstName = "FirstName243",
@@ -3187,11 +3433,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName243",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("5791b0b4-0af2-4271-8590-f3718e1e9e8c"),
+                            Id = new Guid("1e0fa425-fb79-44a4-9e57-f4b266a81bce"),
                             Age = "10",
                             Email = "email244@gmail.com",
                             FirstName = "FirstName244",
@@ -3199,11 +3446,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName244",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("d647c0e2-605b-4d04-b184-bc1905709899"),
+                            Id = new Guid("f2880c35-c217-4147-8372-062e16d7eeba"),
                             Age = "10",
                             Email = "email245@gmail.com",
                             FirstName = "FirstName245",
@@ -3211,11 +3459,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName245",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("18fbe6d4-4a10-449e-a8a2-6075707e3173"),
+                            Id = new Guid("bc3d7513-d628-42e4-8536-4e7b2a32baaf"),
                             Age = "10",
                             Email = "email246@gmail.com",
                             FirstName = "FirstName246",
@@ -3223,11 +3472,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName246",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("e27b92bd-cc9f-464c-9b15-9f09ce9b5613"),
+                            Id = new Guid("259c635a-9145-4e3e-8f9f-2e0a38f30729"),
                             Age = "10",
                             Email = "email247@gmail.com",
                             FirstName = "FirstName247",
@@ -3235,11 +3485,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName247",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("d0b936a5-eb16-42ce-aa50-b4cbcefccb8f"),
+                            Id = new Guid("ba5768ca-39bb-40d8-94fb-fbd5ac3ba082"),
                             Age = "10",
                             Email = "email248@gmail.com",
                             FirstName = "FirstName248",
@@ -3247,11 +3498,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName248",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("c2b5e5ef-4252-4232-9098-cc046b0a0e33"),
+                            Id = new Guid("ce851296-2988-4894-a8fa-7a6cf43d5257"),
                             Age = "10",
                             Email = "email249@gmail.com",
                             FirstName = "FirstName249",
@@ -3259,11 +3511,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName249",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("9709c428-3d26-425f-8c9a-0febad3704d0"),
+                            Id = new Guid("f056f607-065c-4290-9a65-bcb179f3a231"),
                             Age = "10",
                             Email = "email250@gmail.com",
                             FirstName = "FirstName250",
@@ -3271,11 +3524,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName250",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("686fd288-d947-4900-8750-a93fd56d4773"),
+                            Id = new Guid("6cd65af9-40c5-4cf7-88ef-df40bd4775b9"),
                             Age = "10",
                             Email = "email251@gmail.com",
                             FirstName = "FirstName251",
@@ -3283,11 +3537,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName251",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("1779b483-0593-49c5-9d57-65ad336261ed"),
+                            Id = new Guid("28d656f6-08f2-47e3-ba3f-f37d5d0e6ea9"),
                             Age = "10",
                             Email = "email252@gmail.com",
                             FirstName = "FirstName252",
@@ -3295,11 +3550,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName252",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("cb135197-dbef-4400-b713-ac9c10c7528b"),
+                            Id = new Guid("78e16136-9e25-48a3-81a8-118a4595b0eb"),
                             Age = "10",
                             Email = "email253@gmail.com",
                             FirstName = "FirstName253",
@@ -3307,11 +3563,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName253",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("b1143c7b-99c9-45bc-aeb4-338e11b372fa"),
+                            Id = new Guid("038b414e-9bf1-46ef-bac8-2d3cccc57f24"),
                             Age = "10",
                             Email = "email254@gmail.com",
                             FirstName = "FirstName254",
@@ -3319,11 +3576,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName254",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("9215cbbf-beaf-46b9-9f36-4db588bd88b3"),
+                            Id = new Guid("93437bd8-da7b-476c-847e-87f5219a984d"),
                             Age = "10",
                             Email = "email255@gmail.com",
                             FirstName = "FirstName255",
@@ -3331,11 +3589,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName255",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("a1aada1b-beab-4294-835e-3bdd176e9a1c"),
+                            Id = new Guid("6386695e-9a9b-4b31-9d1b-e9f4ec8f137d"),
                             Age = "10",
                             Email = "email256@gmail.com",
                             FirstName = "FirstName256",
@@ -3343,11 +3602,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName256",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("be9ab559-36fc-43ae-9e25-667ef69609d8"),
+                            Id = new Guid("29cba090-6511-4b63-94f1-09a86f32816c"),
                             Age = "10",
                             Email = "email257@gmail.com",
                             FirstName = "FirstName257",
@@ -3355,11 +3615,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName257",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("a7a299ef-bcff-47b9-abda-cf1af0c351c0"),
+                            Id = new Guid("40d1a570-d4f5-4dee-ab12-b53cae73f2c2"),
                             Age = "10",
                             Email = "email258@gmail.com",
                             FirstName = "FirstName258",
@@ -3367,11 +3628,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName258",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("3004e3f6-5750-4be4-850e-1ca12318d0b1"),
+                            Id = new Guid("745ead1a-cfa5-4ce5-a98e-cacb62a48fc5"),
                             Age = "10",
                             Email = "email259@gmail.com",
                             FirstName = "FirstName259",
@@ -3379,11 +3641,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName259",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("68e9c316-5f79-485d-9a9f-ab50dd3081dd"),
+                            Id = new Guid("44d16a18-3e40-4e5f-ad6d-52aeca557ecd"),
                             Age = "10",
                             Email = "email260@gmail.com",
                             FirstName = "FirstName260",
@@ -3391,11 +3654,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName260",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("848fdd4d-e5fc-44eb-b09a-c3c626b2b70b"),
+                            Id = new Guid("202c4a98-b370-4a8f-b674-8e419e7f696d"),
                             Age = "10",
                             Email = "email261@gmail.com",
                             FirstName = "FirstName261",
@@ -3403,11 +3667,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName261",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("2173a28b-228e-48eb-b3ba-14144dbaf337"),
+                            Id = new Guid("35ed4dcb-cff5-4724-8848-fee4649915db"),
                             Age = "10",
                             Email = "email262@gmail.com",
                             FirstName = "FirstName262",
@@ -3415,11 +3680,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName262",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("6584d76b-9c47-480c-bbcb-424c907d1876"),
+                            Id = new Guid("a788e1d4-a4ac-48dd-b05b-fb6538eedae3"),
                             Age = "10",
                             Email = "email263@gmail.com",
                             FirstName = "FirstName263",
@@ -3427,11 +3693,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName263",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("08683080-34ff-4036-b9b6-e5a71db4a470"),
+                            Id = new Guid("7f3efa69-2e98-4fc0-8250-fbbcc578e470"),
                             Age = "10",
                             Email = "email264@gmail.com",
                             FirstName = "FirstName264",
@@ -3439,11 +3706,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName264",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("669ee180-8dbf-47b6-bf81-367d21e2b902"),
+                            Id = new Guid("f2a35640-0437-4f7a-8479-0fb85307ce8f"),
                             Age = "10",
                             Email = "email265@gmail.com",
                             FirstName = "FirstName265",
@@ -3451,11 +3719,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName265",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("423550bf-2b14-4699-b0d6-3eef896096f9"),
+                            Id = new Guid("c05a9cbc-d2f9-4f61-b031-60f1d5763de2"),
                             Age = "10",
                             Email = "email266@gmail.com",
                             FirstName = "FirstName266",
@@ -3463,11 +3732,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName266",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("1cf48faf-7881-4f52-890a-d98b96f24248"),
+                            Id = new Guid("4794969b-61f9-48cd-85a6-324b98d54d54"),
                             Age = "10",
                             Email = "email267@gmail.com",
                             FirstName = "FirstName267",
@@ -3475,11 +3745,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName267",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("51233300-09ce-4d0c-9610-f480908405e5"),
+                            Id = new Guid("c3bb1db9-c3c5-4d38-ae07-b7c28ef41647"),
                             Age = "10",
                             Email = "email268@gmail.com",
                             FirstName = "FirstName268",
@@ -3487,11 +3758,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName268",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("ade9a994-482d-45d4-b312-aeb2c9dac325"),
+                            Id = new Guid("95559e53-69db-494a-ae49-8d2e72fd0ff5"),
                             Age = "10",
                             Email = "email269@gmail.com",
                             FirstName = "FirstName269",
@@ -3499,11 +3771,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName269",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("a9be7e2a-2a79-47e8-9d5c-f783680d845e"),
+                            Id = new Guid("f978b250-1af4-49ca-abd0-c85b3a3201ff"),
                             Age = "10",
                             Email = "email270@gmail.com",
                             FirstName = "FirstName270",
@@ -3511,11 +3784,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName270",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("a8eb54eb-e4a3-4df9-be1f-f8a404f12afc"),
+                            Id = new Guid("6d947a06-29a5-44fd-b583-b36b1f5cff56"),
                             Age = "10",
                             Email = "email271@gmail.com",
                             FirstName = "FirstName271",
@@ -3523,11 +3797,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName271",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("17da7d19-e335-4a11-a9ea-c3885ad81745"),
+                            Id = new Guid("ac082b7d-dfd8-42aa-8483-8e137fe59154"),
                             Age = "10",
                             Email = "email272@gmail.com",
                             FirstName = "FirstName272",
@@ -3535,11 +3810,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName272",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("f47665ef-b6f8-4df4-b352-ab3ffd867250"),
+                            Id = new Guid("de7036b9-c4ff-415d-81d1-fb9748508c00"),
                             Age = "10",
                             Email = "email273@gmail.com",
                             FirstName = "FirstName273",
@@ -3547,11 +3823,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName273",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("97287e71-5f66-40fa-b31d-5247135e5a56"),
+                            Id = new Guid("97b521df-fd27-43e6-a7f6-dead689d6768"),
                             Age = "10",
                             Email = "email274@gmail.com",
                             FirstName = "FirstName274",
@@ -3559,11 +3836,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName274",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("a26f4796-224b-4745-8b1d-43476b5be1dd"),
+                            Id = new Guid("81e4d6c5-95f4-4f9c-82d8-10340628e662"),
                             Age = "10",
                             Email = "email275@gmail.com",
                             FirstName = "FirstName275",
@@ -3571,11 +3849,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName275",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("90afb758-5608-4df0-b696-dcef957d92f1"),
+                            Id = new Guid("1b9b2127-40f6-42c6-b96f-96ba95c6f9cf"),
                             Age = "10",
                             Email = "email276@gmail.com",
                             FirstName = "FirstName276",
@@ -3583,11 +3862,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName276",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("6219c2ae-bb3c-4485-8490-af14237a03ae"),
+                            Id = new Guid("88df5d1c-5630-4649-87a2-c617c95d8566"),
                             Age = "10",
                             Email = "email277@gmail.com",
                             FirstName = "FirstName277",
@@ -3595,11 +3875,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName277",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("fdbd889b-9479-421f-893e-f00d92e0468b"),
+                            Id = new Guid("5b3d8006-5833-42d2-af84-875fc2620a6b"),
                             Age = "10",
                             Email = "email278@gmail.com",
                             FirstName = "FirstName278",
@@ -3607,11 +3888,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName278",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("48150853-0663-4446-b90d-fab178589004"),
+                            Id = new Guid("abd6b5ee-b09b-4909-a3c0-3644daed1aa0"),
                             Age = "10",
                             Email = "email279@gmail.com",
                             FirstName = "FirstName279",
@@ -3619,11 +3901,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName279",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("1ec7f434-4780-4391-89a3-3f9c2cc4ffb0"),
+                            Id = new Guid("ea9580e0-50da-4055-8c73-87c01cd1cab4"),
                             Age = "10",
                             Email = "email280@gmail.com",
                             FirstName = "FirstName280",
@@ -3631,11 +3914,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName280",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("d6366784-fb2c-4cc8-8b78-33eebc55057e"),
+                            Id = new Guid("afd6f2c5-e55e-42c6-a4b7-3521c9c31c33"),
                             Age = "10",
                             Email = "email281@gmail.com",
                             FirstName = "FirstName281",
@@ -3643,11 +3927,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName281",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("76c3f6e9-15bb-46a0-9462-82cb24761baf"),
+                            Id = new Guid("2040d0b3-7fe6-4eb2-b91d-b252c1c6e200"),
                             Age = "10",
                             Email = "email282@gmail.com",
                             FirstName = "FirstName282",
@@ -3655,11 +3940,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName282",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("d03af842-fe5b-424a-8e5a-959a6d9366a6"),
+                            Id = new Guid("901a2456-7499-446c-8f87-a637dd7b7cb4"),
                             Age = "10",
                             Email = "email283@gmail.com",
                             FirstName = "FirstName283",
@@ -3667,11 +3953,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName283",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("bc496d09-8cae-46f6-b9d3-42bcc7b31706"),
+                            Id = new Guid("6a93b3e4-81c8-40eb-8ea0-ac69ea55bba9"),
                             Age = "10",
                             Email = "email284@gmail.com",
                             FirstName = "FirstName284",
@@ -3679,11 +3966,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName284",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("b198eb37-9255-43d8-bc34-9bdf8ac95ad2"),
+                            Id = new Guid("2907317b-da9e-4600-b711-b6a5dc0af646"),
                             Age = "10",
                             Email = "email285@gmail.com",
                             FirstName = "FirstName285",
@@ -3691,11 +3979,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName285",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("5ced46ce-3de6-471b-a189-cabeb49320c2"),
+                            Id = new Guid("48e4da8f-4494-4dc8-9ce3-732ff0d89723"),
                             Age = "10",
                             Email = "email286@gmail.com",
                             FirstName = "FirstName286",
@@ -3703,11 +3992,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName286",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("4351b216-c50f-4632-8e36-e5e87da9e966"),
+                            Id = new Guid("b0a9b0b5-d6fc-4a12-b55a-10fc3c05d051"),
                             Age = "10",
                             Email = "email287@gmail.com",
                             FirstName = "FirstName287",
@@ -3715,11 +4005,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName287",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("72e7caf7-3e45-46f4-af8c-6555c20293fd"),
+                            Id = new Guid("3a3eb3c8-603e-4157-b3dc-cd8572980093"),
                             Age = "10",
                             Email = "email288@gmail.com",
                             FirstName = "FirstName288",
@@ -3727,11 +4018,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName288",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("743552c8-f17b-4016-8a2a-9b9709b0b275"),
+                            Id = new Guid("5c23b5a2-4a62-40f9-b6b7-5af1dc821e9b"),
                             Age = "10",
                             Email = "email289@gmail.com",
                             FirstName = "FirstName289",
@@ -3739,11 +4031,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName289",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("85de7621-7fdf-4670-8947-e14512564d8f"),
+                            Id = new Guid("9a4faf04-ccdf-4c9e-8db0-839c640c0581"),
                             Age = "10",
                             Email = "email290@gmail.com",
                             FirstName = "FirstName290",
@@ -3751,11 +4044,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName290",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("e1ce5069-f43c-4027-b621-5712e811a0c6"),
+                            Id = new Guid("26fdca9b-aee1-45e4-97be-fa99a4677eac"),
                             Age = "10",
                             Email = "email291@gmail.com",
                             FirstName = "FirstName291",
@@ -3763,11 +4057,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName291",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("ced91a21-3efd-4e76-a264-d8e23c387699"),
+                            Id = new Guid("491b2d72-ac84-4150-a81a-ff9b9cce92ec"),
                             Age = "10",
                             Email = "email292@gmail.com",
                             FirstName = "FirstName292",
@@ -3775,11 +4070,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName292",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("83d1d92b-6ee0-4a0e-b23f-e17f742e7f36"),
+                            Id = new Guid("81daf1f6-27d6-4ad6-835a-d9925fcf8433"),
                             Age = "10",
                             Email = "email293@gmail.com",
                             FirstName = "FirstName293",
@@ -3787,11 +4083,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName293",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("41b32c2d-a8fd-4da1-85f5-c84c4a13cb44"),
+                            Id = new Guid("4efb5fb8-d620-4e80-a652-9ce39a731126"),
                             Age = "10",
                             Email = "email294@gmail.com",
                             FirstName = "FirstName294",
@@ -3799,11 +4096,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName294",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("75d4bc95-45d8-410f-9242-ebe7caa0f924"),
+                            Id = new Guid("4f617c86-f06b-4f59-bb2d-d8a55bfcf90d"),
                             Age = "10",
                             Email = "email295@gmail.com",
                             FirstName = "FirstName295",
@@ -3811,11 +4109,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName295",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("e0c7c530-0288-488e-976b-0b8af6e8d4a4"),
+                            Id = new Guid("27468e5b-23cc-40b0-90a4-861f669a4673"),
                             Age = "10",
                             Email = "email296@gmail.com",
                             FirstName = "FirstName296",
@@ -3823,11 +4122,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName296",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("e497fbe2-49b3-486a-923b-a9b68591145c"),
+                            Id = new Guid("f7e6dd86-f0e3-4ed5-a6c0-d7eeec251d2d"),
                             Age = "10",
                             Email = "email297@gmail.com",
                             FirstName = "FirstName297",
@@ -3835,11 +4135,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName297",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("ec7e701f-6b82-459f-a68d-9651f3a16273"),
+                            Id = new Guid("9239edbd-1a97-48c7-bda6-d8a89e7672c3"),
                             Age = "10",
                             Email = "email298@gmail.com",
                             FirstName = "FirstName298",
@@ -3847,11 +4148,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName298",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("62f154f4-17a7-487a-998e-4248b960608d"),
+                            Id = new Guid("ece3334a-6a3d-4eb9-abf9-b59387058694"),
                             Age = "10",
                             Email = "email299@gmail.com",
                             FirstName = "FirstName299",
@@ -3859,11 +4161,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName299",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("3f70eb2f-6362-427b-8fcb-4ffb6c8c6ffe"),
+                            Id = new Guid("703050c0-f221-4647-b2bd-adc165c85c35"),
                             Age = "10",
                             Email = "email300@gmail.com",
                             FirstName = "FirstName300",
@@ -3871,11 +4174,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName300",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("5944ca4c-3572-4572-b465-b648bc4a2ed4"),
+                            Id = new Guid("f17936b0-bd4a-4548-a282-c2b98e3f6b11"),
                             Age = "10",
                             Email = "email301@gmail.com",
                             FirstName = "FirstName301",
@@ -3883,11 +4187,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName301",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("7f5a61f4-ead4-487c-8fa1-b8fe5bb91195"),
+                            Id = new Guid("d7d3f605-67ad-4c4f-93ea-dada417ad8c3"),
                             Age = "10",
                             Email = "email302@gmail.com",
                             FirstName = "FirstName302",
@@ -3895,11 +4200,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName302",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("0d51f5e9-40b9-4eca-bf56-f8f772e4a1a9"),
+                            Id = new Guid("a338c1fb-376b-4c00-9972-5e8675a39413"),
                             Age = "10",
                             Email = "email303@gmail.com",
                             FirstName = "FirstName303",
@@ -3907,11 +4213,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName303",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("7072f967-7e1a-47d1-8b2b-fc7b8ff69023"),
+                            Id = new Guid("8835b087-6c0a-4611-afa0-9d60f43c7059"),
                             Age = "10",
                             Email = "email304@gmail.com",
                             FirstName = "FirstName304",
@@ -3919,11 +4226,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName304",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("7d74cffc-0abe-4154-8277-0b399058807d"),
+                            Id = new Guid("263b1ed7-225e-4690-8289-0b756b2560d8"),
                             Age = "10",
                             Email = "email305@gmail.com",
                             FirstName = "FirstName305",
@@ -3931,11 +4239,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName305",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("978106a5-89ca-4357-8c9a-1cff33f694e9"),
+                            Id = new Guid("267919a9-a6b5-4359-a2c0-422e803d90c0"),
                             Age = "10",
                             Email = "email306@gmail.com",
                             FirstName = "FirstName306",
@@ -3943,11 +4252,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName306",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("e4336946-3c10-45d6-af46-c7db0a2cf484"),
+                            Id = new Guid("943df71d-51be-4994-8ffc-ef462754a3b8"),
                             Age = "10",
                             Email = "email307@gmail.com",
                             FirstName = "FirstName307",
@@ -3955,11 +4265,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName307",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("b52f414e-6b4c-42f9-83db-708b0fd65052"),
+                            Id = new Guid("9080326c-3639-4f3a-b5ca-7b78f1b7fedc"),
                             Age = "10",
                             Email = "email308@gmail.com",
                             FirstName = "FirstName308",
@@ -3967,11 +4278,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName308",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("ba307bc9-842c-40c4-889f-afbb7466f062"),
+                            Id = new Guid("cd942f02-eb3e-4bf4-b950-169379a7d3a0"),
                             Age = "10",
                             Email = "email309@gmail.com",
                             FirstName = "FirstName309",
@@ -3979,11 +4291,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName309",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("739527c4-d217-434c-b14a-6eeef1fa286b"),
+                            Id = new Guid("e152a171-f7ee-4caf-986e-e7f138688870"),
                             Age = "10",
                             Email = "email310@gmail.com",
                             FirstName = "FirstName310",
@@ -3991,11 +4304,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName310",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("5de91b75-c1f7-4f7f-92eb-fefa6e516aed"),
+                            Id = new Guid("9b4709ee-ce2a-42ca-a9fe-a7edbabbeab6"),
                             Age = "10",
                             Email = "email311@gmail.com",
                             FirstName = "FirstName311",
@@ -4003,11 +4317,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName311",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("64ec54e2-3dbe-4e97-95ab-49f260024d61"),
+                            Id = new Guid("8030db33-9dd7-4fda-a6b0-f66720c7e54e"),
                             Age = "10",
                             Email = "email312@gmail.com",
                             FirstName = "FirstName312",
@@ -4015,11 +4330,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName312",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("39f81be7-9457-49b1-b718-0eef759bd696"),
+                            Id = new Guid("fbea5306-ec5f-4f01-8ae4-868f24df4a23"),
                             Age = "10",
                             Email = "email313@gmail.com",
                             FirstName = "FirstName313",
@@ -4027,11 +4343,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName313",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("65f1e84f-60b9-402a-9f45-82aa9f952698"),
+                            Id = new Guid("3d4658fe-535d-4d43-be90-f45d5faaab4d"),
                             Age = "10",
                             Email = "email314@gmail.com",
                             FirstName = "FirstName314",
@@ -4039,11 +4356,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName314",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("f110e53c-bcef-4689-9af6-99a481459684"),
+                            Id = new Guid("4058408f-775f-4f07-a726-193e2c7e2b8e"),
                             Age = "10",
                             Email = "email315@gmail.com",
                             FirstName = "FirstName315",
@@ -4051,11 +4369,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName315",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("d11cbd69-3d0d-413d-8255-826757bf3ed8"),
+                            Id = new Guid("5d98d21d-8680-420f-ab54-af5d4626ec5d"),
                             Age = "10",
                             Email = "email316@gmail.com",
                             FirstName = "FirstName316",
@@ -4063,11 +4382,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName316",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("01d9b2fd-a63f-41eb-98f9-4801052ff198"),
+                            Id = new Guid("f29425c8-d5ec-4e03-a2ea-712c8cdb7ef0"),
                             Age = "10",
                             Email = "email317@gmail.com",
                             FirstName = "FirstName317",
@@ -4075,11 +4395,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName317",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("e21ec389-f940-4754-a8e2-0ce1e53b9c51"),
+                            Id = new Guid("82ab1ede-5592-4cc7-9cf6-daa92353081b"),
                             Age = "10",
                             Email = "email318@gmail.com",
                             FirstName = "FirstName318",
@@ -4087,11 +4408,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName318",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("c73365dd-f4eb-4bde-8e0c-37af8987fe61"),
+                            Id = new Guid("3e77dff2-0a9d-4bfd-8a73-5bb5c4de67b9"),
                             Age = "10",
                             Email = "email319@gmail.com",
                             FirstName = "FirstName319",
@@ -4099,11 +4421,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName319",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("d7ba78d8-0e5f-4d9c-a379-af9e49f3af56"),
+                            Id = new Guid("7dab0813-8393-4bee-b68b-019665fca2a5"),
                             Age = "10",
                             Email = "email320@gmail.com",
                             FirstName = "FirstName320",
@@ -4111,11 +4434,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName320",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("6a9171ad-0624-4fb7-bff0-2ee83775b036"),
+                            Id = new Guid("698fc9f4-7764-4eb8-bde5-8033cfab3590"),
                             Age = "10",
                             Email = "email321@gmail.com",
                             FirstName = "FirstName321",
@@ -4123,11 +4447,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName321",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("7bc941bc-ae6f-4de2-988e-5c324fd1e7d5"),
+                            Id = new Guid("840945b3-267d-4adc-ab4f-e7ba01b28540"),
                             Age = "10",
                             Email = "email322@gmail.com",
                             FirstName = "FirstName322",
@@ -4135,11 +4460,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName322",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("280f1ddc-5698-4580-b5e0-6451b4a4f879"),
+                            Id = new Guid("9111b940-21d4-4671-af9e-f6ba554671e9"),
                             Age = "10",
                             Email = "email323@gmail.com",
                             FirstName = "FirstName323",
@@ -4147,11 +4473,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName323",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("84e4925b-84ec-4807-84a5-c3c2b40c204f"),
+                            Id = new Guid("e01de5f9-428e-4b58-980e-5f3c0556d776"),
                             Age = "10",
                             Email = "email324@gmail.com",
                             FirstName = "FirstName324",
@@ -4159,11 +4486,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName324",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("5aadd1d8-5e07-426b-9beb-52c1c97add17"),
+                            Id = new Guid("e80abf90-45ee-4e5c-a60e-ef00eed031eb"),
                             Age = "10",
                             Email = "email325@gmail.com",
                             FirstName = "FirstName325",
@@ -4171,11 +4499,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName325",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("53259b88-e006-4306-a49b-0fd49615d8c7"),
+                            Id = new Guid("1c58ab16-2f52-4fc8-96ce-ebdc84ec457b"),
                             Age = "10",
                             Email = "email326@gmail.com",
                             FirstName = "FirstName326",
@@ -4183,11 +4512,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName326",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("b390ba9d-19d0-4e89-b18f-360fc135e9b2"),
+                            Id = new Guid("38e02d54-c01a-4fb4-ab49-44191f3590b3"),
                             Age = "10",
                             Email = "email327@gmail.com",
                             FirstName = "FirstName327",
@@ -4195,11 +4525,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName327",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("a73f555c-2e3e-4f31-ba25-31585ff040b1"),
+                            Id = new Guid("0b088803-fd21-46dd-a651-fe5602a5acef"),
                             Age = "10",
                             Email = "email328@gmail.com",
                             FirstName = "FirstName328",
@@ -4207,11 +4538,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName328",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("7acd50ba-5023-4460-a2a9-c9e44340cff9"),
+                            Id = new Guid("8f93ef69-e4d3-4818-b0a3-3f3df8020f7c"),
                             Age = "10",
                             Email = "email329@gmail.com",
                             FirstName = "FirstName329",
@@ -4219,11 +4551,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName329",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("ef841337-bb52-43e4-a8f6-9a98f9049c07"),
+                            Id = new Guid("06cbe4b2-0d9f-4ced-896a-6c04e916641f"),
                             Age = "10",
                             Email = "email330@gmail.com",
                             FirstName = "FirstName330",
@@ -4231,11 +4564,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName330",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("700b8023-845c-4631-90e9-8f9a70220374"),
+                            Id = new Guid("cd983e56-a92c-4183-9ca9-5273ee6bb723"),
                             Age = "10",
                             Email = "email331@gmail.com",
                             FirstName = "FirstName331",
@@ -4243,11 +4577,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName331",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("56501d84-a495-44b0-adf9-7d793dff7af8"),
+                            Id = new Guid("09868c91-1d34-4c7b-8468-b2b2213736c6"),
                             Age = "10",
                             Email = "email332@gmail.com",
                             FirstName = "FirstName332",
@@ -4255,11 +4590,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName332",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("48985343-f193-4bfb-9e59-c8ff4b9d7950"),
+                            Id = new Guid("466d7401-ec5d-496d-9f8e-19ebf492c877"),
                             Age = "10",
                             Email = "email333@gmail.com",
                             FirstName = "FirstName333",
@@ -4267,11 +4603,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName333",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("cdc8e450-40c8-4441-969b-bc1127b1a27b"),
+                            Id = new Guid("75f210a7-3be6-453c-bb4f-063969a9ae06"),
                             Age = "10",
                             Email = "email334@gmail.com",
                             FirstName = "FirstName334",
@@ -4279,11 +4616,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName334",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("e0f49385-9f74-4ce3-b382-460e98cfbfc2"),
+                            Id = new Guid("93964552-17e9-4705-917d-c6b3d5957e79"),
                             Age = "10",
                             Email = "email335@gmail.com",
                             FirstName = "FirstName335",
@@ -4291,11 +4629,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName335",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("24b02e6d-1abe-4b9e-9c1c-fb0c2840d362"),
+                            Id = new Guid("444deff2-3723-4979-bc21-acbf04d49bf5"),
                             Age = "10",
                             Email = "email336@gmail.com",
                             FirstName = "FirstName336",
@@ -4303,11 +4642,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName336",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("937aa818-fccb-40e9-8fbe-c75cd0d044e0"),
+                            Id = new Guid("8ef64608-e436-4f1a-883a-05f43d8a0288"),
                             Age = "10",
                             Email = "email337@gmail.com",
                             FirstName = "FirstName337",
@@ -4315,11 +4655,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName337",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("013fba0f-5467-4356-9feb-8f55cf194d7e"),
+                            Id = new Guid("0e567822-0bb1-4d4a-9b23-375c3886ed33"),
                             Age = "10",
                             Email = "email338@gmail.com",
                             FirstName = "FirstName338",
@@ -4327,11 +4668,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName338",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("917d5af9-bfc9-4f35-887a-5abf82d7accc"),
+                            Id = new Guid("331d2202-2238-4ad1-8129-e7263d7e9f9c"),
                             Age = "10",
                             Email = "email339@gmail.com",
                             FirstName = "FirstName339",
@@ -4339,11 +4681,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName339",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("50803dd0-d793-4f8b-9b4d-a66a5698701a"),
+                            Id = new Guid("fa0b3980-7db0-4225-839d-afda58df13ee"),
                             Age = "10",
                             Email = "email340@gmail.com",
                             FirstName = "FirstName340",
@@ -4351,11 +4694,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName340",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("a8886d80-8428-4d27-a598-c9474c51d807"),
+                            Id = new Guid("b6997d18-55cf-4a55-9291-c745ff7603b5"),
                             Age = "10",
                             Email = "email341@gmail.com",
                             FirstName = "FirstName341",
@@ -4363,11 +4707,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName341",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("032d00a9-7d06-4115-86b1-0884152e1886"),
+                            Id = new Guid("93b13224-933d-438f-b256-be2d74d9c31c"),
                             Age = "10",
                             Email = "email342@gmail.com",
                             FirstName = "FirstName342",
@@ -4375,11 +4720,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName342",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("86767d00-1d73-47b9-8725-8326410297b5"),
+                            Id = new Guid("73eb8023-24ad-4cbb-8ea1-47ea3a6123a7"),
                             Age = "10",
                             Email = "email343@gmail.com",
                             FirstName = "FirstName343",
@@ -4387,11 +4733,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName343",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("1eee056a-bbd2-44db-bfb8-8a5ff5366af5"),
+                            Id = new Guid("5e347afc-bf50-4290-b945-e060f2418501"),
                             Age = "10",
                             Email = "email344@gmail.com",
                             FirstName = "FirstName344",
@@ -4399,11 +4746,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName344",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("418a60d1-02f2-47f7-a069-18f956af866b"),
+                            Id = new Guid("0e126a7e-6ce9-4541-bac4-d0f3d4673a71"),
                             Age = "10",
                             Email = "email345@gmail.com",
                             FirstName = "FirstName345",
@@ -4411,11 +4759,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName345",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("e4408a1a-b73f-4b4e-bd70-3ffb72563257"),
+                            Id = new Guid("4c2bc454-0a01-4076-bee7-3f587055eca8"),
                             Age = "10",
                             Email = "email346@gmail.com",
                             FirstName = "FirstName346",
@@ -4423,11 +4772,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName346",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("2b3feaa5-148e-429d-8f4c-205ca0474323"),
+                            Id = new Guid("04498b46-19c8-479d-ac6b-947bbcbdba02"),
                             Age = "10",
                             Email = "email347@gmail.com",
                             FirstName = "FirstName347",
@@ -4435,11 +4785,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName347",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("037d2919-3ff0-49af-8517-99be7a51149d"),
+                            Id = new Guid("d1d6341a-ca67-429f-b506-81d1d86c32aa"),
                             Age = "10",
                             Email = "email348@gmail.com",
                             FirstName = "FirstName348",
@@ -4447,11 +4798,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName348",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("a4c90832-f610-42b3-a62f-1e5f94d056bf"),
+                            Id = new Guid("99d9363f-17a4-45b5-90de-720a94c8b30f"),
                             Age = "10",
                             Email = "email349@gmail.com",
                             FirstName = "FirstName349",
@@ -4459,11 +4811,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName349",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("3585a037-4a62-486e-97e0-41a96e8281c0"),
+                            Id = new Guid("a13752bd-3d65-42a0-b5a4-abdc87befd8e"),
                             Age = "10",
                             Email = "email350@gmail.com",
                             FirstName = "FirstName350",
@@ -4471,11 +4824,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName350",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("82d6c360-5962-4c52-970d-169221497550"),
+                            Id = new Guid("a8421b9c-f848-40db-bb88-253a45ca65ef"),
                             Age = "10",
                             Email = "email351@gmail.com",
                             FirstName = "FirstName351",
@@ -4483,11 +4837,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName351",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("eec39930-bd93-4b19-984d-14dfbae8154b"),
+                            Id = new Guid("10604312-8ed3-41c0-96d0-e13004028856"),
                             Age = "10",
                             Email = "email352@gmail.com",
                             FirstName = "FirstName352",
@@ -4495,11 +4850,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName352",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("40a56959-a503-4418-a9e5-c112818166f2"),
+                            Id = new Guid("d466bd65-620b-41e6-a3bf-90f8eca7d7fe"),
                             Age = "10",
                             Email = "email353@gmail.com",
                             FirstName = "FirstName353",
@@ -4507,11 +4863,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName353",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("2b4753be-4271-42bb-b6d9-2573932805fe"),
+                            Id = new Guid("324f28b7-1b97-4443-836d-289c845d495e"),
                             Age = "10",
                             Email = "email354@gmail.com",
                             FirstName = "FirstName354",
@@ -4519,11 +4876,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName354",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("37d0f24c-29f3-4c4a-8b92-f11be688149f"),
+                            Id = new Guid("9db23a8b-bcda-4e73-b1d5-7359f725198e"),
                             Age = "10",
                             Email = "email355@gmail.com",
                             FirstName = "FirstName355",
@@ -4531,11 +4889,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName355",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("68b8a902-b633-4ab0-bf2e-467328e930f9"),
+                            Id = new Guid("2c92fece-edff-423f-af5b-fab5b4f94aca"),
                             Age = "10",
                             Email = "email356@gmail.com",
                             FirstName = "FirstName356",
@@ -4543,11 +4902,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName356",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("e4c98705-b505-43d6-84c4-5eda0861ad9d"),
+                            Id = new Guid("fb8bb008-4589-4c96-85fb-96b81267d3f7"),
                             Age = "10",
                             Email = "email357@gmail.com",
                             FirstName = "FirstName357",
@@ -4555,11 +4915,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName357",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("8fde937a-7776-4642-9fc2-31c07a8b85fe"),
+                            Id = new Guid("67b73be0-f63c-4a42-95a3-c6e0e7e06cc1"),
                             Age = "10",
                             Email = "email358@gmail.com",
                             FirstName = "FirstName358",
@@ -4567,11 +4928,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName358",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("98ad002a-6b24-415b-820c-64200feac611"),
+                            Id = new Guid("608588b1-14f7-4040-8166-1bea33ef44a0"),
                             Age = "10",
                             Email = "email359@gmail.com",
                             FirstName = "FirstName359",
@@ -4579,11 +4941,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName359",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("ac911145-365c-4164-beb2-0225d99a2eb9"),
+                            Id = new Guid("9fc51dd6-d65b-483a-b144-601ea1dbc0b8"),
                             Age = "10",
                             Email = "email360@gmail.com",
                             FirstName = "FirstName360",
@@ -4591,11 +4954,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName360",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("3cd6b287-4f4c-4d4b-8a96-563ce876fe3e"),
+                            Id = new Guid("b5cbe6d9-7637-433c-a727-56bb4c27c2d4"),
                             Age = "10",
                             Email = "email361@gmail.com",
                             FirstName = "FirstName361",
@@ -4603,11 +4967,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName361",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("c5f13f53-5063-4ece-99a3-2ba9dd12ddad"),
+                            Id = new Guid("fcf35b31-60fc-4a30-ae19-c90154894d8f"),
                             Age = "10",
                             Email = "email362@gmail.com",
                             FirstName = "FirstName362",
@@ -4615,11 +4980,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName362",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("9c1b6141-1973-41e0-b61b-2ae1ab38eb7e"),
+                            Id = new Guid("1788c22b-b99f-416f-b9c7-58cd847c1d84"),
                             Age = "10",
                             Email = "email363@gmail.com",
                             FirstName = "FirstName363",
@@ -4627,11 +4993,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName363",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("2972ffab-27a1-4263-bca1-8d2b593dea88"),
+                            Id = new Guid("80d9f0d3-e40c-4f2b-b085-f2fa12255f40"),
                             Age = "10",
                             Email = "email364@gmail.com",
                             FirstName = "FirstName364",
@@ -4639,11 +5006,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName364",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("998d169b-6e2b-4271-a36e-28f78d6b1345"),
+                            Id = new Guid("3166aa8b-8ac3-41a7-99ec-cc041833e999"),
                             Age = "10",
                             Email = "email365@gmail.com",
                             FirstName = "FirstName365",
@@ -4651,11 +5019,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName365",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("a76a3f00-8cf5-4fe8-902d-f02f7de02b9a"),
+                            Id = new Guid("52e56283-f993-446e-9828-f44438e16866"),
                             Age = "10",
                             Email = "email366@gmail.com",
                             FirstName = "FirstName366",
@@ -4663,11 +5032,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName366",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("51d152a6-2193-4372-affd-84070c0b2691"),
+                            Id = new Guid("7e703fb8-7b23-428a-9150-e132fe50b1bd"),
                             Age = "10",
                             Email = "email367@gmail.com",
                             FirstName = "FirstName367",
@@ -4675,11 +5045,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName367",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("1bda92e4-de8c-46bb-9895-5cbc5fdb050d"),
+                            Id = new Guid("2e436fe5-7607-48be-912c-a9acc24e696e"),
                             Age = "10",
                             Email = "email368@gmail.com",
                             FirstName = "FirstName368",
@@ -4687,11 +5058,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName368",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("c8af43f8-fa07-408c-8330-29f084c228df"),
+                            Id = new Guid("fb9e7f5f-2255-4d5f-8ca1-5ff0b02e32c9"),
                             Age = "10",
                             Email = "email369@gmail.com",
                             FirstName = "FirstName369",
@@ -4699,11 +5071,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName369",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("3e1c030a-50e8-4156-86ae-87afc4995382"),
+                            Id = new Guid("2f34bba8-10a3-46ce-8be5-e46b17c50d16"),
                             Age = "10",
                             Email = "email370@gmail.com",
                             FirstName = "FirstName370",
@@ -4711,11 +5084,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName370",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("9d43211f-2c1a-4461-8326-80b20025af27"),
+                            Id = new Guid("a85c181a-46fa-4107-afa1-e547b1ef8e0b"),
                             Age = "10",
                             Email = "email371@gmail.com",
                             FirstName = "FirstName371",
@@ -4723,11 +5097,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName371",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("78bddaeb-59ee-492e-8b4b-772e48fabe5f"),
+                            Id = new Guid("535726ed-3e23-4282-ad5c-3977ee51d964"),
                             Age = "10",
                             Email = "email372@gmail.com",
                             FirstName = "FirstName372",
@@ -4735,11 +5110,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName372",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("56c670f8-413e-4cb5-85ef-489c20faab03"),
+                            Id = new Guid("223eca32-badc-49ab-aeda-cb649681aafc"),
                             Age = "10",
                             Email = "email373@gmail.com",
                             FirstName = "FirstName373",
@@ -4747,11 +5123,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName373",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("6437b95f-caf4-4c28-8257-9907acfa2767"),
+                            Id = new Guid("117ea4fb-5ad7-4c1f-a652-bc369722cc95"),
                             Age = "10",
                             Email = "email374@gmail.com",
                             FirstName = "FirstName374",
@@ -4759,11 +5136,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName374",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("b53c5a91-e713-4a51-a4ad-48f18f08bf20"),
+                            Id = new Guid("cc0e8e80-3016-42cc-b065-53f99a7625f0"),
                             Age = "10",
                             Email = "email375@gmail.com",
                             FirstName = "FirstName375",
@@ -4771,11 +5149,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName375",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("44e9d514-50a2-4505-b397-0d9feddb6ca8"),
+                            Id = new Guid("337cbc7b-96ff-491c-9861-42d928776774"),
                             Age = "10",
                             Email = "email376@gmail.com",
                             FirstName = "FirstName376",
@@ -4783,11 +5162,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName376",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("a1845ec4-6ed4-4259-9317-a53b8d512320"),
+                            Id = new Guid("072f6f72-d494-45a5-a610-a356d5359fa6"),
                             Age = "10",
                             Email = "email377@gmail.com",
                             FirstName = "FirstName377",
@@ -4795,11 +5175,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName377",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("716451c3-3fd9-40c6-9f13-72309a66bf46"),
+                            Id = new Guid("e426df3c-2fe6-49de-be1d-e364e0b9768a"),
                             Age = "10",
                             Email = "email378@gmail.com",
                             FirstName = "FirstName378",
@@ -4807,11 +5188,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName378",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("7b236ea0-9ee1-4bbd-a1cc-574b62d51514"),
+                            Id = new Guid("e3b2bd97-0d87-4efb-8d41-ee74bb4a2191"),
                             Age = "10",
                             Email = "email379@gmail.com",
                             FirstName = "FirstName379",
@@ -4819,11 +5201,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName379",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("b4a6c785-7b2b-4aed-ae68-0c952866f628"),
+                            Id = new Guid("772539ee-a7af-4722-b63e-b8b1cee785c2"),
                             Age = "10",
                             Email = "email380@gmail.com",
                             FirstName = "FirstName380",
@@ -4831,11 +5214,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName380",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("6274815e-105c-403e-bce6-f670d7f4c9ca"),
+                            Id = new Guid("8b04554f-de18-4f72-b233-00ad4903f60a"),
                             Age = "10",
                             Email = "email381@gmail.com",
                             FirstName = "FirstName381",
@@ -4843,11 +5227,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName381",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("e97737c2-c95a-4f82-b85d-6fec418bea44"),
+                            Id = new Guid("2c2779cf-b725-48c9-8085-e5fbeae4b536"),
                             Age = "10",
                             Email = "email382@gmail.com",
                             FirstName = "FirstName382",
@@ -4855,11 +5240,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName382",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("c0362dbb-7573-4be2-8d5d-7308de6936b9"),
+                            Id = new Guid("a83cf8b1-78d1-4d3a-96d7-4e778f94dfa1"),
                             Age = "10",
                             Email = "email383@gmail.com",
                             FirstName = "FirstName383",
@@ -4867,11 +5253,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName383",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("1c2a76cf-6e11-40e5-8840-4659a9eacbf3"),
+                            Id = new Guid("88226ab5-15b4-4962-97db-a2dda1062dc0"),
                             Age = "10",
                             Email = "email384@gmail.com",
                             FirstName = "FirstName384",
@@ -4879,11 +5266,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName384",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("8f59bfe9-76fa-4a87-8eb0-057f98b5d78a"),
+                            Id = new Guid("a51854ba-a593-414c-9ed8-40259239a68f"),
                             Age = "10",
                             Email = "email385@gmail.com",
                             FirstName = "FirstName385",
@@ -4891,11 +5279,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName385",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("b1dbbed7-70b3-42e4-83d7-7f4c13d1962a"),
+                            Id = new Guid("f995e4fd-991a-4fe1-9dd6-a39042f8ca3e"),
                             Age = "10",
                             Email = "email386@gmail.com",
                             FirstName = "FirstName386",
@@ -4903,11 +5292,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName386",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("bc9b80dc-54bb-4001-bf3e-a7d8810dd8a0"),
+                            Id = new Guid("dacf6c78-a2c3-4737-b558-e1718e588a03"),
                             Age = "10",
                             Email = "email387@gmail.com",
                             FirstName = "FirstName387",
@@ -4915,11 +5305,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName387",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("eb8ded91-f4c5-45b0-abde-8b35b5762fb4"),
+                            Id = new Guid("ff2bb2e4-92a5-4090-a5e3-c97c057fc601"),
                             Age = "10",
                             Email = "email388@gmail.com",
                             FirstName = "FirstName388",
@@ -4927,11 +5318,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName388",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("6168197a-47d2-4db1-8c13-a6afd7e6b168"),
+                            Id = new Guid("4776d88d-d2de-4443-ad29-ab2c150d1436"),
                             Age = "10",
                             Email = "email389@gmail.com",
                             FirstName = "FirstName389",
@@ -4939,11 +5331,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName389",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("bb88e2bf-7a1e-48ca-ab60-6f980d72f711"),
+                            Id = new Guid("418c9a11-43c5-4967-9e18-4ff124bbd0c6"),
                             Age = "10",
                             Email = "email390@gmail.com",
                             FirstName = "FirstName390",
@@ -4951,11 +5344,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName390",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("0b342685-3354-400c-ab2c-0f32f395ed08"),
+                            Id = new Guid("f267015e-5198-4fdd-8615-d4b4bdf77a1b"),
                             Age = "10",
                             Email = "email391@gmail.com",
                             FirstName = "FirstName391",
@@ -4963,11 +5357,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName391",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("6ccf6bd1-b5c5-4a0b-bb82-979fd63c7e75"),
+                            Id = new Guid("0cce3f62-1de0-4cac-88ef-ffb5a6bf8823"),
                             Age = "10",
                             Email = "email392@gmail.com",
                             FirstName = "FirstName392",
@@ -4975,11 +5370,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName392",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("0f7c8a48-6927-4b54-b648-e9bfccaa3d64"),
+                            Id = new Guid("b6ce1da3-f828-441f-ab56-15ade41ce7aa"),
                             Age = "10",
                             Email = "email393@gmail.com",
                             FirstName = "FirstName393",
@@ -4987,11 +5383,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName393",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("08700987-1b72-47cd-a3fa-3be2ae43f652"),
+                            Id = new Guid("688dbebc-390a-47e2-a4de-ede10d446945"),
                             Age = "10",
                             Email = "email394@gmail.com",
                             FirstName = "FirstName394",
@@ -4999,11 +5396,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName394",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("b6eccbe2-6612-4b7f-85df-b495fe3c456a"),
+                            Id = new Guid("638edb92-5826-45cc-adf7-07d8354b51d4"),
                             Age = "10",
                             Email = "email395@gmail.com",
                             FirstName = "FirstName395",
@@ -5011,11 +5409,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName395",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("1b84aa36-1813-4c29-aebc-f1c53bbba545"),
+                            Id = new Guid("1da69542-90e8-4661-9370-fae96f1eacf1"),
                             Age = "10",
                             Email = "email396@gmail.com",
                             FirstName = "FirstName396",
@@ -5023,11 +5422,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName396",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("fb81189c-d15a-4c5b-b6c2-5a11647309cc"),
+                            Id = new Guid("0af34ec7-bd1a-4639-bd00-8312508bb29f"),
                             Age = "10",
                             Email = "email397@gmail.com",
                             FirstName = "FirstName397",
@@ -5035,11 +5435,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName397",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("f34f20e6-d422-461f-b1e7-41ddb4a30d38"),
+                            Id = new Guid("0471bdaa-8435-4eb4-9678-30fadfabae11"),
                             Age = "10",
                             Email = "email398@gmail.com",
                             FirstName = "FirstName398",
@@ -5047,11 +5448,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName398",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("c2e9ff3a-7080-417f-8d6b-dce1a2464784"),
+                            Id = new Guid("4f4d8eaf-3dc8-4305-aa73-ac6b4d2029ef"),
                             Age = "10",
                             Email = "email399@gmail.com",
                             FirstName = "FirstName399",
@@ -5059,11 +5461,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName399",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("c0a9d760-92f6-4c51-b03f-958194b609e7"),
+                            Id = new Guid("368a6f9e-8cfc-4273-b49c-a4f99b6bb177"),
                             Age = "10",
                             Email = "email400@gmail.com",
                             FirstName = "FirstName400",
@@ -5071,11 +5474,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName400",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("899032d7-ab06-4964-8780-696ee1af5087"),
+                            Id = new Guid("15561776-e3c6-462e-b15e-e377a70e5529"),
                             Age = "10",
                             Email = "email401@gmail.com",
                             FirstName = "FirstName401",
@@ -5083,11 +5487,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName401",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("a949da62-8b68-4434-a6eb-2d7a972d2401"),
+                            Id = new Guid("b7a9adc2-667f-4ace-876a-d61654392fcd"),
                             Age = "10",
                             Email = "email402@gmail.com",
                             FirstName = "FirstName402",
@@ -5095,11 +5500,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName402",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("adef3dfb-c8cf-4e4c-8ab3-c861913ff3f2"),
+                            Id = new Guid("6e4f24a3-63d1-49f6-887b-33f2f9bfd6c3"),
                             Age = "10",
                             Email = "email403@gmail.com",
                             FirstName = "FirstName403",
@@ -5107,11 +5513,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName403",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("14807b3c-1c6f-4e2c-92d1-8548a37d8952"),
+                            Id = new Guid("2dc32af5-e632-4af2-82f4-ead467795088"),
                             Age = "10",
                             Email = "email404@gmail.com",
                             FirstName = "FirstName404",
@@ -5119,11 +5526,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName404",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("61c464e1-be15-4e5a-9e0b-20fe5b630106"),
+                            Id = new Guid("ecc3679a-b5d1-4a44-af4e-3e60dc405b08"),
                             Age = "10",
                             Email = "email405@gmail.com",
                             FirstName = "FirstName405",
@@ -5131,11 +5539,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName405",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("00be1f3e-f6ca-4f9a-b758-9aca5a18a19e"),
+                            Id = new Guid("00a33d19-6c2b-481a-8b3b-b172c8f320f8"),
                             Age = "10",
                             Email = "email406@gmail.com",
                             FirstName = "FirstName406",
@@ -5143,11 +5552,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName406",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("b3f768cc-daf3-4e6d-8244-b90ff3d15ce6"),
+                            Id = new Guid("9d05ecb8-2571-4e7f-ac56-9c7f8e337b50"),
                             Age = "10",
                             Email = "email407@gmail.com",
                             FirstName = "FirstName407",
@@ -5155,11 +5565,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName407",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("d00cc013-cc88-4d79-a314-95e6ae04096e"),
+                            Id = new Guid("9487abf9-f062-4532-a22f-45e48a8c080b"),
                             Age = "10",
                             Email = "email408@gmail.com",
                             FirstName = "FirstName408",
@@ -5167,11 +5578,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName408",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("8e24ec0b-795c-4651-9790-30d173b88ab0"),
+                            Id = new Guid("06d16f53-91c2-4e58-9a69-e979fbfb8bf9"),
                             Age = "10",
                             Email = "email409@gmail.com",
                             FirstName = "FirstName409",
@@ -5179,11 +5591,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName409",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("db0fcb50-e489-4274-839f-aeb6fa290f49"),
+                            Id = new Guid("52455344-7473-4bf2-8e88-c987207b0826"),
                             Age = "10",
                             Email = "email410@gmail.com",
                             FirstName = "FirstName410",
@@ -5191,11 +5604,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName410",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("f557a4ed-a44a-496d-bf2c-3f28dda5170e"),
+                            Id = new Guid("134c8ee3-2ca7-42d6-b4a7-ca1e3885e27e"),
                             Age = "10",
                             Email = "email411@gmail.com",
                             FirstName = "FirstName411",
@@ -5203,11 +5617,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName411",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("1541f389-72db-4cc4-93ca-e504f4285524"),
+                            Id = new Guid("24d190e8-224d-4c9b-ad9f-7f173acb62bc"),
                             Age = "10",
                             Email = "email412@gmail.com",
                             FirstName = "FirstName412",
@@ -5215,11 +5630,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName412",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("5d793506-87d0-4e0e-a858-1b2e0ee054ba"),
+                            Id = new Guid("c329ebd1-a60d-49d2-a363-fb2b3d80c089"),
                             Age = "10",
                             Email = "email413@gmail.com",
                             FirstName = "FirstName413",
@@ -5227,11 +5643,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName413",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("4b67a937-f214-4833-bb4b-2d9d44e3e647"),
+                            Id = new Guid("851a3625-d43f-47c6-9b6a-f46981ade087"),
                             Age = "10",
                             Email = "email414@gmail.com",
                             FirstName = "FirstName414",
@@ -5239,11 +5656,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName414",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("56c6f8b3-9c3d-45da-aed8-446a017278e2"),
+                            Id = new Guid("262e9040-d92e-4526-8bc2-09ecb0671ec2"),
                             Age = "10",
                             Email = "email415@gmail.com",
                             FirstName = "FirstName415",
@@ -5251,11 +5669,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName415",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("a77b675a-ee58-403f-bfd2-e5703cddf824"),
+                            Id = new Guid("5a74c0ca-2190-4499-af45-63b680c3f88e"),
                             Age = "10",
                             Email = "email416@gmail.com",
                             FirstName = "FirstName416",
@@ -5263,11 +5682,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName416",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("38fdbfaa-3138-4c89-b60a-694912c2ba72"),
+                            Id = new Guid("4f8f7f82-1efa-4fa1-8adf-51282c2ce3fa"),
                             Age = "10",
                             Email = "email417@gmail.com",
                             FirstName = "FirstName417",
@@ -5275,11 +5695,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName417",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("53aa2e02-8047-4bf6-926b-51e2410f76ad"),
+                            Id = new Guid("5b04945e-0a9c-4c10-b083-9b278c321b12"),
                             Age = "10",
                             Email = "email418@gmail.com",
                             FirstName = "FirstName418",
@@ -5287,11 +5708,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName418",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("3e6d4dd4-a87c-478b-8a9a-1d0b403f58b5"),
+                            Id = new Guid("e300a171-0ee6-4ba5-b6ed-56194cf72fc4"),
                             Age = "10",
                             Email = "email419@gmail.com",
                             FirstName = "FirstName419",
@@ -5299,11 +5721,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName419",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("4b3adf96-9055-49d6-8783-599cc4b2f01a"),
+                            Id = new Guid("3770c08c-98db-4315-ab14-0f523cf8dc42"),
                             Age = "10",
                             Email = "email420@gmail.com",
                             FirstName = "FirstName420",
@@ -5311,11 +5734,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName420",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("4e8dc209-54d0-472b-9789-7450c89e9b49"),
+                            Id = new Guid("c12dfc8d-6b4c-4ae4-989d-aab8dc22aa45"),
                             Age = "10",
                             Email = "email421@gmail.com",
                             FirstName = "FirstName421",
@@ -5323,11 +5747,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName421",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("a981f511-95e2-4985-9f28-a6ee76bd98ba"),
+                            Id = new Guid("d9efee6c-0461-4a55-896f-50a51caf77db"),
                             Age = "10",
                             Email = "email422@gmail.com",
                             FirstName = "FirstName422",
@@ -5335,11 +5760,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName422",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("bede2b2b-aa0e-4920-ac28-cfbcf2b805e0"),
+                            Id = new Guid("5991f6c2-9cbb-46de-9525-21f312c84dae"),
                             Age = "10",
                             Email = "email423@gmail.com",
                             FirstName = "FirstName423",
@@ -5347,11 +5773,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName423",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("de3e5644-1949-436c-9018-e99b031f57d4"),
+                            Id = new Guid("3f40bf19-f065-45b1-a83a-228b6bdc6299"),
                             Age = "10",
                             Email = "email424@gmail.com",
                             FirstName = "FirstName424",
@@ -5359,11 +5786,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName424",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("d11ab8eb-33b8-418d-bfee-a9384bef6faa"),
+                            Id = new Guid("b4fd2173-09ad-4275-a4a8-f8e48faa9438"),
                             Age = "10",
                             Email = "email425@gmail.com",
                             FirstName = "FirstName425",
@@ -5371,11 +5799,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName425",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("badf974b-1b20-459a-b660-f0b598dd62dc"),
+                            Id = new Guid("acad94de-edcd-4bfe-9d86-ac4703a11416"),
                             Age = "10",
                             Email = "email426@gmail.com",
                             FirstName = "FirstName426",
@@ -5383,11 +5812,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName426",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("b3cce20d-d479-46bb-ab47-7ed220792e49"),
+                            Id = new Guid("3ce32199-c836-4cb0-b789-1a3cfddaaa58"),
                             Age = "10",
                             Email = "email427@gmail.com",
                             FirstName = "FirstName427",
@@ -5395,11 +5825,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName427",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("13f76005-55de-4b72-914f-b849ed4220c7"),
+                            Id = new Guid("797819a0-d95e-4bef-987c-a6f55d884186"),
                             Age = "10",
                             Email = "email428@gmail.com",
                             FirstName = "FirstName428",
@@ -5407,11 +5838,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName428",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("fb76c236-9d83-4412-97e9-ddcb1f43758c"),
+                            Id = new Guid("028f9511-ee3c-43af-afb8-75635ca2fed4"),
                             Age = "10",
                             Email = "email429@gmail.com",
                             FirstName = "FirstName429",
@@ -5419,11 +5851,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName429",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("11ec241f-1298-4a52-a008-7b37aa1e6f35"),
+                            Id = new Guid("5e53682a-5efb-4bd1-b07e-f8b861d5af34"),
                             Age = "10",
                             Email = "email430@gmail.com",
                             FirstName = "FirstName430",
@@ -5431,11 +5864,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName430",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("d4dbb05c-ef65-4030-b6a1-6f7c48c1426d"),
+                            Id = new Guid("0086e0d1-9121-4733-a41f-085671468963"),
                             Age = "10",
                             Email = "email431@gmail.com",
                             FirstName = "FirstName431",
@@ -5443,11 +5877,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName431",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("059df4b5-cd07-4866-89d9-5e12e3b4fe44"),
+                            Id = new Guid("97e70be4-36e4-420e-846f-4293b90acc4f"),
                             Age = "10",
                             Email = "email432@gmail.com",
                             FirstName = "FirstName432",
@@ -5455,11 +5890,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName432",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("f7699207-e57d-4304-9d8a-bf87fd0d63f7"),
+                            Id = new Guid("2bbaff5d-a32a-48ca-a621-70fb61a5ca5a"),
                             Age = "10",
                             Email = "email433@gmail.com",
                             FirstName = "FirstName433",
@@ -5467,11 +5903,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName433",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("9a371e92-89a9-4763-be6e-06f1f15bcdcd"),
+                            Id = new Guid("c75d4ed8-8f05-43b7-b609-26bc13e0f34f"),
                             Age = "10",
                             Email = "email434@gmail.com",
                             FirstName = "FirstName434",
@@ -5479,11 +5916,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName434",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("2cae8d17-e3d9-4a96-baae-769682dc0687"),
+                            Id = new Guid("8aa97f23-db56-4df0-9cff-eb0578ba76de"),
                             Age = "10",
                             Email = "email435@gmail.com",
                             FirstName = "FirstName435",
@@ -5491,11 +5929,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName435",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("ea86e5cc-3ae9-47d4-a628-0a25b70fcec1"),
+                            Id = new Guid("1d56fe86-c9dd-45e8-b931-e64aec57dc7f"),
                             Age = "10",
                             Email = "email436@gmail.com",
                             FirstName = "FirstName436",
@@ -5503,11 +5942,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName436",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("f77b6ad5-d894-44f0-9438-a1ec1104e1d1"),
+                            Id = new Guid("078476e5-5d22-4555-abda-afcc9ae4282c"),
                             Age = "10",
                             Email = "email437@gmail.com",
                             FirstName = "FirstName437",
@@ -5515,11 +5955,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName437",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("b70f3b44-ecc8-487c-95ec-8da5548b2dc8"),
+                            Id = new Guid("725e0993-6a68-406f-a52b-bae7531f19ce"),
                             Age = "10",
                             Email = "email438@gmail.com",
                             FirstName = "FirstName438",
@@ -5527,11 +5968,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName438",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("a9b3a108-1549-4df2-82e7-d7a04c8e489c"),
+                            Id = new Guid("89fdb6ed-ec49-433d-908a-66d96725f6cd"),
                             Age = "10",
                             Email = "email439@gmail.com",
                             FirstName = "FirstName439",
@@ -5539,11 +5981,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName439",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("265ef4ec-ddb0-42a3-b4fd-add8b9fa71e9"),
+                            Id = new Guid("d28e1c27-7e0c-4042-be71-015bf6148a92"),
                             Age = "10",
                             Email = "email440@gmail.com",
                             FirstName = "FirstName440",
@@ -5551,11 +5994,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName440",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("96f2e2bb-14b1-4072-a690-33663f9bd277"),
+                            Id = new Guid("6da0ec72-913f-47bf-a55d-8fd8ba83bb3f"),
                             Age = "10",
                             Email = "email441@gmail.com",
                             FirstName = "FirstName441",
@@ -5563,11 +6007,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName441",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("9491107d-024a-45e8-96e0-acc2c76e0589"),
+                            Id = new Guid("f071e585-eb9e-41cb-8f81-e7e8b7046d43"),
                             Age = "10",
                             Email = "email442@gmail.com",
                             FirstName = "FirstName442",
@@ -5575,11 +6020,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName442",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("a41a22cc-79a2-45c1-ada8-03890bc5375a"),
+                            Id = new Guid("000fecab-5db1-4e88-803a-4bede3c00f3a"),
                             Age = "10",
                             Email = "email443@gmail.com",
                             FirstName = "FirstName443",
@@ -5587,11 +6033,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName443",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("b521d2f4-0078-417f-84ed-79307a5b7085"),
+                            Id = new Guid("9508c941-5c80-45c5-af23-73190c56cdae"),
                             Age = "10",
                             Email = "email444@gmail.com",
                             FirstName = "FirstName444",
@@ -5599,11 +6046,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName444",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("25b79887-3e4f-4f58-9176-c0b9f6bf4467"),
+                            Id = new Guid("19d9e9b1-4d5b-4773-b8db-98d6fb3857f8"),
                             Age = "10",
                             Email = "email445@gmail.com",
                             FirstName = "FirstName445",
@@ -5611,11 +6059,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName445",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("0d01c48c-57f8-44f0-8115-7ae1b655afe7"),
+                            Id = new Guid("5ac9645b-69f8-4645-bf21-829f5a66ff8a"),
                             Age = "10",
                             Email = "email446@gmail.com",
                             FirstName = "FirstName446",
@@ -5623,11 +6072,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName446",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("991c90d7-c70b-4529-a33c-4879cb4cf794"),
+                            Id = new Guid("ba76503f-fac5-4171-aa04-2e8a1214b78f"),
                             Age = "10",
                             Email = "email447@gmail.com",
                             FirstName = "FirstName447",
@@ -5635,11 +6085,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName447",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("70ad291e-0b6f-436c-a158-5d7f727a2f7d"),
+                            Id = new Guid("702be5ba-03e3-44e2-8b3d-2ef0a8ae6394"),
                             Age = "10",
                             Email = "email448@gmail.com",
                             FirstName = "FirstName448",
@@ -5647,11 +6098,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName448",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("8878efc1-ba6a-49ef-bbdb-c416502a8afd"),
+                            Id = new Guid("4e40bfcf-f814-4e81-a571-03633888aef7"),
                             Age = "10",
                             Email = "email449@gmail.com",
                             FirstName = "FirstName449",
@@ -5659,11 +6111,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName449",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("4ee3928b-b957-491e-a5b9-90af0bff79fe"),
+                            Id = new Guid("c43f7d69-43c0-4b40-a3c1-8493cacd9f1f"),
                             Age = "10",
                             Email = "email450@gmail.com",
                             FirstName = "FirstName450",
@@ -5671,11 +6124,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName450",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("891ab0f7-606b-4385-81f7-e1066077ac16"),
+                            Id = new Guid("031e5d32-afd2-424b-a7e6-8003dd6b8f64"),
                             Age = "10",
                             Email = "email451@gmail.com",
                             FirstName = "FirstName451",
@@ -5683,11 +6137,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName451",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("2da908f7-8358-4db1-b9ad-a8b94f9dccca"),
+                            Id = new Guid("0be7b232-604f-4ebe-ab80-2397374fdd52"),
                             Age = "10",
                             Email = "email452@gmail.com",
                             FirstName = "FirstName452",
@@ -5695,11 +6150,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName452",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("75d91637-d4a7-45f4-9493-8c8301f2a419"),
+                            Id = new Guid("07699d0b-ede9-4f22-b288-1854310cc606"),
                             Age = "10",
                             Email = "email453@gmail.com",
                             FirstName = "FirstName453",
@@ -5707,11 +6163,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName453",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("6b0346c9-2a08-4f93-ab6b-dd12319ba27f"),
+                            Id = new Guid("0f9ecaa4-0f20-45ab-94d8-e0c976f04380"),
                             Age = "10",
                             Email = "email454@gmail.com",
                             FirstName = "FirstName454",
@@ -5719,11 +6176,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName454",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("d0099646-a09f-4bc7-9173-ace06a23489b"),
+                            Id = new Guid("d033e5ba-7a34-4ff5-b13b-84729cb665a6"),
                             Age = "10",
                             Email = "email455@gmail.com",
                             FirstName = "FirstName455",
@@ -5731,11 +6189,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName455",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("bc4323c3-6f7f-41ba-a1e6-8ddff16b07ca"),
+                            Id = new Guid("0491881e-f36f-41b2-b543-fbb294bc427d"),
                             Age = "10",
                             Email = "email456@gmail.com",
                             FirstName = "FirstName456",
@@ -5743,11 +6202,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName456",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("7d8725aa-af93-4fa6-92b4-6c57345be676"),
+                            Id = new Guid("3ef175ca-d470-4f96-b35d-25783a0171ac"),
                             Age = "10",
                             Email = "email457@gmail.com",
                             FirstName = "FirstName457",
@@ -5755,11 +6215,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName457",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("19d4769a-56a5-4f13-88bf-7559ed90f998"),
+                            Id = new Guid("02998b4f-82c5-48ca-a074-d725faed2102"),
                             Age = "10",
                             Email = "email458@gmail.com",
                             FirstName = "FirstName458",
@@ -5767,11 +6228,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName458",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("600809c8-88d7-42d7-b9e1-85d037271165"),
+                            Id = new Guid("2faca365-950c-4897-b69d-fc84105b398e"),
                             Age = "10",
                             Email = "email459@gmail.com",
                             FirstName = "FirstName459",
@@ -5779,11 +6241,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName459",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("a1b9e841-6625-4065-a8e7-d4e89c854979"),
+                            Id = new Guid("3583d869-ff20-4fc3-a3fe-ddfd8c06be07"),
                             Age = "10",
                             Email = "email460@gmail.com",
                             FirstName = "FirstName460",
@@ -5791,11 +6254,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName460",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("b95b3cd2-1f7a-4b5d-8cb0-045a48ad0527"),
+                            Id = new Guid("8dc9099b-3b7a-4890-90e6-59c18f854c1e"),
                             Age = "10",
                             Email = "email461@gmail.com",
                             FirstName = "FirstName461",
@@ -5803,11 +6267,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName461",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("4a02dc57-f59f-46f7-a718-f07bd16127dc"),
+                            Id = new Guid("cff64959-5380-4985-a85e-29acaa298b0f"),
                             Age = "10",
                             Email = "email462@gmail.com",
                             FirstName = "FirstName462",
@@ -5815,11 +6280,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName462",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("749b8866-22ef-492a-b11e-0a118b43b1d7"),
+                            Id = new Guid("9059ebac-c373-4e42-8be5-712892a4b418"),
                             Age = "10",
                             Email = "email463@gmail.com",
                             FirstName = "FirstName463",
@@ -5827,11 +6293,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName463",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("8be746ed-ed89-4626-be88-3d95be9f4e5a"),
+                            Id = new Guid("db2592e2-bdb5-4cab-be4c-029f5d63a9ea"),
                             Age = "10",
                             Email = "email464@gmail.com",
                             FirstName = "FirstName464",
@@ -5839,11 +6306,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName464",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("aa972ac5-766d-41c2-960a-7645124933f3"),
+                            Id = new Guid("eeb6f8fd-df53-49a9-b138-046b03b8fb17"),
                             Age = "10",
                             Email = "email465@gmail.com",
                             FirstName = "FirstName465",
@@ -5851,11 +6319,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName465",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("78b7c227-7da7-45ff-a90a-e185b5718f93"),
+                            Id = new Guid("086d9c5d-d914-47a5-b723-05e689d1337d"),
                             Age = "10",
                             Email = "email466@gmail.com",
                             FirstName = "FirstName466",
@@ -5863,11 +6332,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName466",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("7f350366-17f8-4be5-bfa4-17971005644c"),
+                            Id = new Guid("e3202f1e-b7ea-4f52-b2b6-47e6cabcff3f"),
                             Age = "10",
                             Email = "email467@gmail.com",
                             FirstName = "FirstName467",
@@ -5875,11 +6345,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName467",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("9e599c1e-2016-4967-931d-4b5a4d0a0765"),
+                            Id = new Guid("5298553d-9193-4327-9ba8-55917e49e403"),
                             Age = "10",
                             Email = "email468@gmail.com",
                             FirstName = "FirstName468",
@@ -5887,11 +6358,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName468",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("43363930-83a9-4683-9665-c871d725d05e"),
+                            Id = new Guid("e0d86538-dc11-42ec-900f-5bed61ff7d8f"),
                             Age = "10",
                             Email = "email469@gmail.com",
                             FirstName = "FirstName469",
@@ -5899,11 +6371,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName469",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("a621a67c-70dd-4495-bede-90d3b034fc65"),
+                            Id = new Guid("b86df1e1-9b74-4441-a363-1c65ec03b450"),
                             Age = "10",
                             Email = "email470@gmail.com",
                             FirstName = "FirstName470",
@@ -5911,11 +6384,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName470",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("77875b7b-b5ef-4eb3-b872-9b408b865e48"),
+                            Id = new Guid("f25acdb9-f229-4812-bc55-5e609de052d1"),
                             Age = "10",
                             Email = "email471@gmail.com",
                             FirstName = "FirstName471",
@@ -5923,11 +6397,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName471",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("a1e49b2c-e436-4825-8c10-57a6cd97a517"),
+                            Id = new Guid("f1c39ab4-6aa6-4229-a27d-84e95056a555"),
                             Age = "10",
                             Email = "email472@gmail.com",
                             FirstName = "FirstName472",
@@ -5935,11 +6410,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName472",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("ed88730e-5c31-4a09-b730-a18915139de2"),
+                            Id = new Guid("81a30091-1da1-443a-8af4-6c8fac781309"),
                             Age = "10",
                             Email = "email473@gmail.com",
                             FirstName = "FirstName473",
@@ -5947,11 +6423,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName473",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("c9a5c664-4e6a-482c-a7d2-680326449fc0"),
+                            Id = new Guid("be1fbec4-89d5-4461-9b03-8d066f3742fa"),
                             Age = "10",
                             Email = "email474@gmail.com",
                             FirstName = "FirstName474",
@@ -5959,11 +6436,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName474",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("580511dc-e151-4b08-ba2f-e788329860d8"),
+                            Id = new Guid("b07c7932-c7d6-4496-bd72-5f319e461d0a"),
                             Age = "10",
                             Email = "email475@gmail.com",
                             FirstName = "FirstName475",
@@ -5971,11 +6449,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName475",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("db56be2c-4679-4dcf-9b01-fd875a3fde84"),
+                            Id = new Guid("c3c7abb3-7fdb-4f9d-abb2-0e2326813ac9"),
                             Age = "10",
                             Email = "email476@gmail.com",
                             FirstName = "FirstName476",
@@ -5983,11 +6462,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName476",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("d348dbea-cbf2-422b-82d3-18b3452e5678"),
+                            Id = new Guid("74e14049-1a4f-4968-84ce-14b13b6a3379"),
                             Age = "10",
                             Email = "email477@gmail.com",
                             FirstName = "FirstName477",
@@ -5995,11 +6475,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName477",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("c78075c0-6945-4e98-9a83-ebde0f037155"),
+                            Id = new Guid("33d500a9-f643-48a8-a462-6e0f97495b27"),
                             Age = "10",
                             Email = "email478@gmail.com",
                             FirstName = "FirstName478",
@@ -6007,11 +6488,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName478",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("a5d93ff8-6739-41ea-9dfd-492d8eb8c978"),
+                            Id = new Guid("c83965e7-9bbe-49c5-af72-46287c953f78"),
                             Age = "10",
                             Email = "email479@gmail.com",
                             FirstName = "FirstName479",
@@ -6019,11 +6501,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName479",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("52e794c1-2bf8-41d3-aa4c-208c617f482b"),
+                            Id = new Guid("4d53f841-1a04-4d88-a266-18300d44c410"),
                             Age = "10",
                             Email = "email480@gmail.com",
                             FirstName = "FirstName480",
@@ -6031,11 +6514,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName480",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("eaa20a3c-9106-4e56-a627-22923cfe04f7"),
+                            Id = new Guid("1c099ca0-e2f7-43ff-ac67-d67cbea5bc50"),
                             Age = "10",
                             Email = "email481@gmail.com",
                             FirstName = "FirstName481",
@@ -6043,11 +6527,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName481",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("96bb451b-afa0-409a-8374-575e6a1104fe"),
+                            Id = new Guid("b5680fa8-022a-4ce1-9344-a8773ca28c54"),
                             Age = "10",
                             Email = "email482@gmail.com",
                             FirstName = "FirstName482",
@@ -6055,11 +6540,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName482",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("8c589ee1-0769-4c77-993f-29fcd608a403"),
+                            Id = new Guid("5598030b-c28e-43fa-8d89-a6f862f11e7e"),
                             Age = "10",
                             Email = "email483@gmail.com",
                             FirstName = "FirstName483",
@@ -6067,11 +6553,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName483",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("1fa9c663-9667-4586-b79d-fb9aeaa9e927"),
+                            Id = new Guid("e04ac77e-ac31-4cfd-88d3-e8a6015d957b"),
                             Age = "10",
                             Email = "email484@gmail.com",
                             FirstName = "FirstName484",
@@ -6079,11 +6566,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName484",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("cca6a5fe-54e0-4703-8424-f1f5b44ddebd"),
+                            Id = new Guid("d1d61ed7-fe8a-44b1-98cf-014c48d0b846"),
                             Age = "10",
                             Email = "email485@gmail.com",
                             FirstName = "FirstName485",
@@ -6091,11 +6579,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName485",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("1adc9a91-33e4-4951-b8c3-57fc2294698a"),
+                            Id = new Guid("5caea083-fa29-4eea-9564-b116b0cc140b"),
                             Age = "10",
                             Email = "email486@gmail.com",
                             FirstName = "FirstName486",
@@ -6103,11 +6592,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName486",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("a1300fae-6f1a-4b35-9c10-ed4f71e30bfb"),
+                            Id = new Guid("9b100c91-685b-419e-98db-0e98f3d9b16f"),
                             Age = "10",
                             Email = "email487@gmail.com",
                             FirstName = "FirstName487",
@@ -6115,11 +6605,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName487",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("8a3be8e5-0186-46e3-80c0-8159da9febd3"),
+                            Id = new Guid("a6cdfee8-8007-4bc3-aa6b-bb91c9da0c6c"),
                             Age = "10",
                             Email = "email488@gmail.com",
                             FirstName = "FirstName488",
@@ -6127,11 +6618,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName488",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("f7b68edf-9056-413c-9999-e2a3a2074e75"),
+                            Id = new Guid("12a59d07-15ee-4696-856d-bbd44ddc82e4"),
                             Age = "10",
                             Email = "email489@gmail.com",
                             FirstName = "FirstName489",
@@ -6139,11 +6631,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName489",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("2c693437-b41a-475f-9ef1-970220c6e2f4"),
+                            Id = new Guid("729eaf25-4660-4cb5-a298-130e0c855bec"),
                             Age = "10",
                             Email = "email490@gmail.com",
                             FirstName = "FirstName490",
@@ -6151,11 +6644,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName490",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("e3da4910-cf6e-447f-86ca-53efe4c287a8"),
+                            Id = new Guid("b7fbeb9f-8c98-45c8-9a26-fe59f345b8f2"),
                             Age = "10",
                             Email = "email491@gmail.com",
                             FirstName = "FirstName491",
@@ -6163,11 +6657,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName491",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("af6e6c80-335b-4953-a701-72dd7bcedb77"),
+                            Id = new Guid("895762fa-1269-4978-9af9-5d1006b8186d"),
                             Age = "10",
                             Email = "email492@gmail.com",
                             FirstName = "FirstName492",
@@ -6175,11 +6670,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName492",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("07a18148-655d-4fbb-9fd7-5d0a94f04934"),
+                            Id = new Guid("6d527d81-2d3c-42c6-a4b6-2488241f98d4"),
                             Age = "10",
                             Email = "email493@gmail.com",
                             FirstName = "FirstName493",
@@ -6187,11 +6683,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName493",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("8bc1a3b1-a9dd-4e26-954a-f66a9142310c"),
+                            Id = new Guid("591f37f1-dce5-47b8-a267-6d528b7d36a7"),
                             Age = "10",
                             Email = "email494@gmail.com",
                             FirstName = "FirstName494",
@@ -6199,11 +6696,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName494",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("6f1cea3e-f0be-4ead-9072-63e19e467556"),
+                            Id = new Guid("77179bdb-451f-4d05-8fdc-87475a2a7611"),
                             Age = "10",
                             Email = "email495@gmail.com",
                             FirstName = "FirstName495",
@@ -6211,11 +6709,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName495",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("81447904-1c89-4cf6-b6de-9da2c57a0e53"),
+                            Id = new Guid("f52dff27-385f-4bab-93bb-9be482cb5613"),
                             Age = "10",
                             Email = "email496@gmail.com",
                             FirstName = "FirstName496",
@@ -6223,11 +6722,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName496",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("15b77e63-769e-416b-9e61-20ead07ca619"),
+                            Id = new Guid("d5e9c3fb-84cd-425e-96ff-b73ac91250f8"),
                             Age = "10",
                             Email = "email497@gmail.com",
                             FirstName = "FirstName497",
@@ -6235,11 +6735,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName497",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("27e9e824-570e-432d-a03f-8fc0f335f0eb"),
+                            Id = new Guid("689c862c-2227-4a90-967d-d7e25c65430d"),
                             Age = "10",
                             Email = "email498@gmail.com",
                             FirstName = "FirstName498",
@@ -6247,11 +6748,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName498",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("bff3237a-1ad8-4e39-aa98-98a6510c19c2"),
+                            Id = new Guid("5c7d1f24-a562-4f97-b51d-49b9424a01df"),
                             Age = "10",
                             Email = "email499@gmail.com",
                             FirstName = "FirstName499",
@@ -6259,11 +6761,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName499",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("cc615595-7468-4d78-b6b1-6f759f23c289"),
+                            Id = new Guid("ef1f0e97-0135-46a2-9cd4-3dc0b9434d3a"),
                             Age = "10",
                             Email = "email500@gmail.com",
                             FirstName = "FirstName500",
@@ -6271,11 +6774,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName500",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("b7937d70-8feb-440d-9a22-74053d05b112"),
+                            Id = new Guid("01837d29-b774-4f97-9791-5f8c88c1b10f"),
                             Age = "10",
                             Email = "email501@gmail.com",
                             FirstName = "FirstName501",
@@ -6283,11 +6787,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName501",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("ef841775-baae-4400-817d-9ce3bc32f477"),
+                            Id = new Guid("2f3cc793-bd0d-4a04-bb9a-d3f89689e252"),
                             Age = "10",
                             Email = "email502@gmail.com",
                             FirstName = "FirstName502",
@@ -6295,11 +6800,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName502",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("0b8c9142-6f42-4c71-8a08-407944d074a2"),
+                            Id = new Guid("a7c59f80-0cc0-432c-a50c-eb2b03dddca0"),
                             Age = "10",
                             Email = "email503@gmail.com",
                             FirstName = "FirstName503",
@@ -6307,11 +6813,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName503",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("dbc63ec4-e07d-418a-a6d9-2e0525262b02"),
+                            Id = new Guid("57ab34b6-874b-4046-a160-3241396b0572"),
                             Age = "10",
                             Email = "email504@gmail.com",
                             FirstName = "FirstName504",
@@ -6319,11 +6826,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName504",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("fe2177aa-3997-4dff-8440-d9e806a79c7f"),
+                            Id = new Guid("e051a41c-33db-4737-acb5-f6f31fb9cbc7"),
                             Age = "10",
                             Email = "email505@gmail.com",
                             FirstName = "FirstName505",
@@ -6331,11 +6839,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName505",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("581b9b63-7dbf-44e0-8d65-5762fb1fa41c"),
+                            Id = new Guid("f2076dd1-c702-4c97-a73d-b9033b16eb40"),
                             Age = "10",
                             Email = "email506@gmail.com",
                             FirstName = "FirstName506",
@@ -6343,11 +6852,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName506",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("88806c84-1445-4d35-89bf-b40b6bacf4b4"),
+                            Id = new Guid("f6e2df9f-a245-44e2-83fe-69e37c5305e9"),
                             Age = "10",
                             Email = "email507@gmail.com",
                             FirstName = "FirstName507",
@@ -6355,11 +6865,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName507",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("b894e6fa-db46-44b8-b854-d13c6bb9f1be"),
+                            Id = new Guid("959338f3-aae3-4b80-a156-d41ad1f78f0d"),
                             Age = "10",
                             Email = "email508@gmail.com",
                             FirstName = "FirstName508",
@@ -6367,11 +6878,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName508",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("d1dd5435-eb18-49d4-875d-f731c473c8a6"),
+                            Id = new Guid("aa5bb22a-cd9c-4677-8399-cb0a707be93e"),
                             Age = "10",
                             Email = "email509@gmail.com",
                             FirstName = "FirstName509",
@@ -6379,11 +6891,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName509",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("b6a8fd08-7349-4c9e-b384-8ede5c68f613"),
+                            Id = new Guid("ff41a795-6fa1-40ce-8df3-374dfdf0561e"),
                             Age = "10",
                             Email = "email510@gmail.com",
                             FirstName = "FirstName510",
@@ -6391,11 +6904,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName510",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("fe21a440-594f-49a4-87b7-008a86ba17bd"),
+                            Id = new Guid("100084d1-8a31-4c1b-a08f-322d25d55681"),
                             Age = "10",
                             Email = "email511@gmail.com",
                             FirstName = "FirstName511",
@@ -6403,11 +6917,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName511",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("a5194686-2ab6-46b7-a0f2-e8b6a442f658"),
+                            Id = new Guid("280f4457-f42c-4e2d-adce-ad2c5cdb2797"),
                             Age = "10",
                             Email = "email512@gmail.com",
                             FirstName = "FirstName512",
@@ -6415,11 +6930,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName512",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("c2864717-0c22-42b3-8b1a-4c547e106e1a"),
+                            Id = new Guid("0704927e-3915-4e4a-969b-36a601f76680"),
                             Age = "10",
                             Email = "email513@gmail.com",
                             FirstName = "FirstName513",
@@ -6427,11 +6943,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName513",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("fa33e1c8-ca86-4d1c-a489-f1b7b001a640"),
+                            Id = new Guid("bf68a00d-7cb0-4836-acc4-6c7fe2b96dd2"),
                             Age = "10",
                             Email = "email514@gmail.com",
                             FirstName = "FirstName514",
@@ -6439,11 +6956,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName514",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("39773f64-3247-4c4e-bd2e-87d660b3967e"),
+                            Id = new Guid("203dd309-d7f1-4bc4-89c5-30da6dd30921"),
                             Age = "10",
                             Email = "email515@gmail.com",
                             FirstName = "FirstName515",
@@ -6451,11 +6969,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName515",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("d749fdc3-e353-407b-8c42-4a725913472a"),
+                            Id = new Guid("dea199ba-0228-4ce4-b29c-f3886b15568f"),
                             Age = "10",
                             Email = "email516@gmail.com",
                             FirstName = "FirstName516",
@@ -6463,11 +6982,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName516",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("2b9502e9-5f3f-44d6-b767-debf9cf8f7f7"),
+                            Id = new Guid("22345ef6-704b-4295-9edc-de003eacf1e0"),
                             Age = "10",
                             Email = "email517@gmail.com",
                             FirstName = "FirstName517",
@@ -6475,11 +6995,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName517",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("d4f34a33-afc3-4f26-9eb0-1c33009d9934"),
+                            Id = new Guid("c636d255-5c84-40c2-a0b6-f69f8f13df3c"),
                             Age = "10",
                             Email = "email518@gmail.com",
                             FirstName = "FirstName518",
@@ -6487,11 +7008,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName518",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("71342998-9cb8-49ca-9d7e-4edced3ddb36"),
+                            Id = new Guid("446cfbd4-6a1f-4dfc-a304-42ff453f74de"),
                             Age = "10",
                             Email = "email519@gmail.com",
                             FirstName = "FirstName519",
@@ -6499,11 +7021,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName519",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("cff375c7-e2e2-4c28-a9ab-d92b56f9d10e"),
+                            Id = new Guid("90937a37-6090-4241-b716-eda39a1a6957"),
                             Age = "10",
                             Email = "email520@gmail.com",
                             FirstName = "FirstName520",
@@ -6511,11 +7034,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName520",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("ed05d4bb-ed57-495d-a7e5-87f27fb44e0d"),
+                            Id = new Guid("cdb05c17-7d05-4121-be3e-5e449ab5dc82"),
                             Age = "10",
                             Email = "email521@gmail.com",
                             FirstName = "FirstName521",
@@ -6523,11 +7047,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName521",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("bbf78533-806e-4dcb-a4f4-4e3bf89eae33"),
+                            Id = new Guid("42abf750-d907-4c88-8bf5-637f8c2229da"),
                             Age = "10",
                             Email = "email522@gmail.com",
                             FirstName = "FirstName522",
@@ -6535,11 +7060,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName522",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("f401ece0-d360-4d2c-95e6-5cdf0ef62ae2"),
+                            Id = new Guid("9f3cd85b-8b4f-4ac8-980d-51a65c38af36"),
                             Age = "10",
                             Email = "email523@gmail.com",
                             FirstName = "FirstName523",
@@ -6547,11 +7073,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName523",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("41e74a59-8d4b-487f-a966-f5fd0e5b940f"),
+                            Id = new Guid("66da90f0-b52b-40c6-9917-7ba9b96df182"),
                             Age = "10",
                             Email = "email524@gmail.com",
                             FirstName = "FirstName524",
@@ -6559,11 +7086,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName524",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("fd1b8151-70d8-4231-86f2-c9b8798e202d"),
+                            Id = new Guid("55aec6a6-eb7b-4d98-a660-91c59657bb9e"),
                             Age = "10",
                             Email = "email525@gmail.com",
                             FirstName = "FirstName525",
@@ -6571,11 +7099,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName525",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("ddc80772-b6dd-4630-928f-7071a782016c"),
+                            Id = new Guid("3b53eaed-0294-4ad4-aa49-b22c0c91eb98"),
                             Age = "10",
                             Email = "email526@gmail.com",
                             FirstName = "FirstName526",
@@ -6583,11 +7112,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName526",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("8659eccf-140f-425b-84b5-eb99e6fc9cfa"),
+                            Id = new Guid("cf65fc82-3194-4c4f-b948-c84d864b945e"),
                             Age = "10",
                             Email = "email527@gmail.com",
                             FirstName = "FirstName527",
@@ -6595,11 +7125,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName527",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("96122433-8776-48c3-bf03-02184d9dcefa"),
+                            Id = new Guid("8d575864-031c-4ce4-9e63-94ca27f56410"),
                             Age = "10",
                             Email = "email528@gmail.com",
                             FirstName = "FirstName528",
@@ -6607,11 +7138,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName528",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("c2f192e5-1a4b-4382-9509-26f35ba9f322"),
+                            Id = new Guid("a745157c-8d97-45e8-8205-4390bcf475e5"),
                             Age = "10",
                             Email = "email529@gmail.com",
                             FirstName = "FirstName529",
@@ -6619,11 +7151,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName529",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("f4c949e8-bba9-4c84-8834-872b28ac45a9"),
+                            Id = new Guid("dc33e5f7-9f13-4111-b0d8-4fda53b55bf1"),
                             Age = "10",
                             Email = "email530@gmail.com",
                             FirstName = "FirstName530",
@@ -6631,11 +7164,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName530",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("3211897a-6922-418c-b746-6865028cac46"),
+                            Id = new Guid("db405e06-c818-4d1d-86e5-9b32809d08c5"),
                             Age = "10",
                             Email = "email531@gmail.com",
                             FirstName = "FirstName531",
@@ -6643,11 +7177,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName531",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("e4e0782f-9040-4f21-8ee5-f4551da9e6a4"),
+                            Id = new Guid("50fb795b-94d0-46bd-8aa0-ca03165fbda4"),
                             Age = "10",
                             Email = "email532@gmail.com",
                             FirstName = "FirstName532",
@@ -6655,11 +7190,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName532",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("31f3b1f2-85cd-4f7e-befc-506eec6a1ec0"),
+                            Id = new Guid("4ae8bfdb-8eae-4018-ae48-88684940a717"),
                             Age = "10",
                             Email = "email533@gmail.com",
                             FirstName = "FirstName533",
@@ -6667,11 +7203,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName533",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("3e1d5d10-8bcb-4bb7-9180-253a9e6df75c"),
+                            Id = new Guid("9f5bf401-05cb-419b-a16a-932891b5af32"),
                             Age = "10",
                             Email = "email534@gmail.com",
                             FirstName = "FirstName534",
@@ -6679,11 +7216,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName534",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("42b1463d-d0bb-4d6a-9656-a57d9daf2a77"),
+                            Id = new Guid("196ba6d1-5192-47ef-8c03-8a229f207511"),
                             Age = "10",
                             Email = "email535@gmail.com",
                             FirstName = "FirstName535",
@@ -6691,11 +7229,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName535",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("498edf09-cae5-4e33-a524-c7b526f71c8c"),
+                            Id = new Guid("856fdb52-2240-400c-9d30-ede7c9f7c478"),
                             Age = "10",
                             Email = "email536@gmail.com",
                             FirstName = "FirstName536",
@@ -6703,11 +7242,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName536",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("8c9c88b3-4c21-46ee-8613-7d149aaa0568"),
+                            Id = new Guid("6fa0e0ca-a337-42ba-8694-cd9172134bf7"),
                             Age = "10",
                             Email = "email537@gmail.com",
                             FirstName = "FirstName537",
@@ -6715,11 +7255,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName537",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("2ef84067-fcef-455e-8180-3e506f7351e8"),
+                            Id = new Guid("7f341dc5-0da5-492f-865f-773f7a24b51d"),
                             Age = "10",
                             Email = "email538@gmail.com",
                             FirstName = "FirstName538",
@@ -6727,11 +7268,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName538",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("9cfb9d3f-c02f-4253-90dc-b190ddc0b428"),
+                            Id = new Guid("abf9e95d-b45b-48bf-bf12-d6c40a648417"),
                             Age = "10",
                             Email = "email539@gmail.com",
                             FirstName = "FirstName539",
@@ -6739,11 +7281,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName539",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("434822a0-d25b-4a62-8a80-163ec350ea40"),
+                            Id = new Guid("faeaa9c4-1824-4f6f-9954-ce98f2b69311"),
                             Age = "10",
                             Email = "email540@gmail.com",
                             FirstName = "FirstName540",
@@ -6751,11 +7294,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName540",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("4b27a566-0f91-43d5-87a7-a9b2bd859953"),
+                            Id = new Guid("b82af2c6-e555-4d27-aa8c-444b97711a12"),
                             Age = "10",
                             Email = "email541@gmail.com",
                             FirstName = "FirstName541",
@@ -6763,11 +7307,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName541",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("69f043f0-c2d6-44f9-b8bd-5eedc693d8d7"),
+                            Id = new Guid("624affc3-c1bd-40ac-b75a-48f1ca17402b"),
                             Age = "10",
                             Email = "email542@gmail.com",
                             FirstName = "FirstName542",
@@ -6775,11 +7320,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName542",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("7edfa9cc-6c0c-402d-873e-6dbd4e93b3c0"),
+                            Id = new Guid("4e4a83b5-c957-47fe-9380-ba93a7dd58f3"),
                             Age = "10",
                             Email = "email543@gmail.com",
                             FirstName = "FirstName543",
@@ -6787,11 +7333,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName543",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("ea5cad02-0c9f-4c40-8841-18e9fb314f21"),
+                            Id = new Guid("57bd00cd-9f9e-4690-856a-0d391b6ac272"),
                             Age = "10",
                             Email = "email544@gmail.com",
                             FirstName = "FirstName544",
@@ -6799,11 +7346,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName544",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("ea5f6f3b-e866-4d91-8b74-18a2718e81e0"),
+                            Id = new Guid("e42120ca-8ffb-4fc8-91cf-94d2f395dcd5"),
                             Age = "10",
                             Email = "email545@gmail.com",
                             FirstName = "FirstName545",
@@ -6811,11 +7359,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName545",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("47871307-49c5-4db7-a5ff-4895316c108d"),
+                            Id = new Guid("c6e20b4e-263d-446c-aada-1f6e0796bcef"),
                             Age = "10",
                             Email = "email546@gmail.com",
                             FirstName = "FirstName546",
@@ -6823,11 +7372,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName546",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("d880554d-e2c2-48a6-bc5a-01cd167b1544"),
+                            Id = new Guid("d537a9cd-db84-44ec-a6a4-d85903cd1479"),
                             Age = "10",
                             Email = "email547@gmail.com",
                             FirstName = "FirstName547",
@@ -6835,11 +7385,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName547",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("e2ec9a08-2291-4e3f-896b-3b920897dd12"),
+                            Id = new Guid("8e175a3f-38dc-4009-b184-05082eec0d0b"),
                             Age = "10",
                             Email = "email548@gmail.com",
                             FirstName = "FirstName548",
@@ -6847,11 +7398,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName548",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("7c767d67-a198-451f-8d4e-67d88135b9b3"),
+                            Id = new Guid("c84f4f60-d44f-48d9-8f0d-fea8eec52b9f"),
                             Age = "10",
                             Email = "email549@gmail.com",
                             FirstName = "FirstName549",
@@ -6859,11 +7411,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName549",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("9b8ccb56-d5a1-4c49-a95f-1d17bf96e54d"),
+                            Id = new Guid("f2ab527a-cc73-49ef-936f-e8a292f6bedc"),
                             Age = "10",
                             Email = "email550@gmail.com",
                             FirstName = "FirstName550",
@@ -6871,11 +7424,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName550",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("236009c7-dcf9-4155-91d0-f545116ebbfe"),
+                            Id = new Guid("75b6c4d3-11ad-4fb6-a7ba-3a0ec8d7e931"),
                             Age = "10",
                             Email = "email551@gmail.com",
                             FirstName = "FirstName551",
@@ -6883,11 +7437,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName551",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("0a9d4dc9-8e97-45c7-89c7-5c39395d8835"),
+                            Id = new Guid("be93a9b1-b75f-4728-a936-22955f739803"),
                             Age = "10",
                             Email = "email552@gmail.com",
                             FirstName = "FirstName552",
@@ -6895,11 +7450,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName552",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("e2c294aa-6e27-45e2-8748-1c2c07f8e385"),
+                            Id = new Guid("efe5e82a-401a-4834-95aa-1ac5d88ae177"),
                             Age = "10",
                             Email = "email553@gmail.com",
                             FirstName = "FirstName553",
@@ -6907,11 +7463,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName553",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("2d749e53-81f6-484a-b023-1ec77a745f59"),
+                            Id = new Guid("25bba324-b2a0-449c-86ca-c24974bd78d2"),
                             Age = "10",
                             Email = "email554@gmail.com",
                             FirstName = "FirstName554",
@@ -6919,11 +7476,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName554",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("f312c95f-2fe1-44ef-b903-933ee26b79fa"),
+                            Id = new Guid("2b182852-81a5-45f0-bcbd-23db6b818798"),
                             Age = "10",
                             Email = "email555@gmail.com",
                             FirstName = "FirstName555",
@@ -6931,11 +7489,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName555",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("6c15f2ed-2590-4f1b-94fc-a2cdb144c355"),
+                            Id = new Guid("8597c6a1-14a2-47c2-ae38-69dda9014b48"),
                             Age = "10",
                             Email = "email556@gmail.com",
                             FirstName = "FirstName556",
@@ -6943,11 +7502,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName556",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("5e542360-1ed3-483b-b329-2dbb8a4ebcda"),
+                            Id = new Guid("0216b10f-3594-46e1-ad9d-b2374fb35a53"),
                             Age = "10",
                             Email = "email557@gmail.com",
                             FirstName = "FirstName557",
@@ -6955,11 +7515,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName557",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("32440edb-2b67-4b20-9bce-e2aee44c40bb"),
+                            Id = new Guid("c436c2c7-c3b2-47ae-a4e1-a102729e3e8a"),
                             Age = "10",
                             Email = "email558@gmail.com",
                             FirstName = "FirstName558",
@@ -6967,11 +7528,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName558",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("900d6ce1-ad0a-4371-8982-aab4cb870e5b"),
+                            Id = new Guid("5d472a9e-1f0c-4960-a77b-1c709b3cb2a6"),
                             Age = "10",
                             Email = "email559@gmail.com",
                             FirstName = "FirstName559",
@@ -6979,11 +7541,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName559",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("a766a6fa-629a-480e-bd4c-f28653450414"),
+                            Id = new Guid("634a234d-4d60-4bbd-81ae-47f54848dc2f"),
                             Age = "10",
                             Email = "email560@gmail.com",
                             FirstName = "FirstName560",
@@ -6991,11 +7554,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName560",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("b4d1ef8e-3ae3-4976-b26d-6fb70b5e5ba2"),
+                            Id = new Guid("680736e6-c456-43f0-b373-2ad41ffc4e53"),
                             Age = "10",
                             Email = "email561@gmail.com",
                             FirstName = "FirstName561",
@@ -7003,11 +7567,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName561",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("c6b7492a-af02-48d3-a4b7-afd2db3e4539"),
+                            Id = new Guid("83710e64-5ddd-4d03-b3ea-f3af1caad088"),
                             Age = "10",
                             Email = "email562@gmail.com",
                             FirstName = "FirstName562",
@@ -7015,11 +7580,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName562",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("d70415b6-5752-49ac-a158-b94de5bf0c40"),
+                            Id = new Guid("3004158d-a359-4724-a8f9-544030e1edd5"),
                             Age = "10",
                             Email = "email563@gmail.com",
                             FirstName = "FirstName563",
@@ -7027,11 +7593,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName563",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("b8f10030-9352-44e6-b47e-9e08a6bc69a0"),
+                            Id = new Guid("80db6e51-3373-48da-8467-81308d444907"),
                             Age = "10",
                             Email = "email564@gmail.com",
                             FirstName = "FirstName564",
@@ -7039,11 +7606,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName564",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("7106aeb9-2e03-40c3-8711-bdff3aab3cae"),
+                            Id = new Guid("f1cc5428-6e5e-4b43-91b0-77f118367817"),
                             Age = "10",
                             Email = "email565@gmail.com",
                             FirstName = "FirstName565",
@@ -7051,11 +7619,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName565",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("5ff16acb-24f0-4933-885d-119314319ed8"),
+                            Id = new Guid("ce10a433-7b7d-4178-b105-592806652a2a"),
                             Age = "10",
                             Email = "email566@gmail.com",
                             FirstName = "FirstName566",
@@ -7063,11 +7632,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName566",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("c5f2edad-6f31-49ac-8e9d-526e78c42d15"),
+                            Id = new Guid("4b6393f0-0df7-4af1-b37f-6493fbaf10bb"),
                             Age = "10",
                             Email = "email567@gmail.com",
                             FirstName = "FirstName567",
@@ -7075,11 +7645,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName567",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("53705d80-36e2-4a4d-ba63-83a86e566719"),
+                            Id = new Guid("7b1308b9-347e-4c74-b557-c02da765d44c"),
                             Age = "10",
                             Email = "email568@gmail.com",
                             FirstName = "FirstName568",
@@ -7087,11 +7658,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName568",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("80e383c4-36e3-431c-8ef8-d38718843bd0"),
+                            Id = new Guid("633aa803-0078-45f9-8ae6-1977dcac8422"),
                             Age = "10",
                             Email = "email569@gmail.com",
                             FirstName = "FirstName569",
@@ -7099,11 +7671,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName569",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("d742ccef-545a-42c9-8ef0-97bb4d8b5836"),
+                            Id = new Guid("78ec4f9c-b045-4905-8a1e-2a87f620ee1f"),
                             Age = "10",
                             Email = "email570@gmail.com",
                             FirstName = "FirstName570",
@@ -7111,11 +7684,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName570",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("fe4a4989-3cf6-4c97-8899-9a89ad23f647"),
+                            Id = new Guid("f648b48c-826a-4ec6-96ec-498d64c50d6f"),
                             Age = "10",
                             Email = "email571@gmail.com",
                             FirstName = "FirstName571",
@@ -7123,11 +7697,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName571",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("170bb688-27b2-4f68-8ebd-b20a7d66689c"),
+                            Id = new Guid("4920e93d-473f-4afa-8b21-05a876c4f03d"),
                             Age = "10",
                             Email = "email572@gmail.com",
                             FirstName = "FirstName572",
@@ -7135,11 +7710,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName572",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("ab55c745-2c22-4523-ba25-2acf6fb563e7"),
+                            Id = new Guid("d481dba5-b32f-400d-b8f2-9ff40a472f88"),
                             Age = "10",
                             Email = "email573@gmail.com",
                             FirstName = "FirstName573",
@@ -7147,11 +7723,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName573",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("ee88873e-5a5e-49fa-bc22-018a6f82b962"),
+                            Id = new Guid("f572aa32-4d7b-40ec-9b24-5143351474c9"),
                             Age = "10",
                             Email = "email574@gmail.com",
                             FirstName = "FirstName574",
@@ -7159,11 +7736,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName574",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("3155249d-7a63-4fd3-8e76-446ea94e8453"),
+                            Id = new Guid("9cc4e987-87a7-4769-958c-ed0a47dfd1f1"),
                             Age = "10",
                             Email = "email575@gmail.com",
                             FirstName = "FirstName575",
@@ -7171,11 +7749,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName575",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("f1e517f9-2ba6-48ad-ac84-5cb8f674758f"),
+                            Id = new Guid("a7cd3b88-3948-4d94-b4ff-bb19bfb0b6d1"),
                             Age = "10",
                             Email = "email576@gmail.com",
                             FirstName = "FirstName576",
@@ -7183,11 +7762,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName576",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("06306cd6-efa8-409e-ba91-d36c308e9b56"),
+                            Id = new Guid("5529ca21-0fe8-42bc-a509-3abbb48105ed"),
                             Age = "10",
                             Email = "email577@gmail.com",
                             FirstName = "FirstName577",
@@ -7195,11 +7775,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName577",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("bdfe971d-35bb-4c62-9c51-7da2cfcd40d2"),
+                            Id = new Guid("55667e48-1f04-444e-b685-9e162bae8c98"),
                             Age = "10",
                             Email = "email578@gmail.com",
                             FirstName = "FirstName578",
@@ -7207,11 +7788,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName578",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("34be93b5-a713-4399-b39e-32c65e001837"),
+                            Id = new Guid("625d402f-1fbb-419a-b925-b570e304cb44"),
                             Age = "10",
                             Email = "email579@gmail.com",
                             FirstName = "FirstName579",
@@ -7219,11 +7801,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName579",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("2a6e1357-6ec4-442d-847d-358760fae692"),
+                            Id = new Guid("423d573a-a48d-40f3-9fcc-2ea0242eb3d2"),
                             Age = "10",
                             Email = "email580@gmail.com",
                             FirstName = "FirstName580",
@@ -7231,11 +7814,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName580",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("62d69dbb-3185-46c4-9344-10a163bb556e"),
+                            Id = new Guid("ff32720e-0a0d-471f-bee7-646e59470151"),
                             Age = "10",
                             Email = "email581@gmail.com",
                             FirstName = "FirstName581",
@@ -7243,11 +7827,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName581",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("1da86930-5835-4f44-956e-cf1fa4390909"),
+                            Id = new Guid("3b5df0b2-1fc2-4b35-97c8-635258e48fcf"),
                             Age = "10",
                             Email = "email582@gmail.com",
                             FirstName = "FirstName582",
@@ -7255,11 +7840,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName582",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("e0c787bc-306d-41f3-82cc-d29c3aa567b7"),
+                            Id = new Guid("4a153b72-7143-4c65-84aa-87356747927c"),
                             Age = "10",
                             Email = "email583@gmail.com",
                             FirstName = "FirstName583",
@@ -7267,11 +7853,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName583",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("355db0d9-f536-412f-84fb-826652f70427"),
+                            Id = new Guid("e4606d82-286c-4f8b-b9df-4119307c1922"),
                             Age = "10",
                             Email = "email584@gmail.com",
                             FirstName = "FirstName584",
@@ -7279,11 +7866,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName584",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("6a84e7d9-5154-408a-a7eb-1ab0e75bd844"),
+                            Id = new Guid("69a2380b-c595-4a0b-8285-256e1e9db127"),
                             Age = "10",
                             Email = "email585@gmail.com",
                             FirstName = "FirstName585",
@@ -7291,11 +7879,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName585",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("28a77888-042d-4fed-afaf-287363669404"),
+                            Id = new Guid("e8348f0a-b565-47be-9a4f-eb7516c4a0ef"),
                             Age = "10",
                             Email = "email586@gmail.com",
                             FirstName = "FirstName586",
@@ -7303,11 +7892,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName586",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("ee98a4a4-9ffa-4351-ae34-ce88e37177eb"),
+                            Id = new Guid("ef01957d-13c6-4242-ae6a-8395c1cbe769"),
                             Age = "10",
                             Email = "email587@gmail.com",
                             FirstName = "FirstName587",
@@ -7315,11 +7905,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName587",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("d1c59090-0cce-495b-83be-f7a1b07a18a5"),
+                            Id = new Guid("23084a9d-a565-4ea3-9b66-f250f5d5dbc0"),
                             Age = "10",
                             Email = "email588@gmail.com",
                             FirstName = "FirstName588",
@@ -7327,11 +7918,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName588",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("4ddf8bae-a378-4e70-9cd6-730e5a623b65"),
+                            Id = new Guid("3ab0806c-f154-470b-a79b-13313471fb54"),
                             Age = "10",
                             Email = "email589@gmail.com",
                             FirstName = "FirstName589",
@@ -7339,11 +7931,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName589",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("b85e4b03-c493-4227-bb19-0382cdcd726d"),
+                            Id = new Guid("8129bac0-7089-4f27-a88e-de16c18adac8"),
                             Age = "10",
                             Email = "email590@gmail.com",
                             FirstName = "FirstName590",
@@ -7351,11 +7944,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName590",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("12ef682f-e055-464a-a533-21ef154e824c"),
+                            Id = new Guid("1c80f0fb-e05e-487f-902b-00791cd04b34"),
                             Age = "10",
                             Email = "email591@gmail.com",
                             FirstName = "FirstName591",
@@ -7363,11 +7957,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName591",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("729857b7-e924-4b20-8200-c74b7f5eafe1"),
+                            Id = new Guid("32c130c6-2d92-4505-8c1a-19f97e418014"),
                             Age = "10",
                             Email = "email592@gmail.com",
                             FirstName = "FirstName592",
@@ -7375,11 +7970,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName592",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("483b1012-bc44-46f6-bc00-ee0251fdac72"),
+                            Id = new Guid("39e7248f-e0d9-4f25-8778-a3ee60a66fde"),
                             Age = "10",
                             Email = "email593@gmail.com",
                             FirstName = "FirstName593",
@@ -7387,11 +7983,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName593",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("d772c504-b4f3-4c52-b18e-f4a1b3917c26"),
+                            Id = new Guid("45994177-602d-43f4-8643-9c9ed041b7f8"),
                             Age = "10",
                             Email = "email594@gmail.com",
                             FirstName = "FirstName594",
@@ -7399,11 +7996,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName594",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("b9396fac-c75e-4fba-8d9a-9c668a42270e"),
+                            Id = new Guid("8a43f388-5ac2-42af-b0e1-1ee3c4f37109"),
                             Age = "10",
                             Email = "email595@gmail.com",
                             FirstName = "FirstName595",
@@ -7411,11 +8009,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName595",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("62759c82-7925-440a-9329-176883cb60f1"),
+                            Id = new Guid("b38667c8-0640-437f-9026-a160152e9ef4"),
                             Age = "10",
                             Email = "email596@gmail.com",
                             FirstName = "FirstName596",
@@ -7423,11 +8022,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName596",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("3aa85adf-6acd-48d7-b259-ee02ce09c617"),
+                            Id = new Guid("36bec1b3-507f-4714-924d-716932e7c679"),
                             Age = "10",
                             Email = "email597@gmail.com",
                             FirstName = "FirstName597",
@@ -7435,11 +8035,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName597",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("f9e9ddb0-a42b-40aa-b472-f41715999e99"),
+                            Id = new Guid("a770b1ec-e5c2-4a7e-acf7-85f9af391988"),
                             Age = "10",
                             Email = "email598@gmail.com",
                             FirstName = "FirstName598",
@@ -7447,11 +8048,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName598",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("f7c73dab-a107-4dd4-8937-932a77a3307f"),
+                            Id = new Guid("4a169112-3308-4005-b59b-f4d4567d99ac"),
                             Age = "10",
                             Email = "email599@gmail.com",
                             FirstName = "FirstName599",
@@ -7459,11 +8061,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName599",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("3530e17a-c4b4-4030-8c3e-2cdf7fe12ccb"),
+                            Id = new Guid("d7ab54f0-0700-4b93-a6f5-6162285584fa"),
                             Age = "10",
                             Email = "email600@gmail.com",
                             FirstName = "FirstName600",
@@ -7471,11 +8074,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName600",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("40d44391-911f-49e2-bcda-7023ac0d7cb0"),
+                            Id = new Guid("54d16fff-3984-49f0-b7a3-8b6994b05db7"),
                             Age = "10",
                             Email = "email601@gmail.com",
                             FirstName = "FirstName601",
@@ -7483,11 +8087,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName601",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("5682bde1-0f45-4adc-a27c-4e8f3d299b71"),
+                            Id = new Guid("2f4673bf-a64b-4917-885a-e56237660c0f"),
                             Age = "10",
                             Email = "email602@gmail.com",
                             FirstName = "FirstName602",
@@ -7495,11 +8100,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName602",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("1bd7bd77-51e9-4b71-a6bd-83801471ea1c"),
+                            Id = new Guid("403f86b5-4c8a-4d33-a9f0-a9fc70453610"),
                             Age = "10",
                             Email = "email603@gmail.com",
                             FirstName = "FirstName603",
@@ -7507,11 +8113,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName603",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("a3b3e510-94ab-4a79-bfc0-a36bbcfddfc2"),
+                            Id = new Guid("db7feed4-cffb-4aab-95fd-f39e66dbf12d"),
                             Age = "10",
                             Email = "email604@gmail.com",
                             FirstName = "FirstName604",
@@ -7519,11 +8126,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName604",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("21552e47-e28e-4312-b92e-698c0eaa03d5"),
+                            Id = new Guid("caf9b2a6-6a33-481a-980e-f17ba1296b72"),
                             Age = "10",
                             Email = "email605@gmail.com",
                             FirstName = "FirstName605",
@@ -7531,11 +8139,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName605",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("1d231774-0936-4dc3-ab3e-1a2cc569187e"),
+                            Id = new Guid("d9478eab-bf2f-46fa-b9b4-49bf220cdac1"),
                             Age = "10",
                             Email = "email606@gmail.com",
                             FirstName = "FirstName606",
@@ -7543,11 +8152,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName606",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("83282a25-fc06-42a1-894d-a99011198b1d"),
+                            Id = new Guid("97e357f1-318f-4ffb-8163-ce659ac1749f"),
                             Age = "10",
                             Email = "email607@gmail.com",
                             FirstName = "FirstName607",
@@ -7555,11 +8165,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName607",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("61211e39-a168-4f38-ad68-26bebf1d9c39"),
+                            Id = new Guid("0d2bbbc1-f45f-4f3b-aff3-de529dcc312c"),
                             Age = "10",
                             Email = "email608@gmail.com",
                             FirstName = "FirstName608",
@@ -7567,11 +8178,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName608",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("37530efb-cf8b-4ad2-a4d6-49fe3e2edd0a"),
+                            Id = new Guid("83e8445a-dde8-4ecf-97dc-ec349f61ff89"),
                             Age = "10",
                             Email = "email609@gmail.com",
                             FirstName = "FirstName609",
@@ -7579,11 +8191,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName609",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("d7f04e90-c35b-4b09-85e0-a7f1773601a6"),
+                            Id = new Guid("9ed67f22-69f8-4a83-90df-ce0843b48a27"),
                             Age = "10",
                             Email = "email610@gmail.com",
                             FirstName = "FirstName610",
@@ -7591,11 +8204,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName610",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("b5eecf29-ebfc-4b81-ae19-5baf060074cb"),
+                            Id = new Guid("1c8b7c59-bb77-4c5a-a061-764ae8c799b0"),
                             Age = "10",
                             Email = "email611@gmail.com",
                             FirstName = "FirstName611",
@@ -7603,11 +8217,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName611",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("7a0b02f0-002a-4904-aa44-f635f878758c"),
+                            Id = new Guid("a856ce9e-1af3-46d0-bc02-a16e94463be2"),
                             Age = "10",
                             Email = "email612@gmail.com",
                             FirstName = "FirstName612",
@@ -7615,11 +8230,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName612",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("facae870-b156-4b75-9c9c-afd74aaa3d89"),
+                            Id = new Guid("e7135f9f-1249-4529-9667-5a17cfcd0ce7"),
                             Age = "10",
                             Email = "email613@gmail.com",
                             FirstName = "FirstName613",
@@ -7627,11 +8243,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName613",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("8e1ff5b1-121c-4320-88d3-3d2606b837d8"),
+                            Id = new Guid("a137b3b8-94be-43bf-b18b-909f09207a2d"),
                             Age = "10",
                             Email = "email614@gmail.com",
                             FirstName = "FirstName614",
@@ -7639,11 +8256,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName614",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("27829257-b18d-4948-b887-f0363416c19a"),
+                            Id = new Guid("8c44c78f-d168-44c5-9a5c-763fd83c75b2"),
                             Age = "10",
                             Email = "email615@gmail.com",
                             FirstName = "FirstName615",
@@ -7651,11 +8269,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName615",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("829fed0f-8ca4-4303-bb64-6d62e6ca451d"),
+                            Id = new Guid("56f987f6-0b7a-4bba-a6bc-5fb229b55221"),
                             Age = "10",
                             Email = "email616@gmail.com",
                             FirstName = "FirstName616",
@@ -7663,11 +8282,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName616",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("5bf9cad6-0f44-476f-b6c5-a4a791f4da6e"),
+                            Id = new Guid("30f0b28f-8dee-46d9-9818-cec232eff47a"),
                             Age = "10",
                             Email = "email617@gmail.com",
                             FirstName = "FirstName617",
@@ -7675,11 +8295,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName617",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("81d25ca2-74a9-46ae-962c-3a6012b13e86"),
+                            Id = new Guid("3b43ff92-d534-4e38-998a-12415179f5b0"),
                             Age = "10",
                             Email = "email618@gmail.com",
                             FirstName = "FirstName618",
@@ -7687,11 +8308,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName618",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("3b3d95b7-bec2-459a-a1f1-ef7f37bfe1d1"),
+                            Id = new Guid("90128d12-b8e8-4d6c-a282-adc60f87a182"),
                             Age = "10",
                             Email = "email619@gmail.com",
                             FirstName = "FirstName619",
@@ -7699,11 +8321,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName619",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("77d1c4fa-7b45-4621-a222-10716b5c191d"),
+                            Id = new Guid("4a8f5695-e990-4cd7-ae9b-2aafe9f94e3f"),
                             Age = "10",
                             Email = "email620@gmail.com",
                             FirstName = "FirstName620",
@@ -7711,11 +8334,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName620",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("d370d90b-62ce-41e1-83b3-e4609cf0cffd"),
+                            Id = new Guid("6357f744-d67e-475c-9c4d-bf4c75b9c42b"),
                             Age = "10",
                             Email = "email621@gmail.com",
                             FirstName = "FirstName621",
@@ -7723,11 +8347,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName621",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("93d85283-400f-4c6d-a12a-fd358f3c4023"),
+                            Id = new Guid("e4319a33-0ee9-4a9a-b6bd-075a363b3875"),
                             Age = "10",
                             Email = "email622@gmail.com",
                             FirstName = "FirstName622",
@@ -7735,11 +8360,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName622",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("4d291958-f094-40ca-ab85-edca1bd86c6c"),
+                            Id = new Guid("ec6f91c3-a9be-46b4-8b59-bb90de9b1ef1"),
                             Age = "10",
                             Email = "email623@gmail.com",
                             FirstName = "FirstName623",
@@ -7747,11 +8373,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName623",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("01a497d3-fa18-4574-af41-e18a8ef8e67b"),
+                            Id = new Guid("cfb4128e-6f01-474e-95af-e03242affa3c"),
                             Age = "10",
                             Email = "email624@gmail.com",
                             FirstName = "FirstName624",
@@ -7759,11 +8386,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName624",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("931acfe7-3dd2-43fd-a9fa-783e1228bfe5"),
+                            Id = new Guid("08c9adca-6258-4ab8-874f-0b6ab6f01bc7"),
                             Age = "10",
                             Email = "email625@gmail.com",
                             FirstName = "FirstName625",
@@ -7771,11 +8399,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName625",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("e7967115-c0e6-4372-b26f-a3f6a1fb424a"),
+                            Id = new Guid("864365d7-4326-48d7-86e9-8acc200a69a5"),
                             Age = "10",
                             Email = "email626@gmail.com",
                             FirstName = "FirstName626",
@@ -7783,11 +8412,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName626",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("3f55c38d-7095-47a1-88f5-daabad7849e4"),
+                            Id = new Guid("b5e52321-9b1e-4c07-b0cb-a50cce4313e9"),
                             Age = "10",
                             Email = "email627@gmail.com",
                             FirstName = "FirstName627",
@@ -7795,11 +8425,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName627",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("5b3b301b-8c40-4e4e-b681-d8d6bf025719"),
+                            Id = new Guid("24a9dac7-bf2a-4111-be1e-0e882e320a82"),
                             Age = "10",
                             Email = "email628@gmail.com",
                             FirstName = "FirstName628",
@@ -7807,11 +8438,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName628",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("871eb174-2ba0-4e8f-be61-7b2199462c4b"),
+                            Id = new Guid("ca480d14-83f5-4b60-826b-7e13f41939db"),
                             Age = "10",
                             Email = "email629@gmail.com",
                             FirstName = "FirstName629",
@@ -7819,11 +8451,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName629",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("9b02e79d-2d68-4c09-a7e9-b64d3ce356a4"),
+                            Id = new Guid("1ac59a4a-e15c-4ef8-bf47-2014e228b70d"),
                             Age = "10",
                             Email = "email630@gmail.com",
                             FirstName = "FirstName630",
@@ -7831,11 +8464,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName630",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("cb10a4d4-29e2-4bb8-8370-e3f7420a8d10"),
+                            Id = new Guid("39ed28d0-64fb-45ab-bfec-33552992171c"),
                             Age = "10",
                             Email = "email631@gmail.com",
                             FirstName = "FirstName631",
@@ -7843,11 +8477,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName631",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("2bc5fe9f-bea2-413e-bbb5-08d838d00ddc"),
+                            Id = new Guid("69266227-9cee-42d2-ab2b-eaba0157125d"),
                             Age = "10",
                             Email = "email632@gmail.com",
                             FirstName = "FirstName632",
@@ -7855,11 +8490,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName632",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("8981c3ef-fed0-4315-afb9-8ece8569615c"),
+                            Id = new Guid("4f529779-8c24-4efe-9f86-67ff41ec6192"),
                             Age = "10",
                             Email = "email633@gmail.com",
                             FirstName = "FirstName633",
@@ -7867,11 +8503,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName633",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("0677950a-65d1-4301-8c83-8f367510d354"),
+                            Id = new Guid("4ff970be-4a11-4587-8ebf-3f6de67a91fc"),
                             Age = "10",
                             Email = "email634@gmail.com",
                             FirstName = "FirstName634",
@@ -7879,11 +8516,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName634",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("ccdb32d3-58b4-4383-9071-766292177dd3"),
+                            Id = new Guid("c4fbee87-2092-486e-9342-21c951f234c4"),
                             Age = "10",
                             Email = "email635@gmail.com",
                             FirstName = "FirstName635",
@@ -7891,11 +8529,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName635",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("2b072290-1585-45e5-8968-f6f887c27a58"),
+                            Id = new Guid("3f80b048-30fa-4455-9c00-3705f6f05376"),
                             Age = "10",
                             Email = "email636@gmail.com",
                             FirstName = "FirstName636",
@@ -7903,11 +8542,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName636",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("70d6d1b8-7647-4f57-aa19-9747f091ef36"),
+                            Id = new Guid("a74a4cea-33c9-4b6a-bfda-76633310a9e1"),
                             Age = "10",
                             Email = "email637@gmail.com",
                             FirstName = "FirstName637",
@@ -7915,11 +8555,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName637",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("925d081f-49e9-4734-b485-f61f57519225"),
+                            Id = new Guid("a5345cfe-20e0-45d5-874a-c21ed928026f"),
                             Age = "10",
                             Email = "email638@gmail.com",
                             FirstName = "FirstName638",
@@ -7927,11 +8568,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName638",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("527047f8-ad3f-47db-bb98-c99eeeafc689"),
+                            Id = new Guid("9ecc4ce1-3ff9-42e7-ad42-adc85c147f21"),
                             Age = "10",
                             Email = "email639@gmail.com",
                             FirstName = "FirstName639",
@@ -7939,11 +8581,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName639",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("b66e785a-a1c2-463e-bb55-4e7205631cca"),
+                            Id = new Guid("d4f97ce9-2d63-4010-8568-8c36b3bcda4b"),
                             Age = "10",
                             Email = "email640@gmail.com",
                             FirstName = "FirstName640",
@@ -7951,11 +8594,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName640",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("4c828d3e-dbea-416f-bc69-05a92827356b"),
+                            Id = new Guid("e7be6925-dca1-4d04-a419-8d96218dc0e3"),
                             Age = "10",
                             Email = "email641@gmail.com",
                             FirstName = "FirstName641",
@@ -7963,11 +8607,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName641",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("e08855d2-a2fd-4aff-8deb-4925ef44ed75"),
+                            Id = new Guid("6cadf794-85d4-45e8-a7bd-7ac8f49decd2"),
                             Age = "10",
                             Email = "email642@gmail.com",
                             FirstName = "FirstName642",
@@ -7975,11 +8620,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName642",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("5bc28983-d0a6-4460-9c5c-8c731202f58e"),
+                            Id = new Guid("4f03e2a6-be52-4589-a707-97fdaa02809e"),
                             Age = "10",
                             Email = "email643@gmail.com",
                             FirstName = "FirstName643",
@@ -7987,11 +8633,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName643",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("9f474e7c-69f2-4440-b7d7-58fc2f64755c"),
+                            Id = new Guid("5eb936c4-dec0-4bf1-99a5-464bfecd45b1"),
                             Age = "10",
                             Email = "email644@gmail.com",
                             FirstName = "FirstName644",
@@ -7999,11 +8646,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName644",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("c8cac674-5738-492f-848d-a614e6155bf4"),
+                            Id = new Guid("a1b81de8-944c-408d-953d-b08997214c5f"),
                             Age = "10",
                             Email = "email645@gmail.com",
                             FirstName = "FirstName645",
@@ -8011,11 +8659,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName645",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("1571b8ed-647d-45ba-85ca-a6bf749d45ad"),
+                            Id = new Guid("b02f5ce9-f313-4902-ba97-01d73e36acce"),
                             Age = "10",
                             Email = "email646@gmail.com",
                             FirstName = "FirstName646",
@@ -8023,11 +8672,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName646",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("4d622928-8825-44f4-a7fb-64840f79010f"),
+                            Id = new Guid("a3f308f1-61ea-419c-be0b-6fd3d8af15c1"),
                             Age = "10",
                             Email = "email647@gmail.com",
                             FirstName = "FirstName647",
@@ -8035,11 +8685,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName647",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("8a1333b9-f95f-4093-a2d1-90b41aa70d04"),
+                            Id = new Guid("8cdd64cf-80f1-4305-ad4f-cda2ac059358"),
                             Age = "10",
                             Email = "email648@gmail.com",
                             FirstName = "FirstName648",
@@ -8047,11 +8698,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName648",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("875f4c66-9ca2-4dd7-b4aa-c9c3718a6034"),
+                            Id = new Guid("a85746f9-a38a-4998-97b8-65e5a4c14939"),
                             Age = "10",
                             Email = "email649@gmail.com",
                             FirstName = "FirstName649",
@@ -8059,11 +8711,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName649",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("fc0453bd-fc34-478a-8d0c-a3b98a62b438"),
+                            Id = new Guid("784efea8-98f4-4309-a563-2a4aea689588"),
                             Age = "10",
                             Email = "email650@gmail.com",
                             FirstName = "FirstName650",
@@ -8071,11 +8724,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName650",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("36dedb74-aa3b-4fea-a227-8a2c6d4841c3"),
+                            Id = new Guid("cfc4603b-c53e-4687-96e1-525385075098"),
                             Age = "10",
                             Email = "email651@gmail.com",
                             FirstName = "FirstName651",
@@ -8083,11 +8737,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName651",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("685bec4b-cdd3-4c7c-afac-940c26c1502a"),
+                            Id = new Guid("49f40503-3417-4cf7-b601-4185a72721e9"),
                             Age = "10",
                             Email = "email652@gmail.com",
                             FirstName = "FirstName652",
@@ -8095,11 +8750,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName652",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("92614d37-0ea7-452c-a9d7-13133ac71369"),
+                            Id = new Guid("669f894c-3438-4152-aa12-3cc71efbebbb"),
                             Age = "10",
                             Email = "email653@gmail.com",
                             FirstName = "FirstName653",
@@ -8107,11 +8763,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName653",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("e452faa4-a789-40fd-bf7e-8d0c2c2028b2"),
+                            Id = new Guid("40f6e94b-dd90-481f-8a54-fe7ed86e1e43"),
                             Age = "10",
                             Email = "email654@gmail.com",
                             FirstName = "FirstName654",
@@ -8119,11 +8776,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName654",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("a7f5e00e-e842-4be5-9817-8eef860242c6"),
+                            Id = new Guid("425154f1-e6a9-4353-9f77-68fa7d48d622"),
                             Age = "10",
                             Email = "email655@gmail.com",
                             FirstName = "FirstName655",
@@ -8131,11 +8789,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName655",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("90f846e8-f667-4f2d-a8e8-75b56fd79edb"),
+                            Id = new Guid("42f4e629-1f0f-4a0c-acd5-6ac079289c5c"),
                             Age = "10",
                             Email = "email656@gmail.com",
                             FirstName = "FirstName656",
@@ -8143,11 +8802,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName656",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("30cbf994-e263-48bf-abb0-9074f3df53bb"),
+                            Id = new Guid("16597cf9-ed0a-439c-9edb-a6d1b5c2b557"),
                             Age = "10",
                             Email = "email657@gmail.com",
                             FirstName = "FirstName657",
@@ -8155,11 +8815,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName657",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("7f5e3b09-d83c-48a2-b99d-eccd959f13f0"),
+                            Id = new Guid("02aa2a63-2573-4048-8541-940586b15cee"),
                             Age = "10",
                             Email = "email658@gmail.com",
                             FirstName = "FirstName658",
@@ -8167,11 +8828,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName658",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("b6d2b175-5b22-415a-8b12-d92f130ee88c"),
+                            Id = new Guid("7129cb10-1e2f-45b2-b5f8-0192e7cd7de9"),
                             Age = "10",
                             Email = "email659@gmail.com",
                             FirstName = "FirstName659",
@@ -8179,11 +8841,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName659",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("e308ca00-e37c-4238-a440-1c4ad48f5f36"),
+                            Id = new Guid("86497f8b-c881-41c0-938c-0a014bddc272"),
                             Age = "10",
                             Email = "email660@gmail.com",
                             FirstName = "FirstName660",
@@ -8191,11 +8854,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName660",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("bdc38b49-3d48-40cf-902f-ba7ffcb8702d"),
+                            Id = new Guid("27344c5a-6db0-4b90-b886-fe970a2314a6"),
                             Age = "10",
                             Email = "email661@gmail.com",
                             FirstName = "FirstName661",
@@ -8203,11 +8867,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName661",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("5abe3a92-fb3f-448a-ad84-5a0792f45629"),
+                            Id = new Guid("d9a11449-607f-4358-9919-47d19ad07c54"),
                             Age = "10",
                             Email = "email662@gmail.com",
                             FirstName = "FirstName662",
@@ -8215,11 +8880,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName662",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("48a7657c-39d2-446d-81a5-cfc7cd284c2a"),
+                            Id = new Guid("c5481d19-dff6-466f-a55f-46ee068cfb01"),
                             Age = "10",
                             Email = "email663@gmail.com",
                             FirstName = "FirstName663",
@@ -8227,11 +8893,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName663",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("9dbbd0c9-09f2-4ca7-ad48-47f98f66c170"),
+                            Id = new Guid("20219eff-5a16-4ad3-a845-fe369fc6a114"),
                             Age = "10",
                             Email = "email664@gmail.com",
                             FirstName = "FirstName664",
@@ -8239,11 +8906,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName664",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("9bf959c2-2a4f-4a21-a031-743497ca443f"),
+                            Id = new Guid("a90335ae-e007-49a2-825f-b06215485ea2"),
                             Age = "10",
                             Email = "email665@gmail.com",
                             FirstName = "FirstName665",
@@ -8251,11 +8919,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName665",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("5a39f38d-3e8e-49e6-bf11-7ef7c7aed733"),
+                            Id = new Guid("dcf36270-7b8d-4cd6-b486-af1ce521834b"),
                             Age = "10",
                             Email = "email666@gmail.com",
                             FirstName = "FirstName666",
@@ -8263,11 +8932,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName666",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("af44b28d-e1f0-4385-bfde-e9704ddf8989"),
+                            Id = new Guid("b9636b58-4a06-4fff-9e63-4bf40e197c8f"),
                             Age = "10",
                             Email = "email667@gmail.com",
                             FirstName = "FirstName667",
@@ -8275,11 +8945,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName667",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("e8001299-5185-4c37-9845-2f6368c34c68"),
+                            Id = new Guid("fc3ac230-0f3b-46fb-b8b4-08e9b9f298bc"),
                             Age = "10",
                             Email = "email668@gmail.com",
                             FirstName = "FirstName668",
@@ -8287,11 +8958,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName668",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("52185d43-2024-4241-a14f-c72352c6c05d"),
+                            Id = new Guid("233b4185-aa33-4bbd-a5ad-2db21880102e"),
                             Age = "10",
                             Email = "email669@gmail.com",
                             FirstName = "FirstName669",
@@ -8299,11 +8971,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName669",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("1d6cada2-4362-4e0b-a21c-e27ee270ce3b"),
+                            Id = new Guid("f2d3667e-248f-4f80-8520-017b7370898b"),
                             Age = "10",
                             Email = "email670@gmail.com",
                             FirstName = "FirstName670",
@@ -8311,11 +8984,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName670",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("7bfbd02b-ae60-4513-8e01-44d775cbec88"),
+                            Id = new Guid("4d285020-ec08-45bf-9777-5c1a7ec0990d"),
                             Age = "10",
                             Email = "email671@gmail.com",
                             FirstName = "FirstName671",
@@ -8323,11 +8997,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName671",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("b7c61436-df9e-49f4-a266-0ba0e5a240e5"),
+                            Id = new Guid("ad35255d-a5ad-4e2a-a1c5-4a9f3a595540"),
                             Age = "10",
                             Email = "email672@gmail.com",
                             FirstName = "FirstName672",
@@ -8335,11 +9010,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName672",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("e76023d9-ac14-4253-b182-93c09b95ea04"),
+                            Id = new Guid("c607a01e-cdcd-4075-8058-60cddd880f49"),
                             Age = "10",
                             Email = "email673@gmail.com",
                             FirstName = "FirstName673",
@@ -8347,11 +9023,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName673",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("c5b3fbb2-bae3-4894-a6b4-e5679a764f98"),
+                            Id = new Guid("86c053f9-c79a-4fcb-93a2-832fa168b6c2"),
                             Age = "10",
                             Email = "email674@gmail.com",
                             FirstName = "FirstName674",
@@ -8359,11 +9036,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName674",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("efe2ef87-7124-4afa-b855-b3c9c8b2deeb"),
+                            Id = new Guid("68ca0ff3-fb09-4f1b-9829-00954c88fb41"),
                             Age = "10",
                             Email = "email675@gmail.com",
                             FirstName = "FirstName675",
@@ -8371,11 +9049,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName675",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("726390ab-8bc3-4fe0-8596-318cdd0f1fd8"),
+                            Id = new Guid("6e4e1837-ae21-4a27-bae3-5ca9cf464977"),
                             Age = "10",
                             Email = "email676@gmail.com",
                             FirstName = "FirstName676",
@@ -8383,11 +9062,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName676",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("f18ddf1c-3212-49cc-9100-22effdd1ba4a"),
+                            Id = new Guid("4cc91a4b-a283-4df5-8014-1c990151e4ca"),
                             Age = "10",
                             Email = "email677@gmail.com",
                             FirstName = "FirstName677",
@@ -8395,11 +9075,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName677",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("7e2f0476-2a61-4095-bdad-2a226807b504"),
+                            Id = new Guid("8528ac7e-c580-477f-9ff5-f5979a29ca40"),
                             Age = "10",
                             Email = "email678@gmail.com",
                             FirstName = "FirstName678",
@@ -8407,11 +9088,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName678",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("50487c44-bf32-4a9e-8964-d9a9f2e81134"),
+                            Id = new Guid("b52501d7-b4da-40de-a075-7233ba5bcf82"),
                             Age = "10",
                             Email = "email679@gmail.com",
                             FirstName = "FirstName679",
@@ -8419,11 +9101,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName679",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("da16b594-2943-4723-ac99-a60df2a18902"),
+                            Id = new Guid("d709b424-2553-42fd-8a39-2eedf038fc7c"),
                             Age = "10",
                             Email = "email680@gmail.com",
                             FirstName = "FirstName680",
@@ -8431,11 +9114,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName680",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("acd348fd-9c49-445b-9a84-e3ebe6de76c4"),
+                            Id = new Guid("922caebe-d5e9-4f18-a96b-1d2d01da447b"),
                             Age = "10",
                             Email = "email681@gmail.com",
                             FirstName = "FirstName681",
@@ -8443,11 +9127,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName681",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("7cd23a7d-eab8-4894-b496-cadeac94f504"),
+                            Id = new Guid("bb45a971-fa0d-4061-ab1b-ee01c2e57ada"),
                             Age = "10",
                             Email = "email682@gmail.com",
                             FirstName = "FirstName682",
@@ -8455,11 +9140,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName682",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("d282e118-5da5-4549-89fb-08076690561b"),
+                            Id = new Guid("f62a41c4-ee57-416c-b2aa-0b19f078ab60"),
                             Age = "10",
                             Email = "email683@gmail.com",
                             FirstName = "FirstName683",
@@ -8467,11 +9153,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName683",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("d94733f6-d2c3-4b31-b036-16fe3ee81c2d"),
+                            Id = new Guid("735cbabf-d1b7-41e8-9dfe-aaec2fdfa3e5"),
                             Age = "10",
                             Email = "email684@gmail.com",
                             FirstName = "FirstName684",
@@ -8479,11 +9166,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName684",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("c83d0f74-4737-4f74-ac40-63c693009c2d"),
+                            Id = new Guid("12a4dd39-1f85-4455-87c8-382cc6363af1"),
                             Age = "10",
                             Email = "email685@gmail.com",
                             FirstName = "FirstName685",
@@ -8491,11 +9179,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName685",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("345a2337-28e5-47e5-90a2-66584c86e7f9"),
+                            Id = new Guid("1240dfaa-03fb-40c4-951e-4d46a153711c"),
                             Age = "10",
                             Email = "email686@gmail.com",
                             FirstName = "FirstName686",
@@ -8503,11 +9192,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName686",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("c0093db5-1159-4c54-8bde-c35add6f07f8"),
+                            Id = new Guid("ff0af53e-3545-4467-b858-4ec2da7f3655"),
                             Age = "10",
                             Email = "email687@gmail.com",
                             FirstName = "FirstName687",
@@ -8515,11 +9205,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName687",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("0adf4cd0-81a8-4fe4-9973-b5ed10af5757"),
+                            Id = new Guid("6e7f9fc3-38f4-4883-9e40-0a6f3d959f2a"),
                             Age = "10",
                             Email = "email688@gmail.com",
                             FirstName = "FirstName688",
@@ -8527,11 +9218,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName688",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("27e5527e-2f8a-420e-b941-00fdc6053d6b"),
+                            Id = new Guid("ae84eacd-bf50-4d05-9359-60b596944a65"),
                             Age = "10",
                             Email = "email689@gmail.com",
                             FirstName = "FirstName689",
@@ -8539,11 +9231,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName689",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("6b013a09-f4da-4b4c-b79d-b07b61c7878d"),
+                            Id = new Guid("666430b9-dfee-4a92-937c-ad8c3e083249"),
                             Age = "10",
                             Email = "email690@gmail.com",
                             FirstName = "FirstName690",
@@ -8551,11 +9244,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName690",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("1d08e830-c65f-4f68-b167-e0ba84218e5a"),
+                            Id = new Guid("2c00b52d-695c-437d-ab8f-7a45fca01f59"),
                             Age = "10",
                             Email = "email691@gmail.com",
                             FirstName = "FirstName691",
@@ -8563,11 +9257,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName691",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("960002d0-e5d0-4fa5-a5d5-6801182d80c1"),
+                            Id = new Guid("7b6437a4-c63e-4377-9e6e-176cebbb2228"),
                             Age = "10",
                             Email = "email692@gmail.com",
                             FirstName = "FirstName692",
@@ -8575,11 +9270,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName692",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("e32b2a11-e1b2-4606-bfb2-264c5124df36"),
+                            Id = new Guid("c48bab34-706e-48d4-8e47-73b957e0e3fc"),
                             Age = "10",
                             Email = "email693@gmail.com",
                             FirstName = "FirstName693",
@@ -8587,11 +9283,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName693",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("1bb31644-5265-4a4e-8a95-f4cdcc36c7d4"),
+                            Id = new Guid("75f29fc3-60c0-48a1-8039-a5da57c8235a"),
                             Age = "10",
                             Email = "email694@gmail.com",
                             FirstName = "FirstName694",
@@ -8599,11 +9296,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName694",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("920a3189-a673-4d4b-ac85-0720f9bf7b69"),
+                            Id = new Guid("cbb8fbf6-698a-4f67-b918-e111dfd81579"),
                             Age = "10",
                             Email = "email695@gmail.com",
                             FirstName = "FirstName695",
@@ -8611,11 +9309,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName695",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("9dd5f533-dc08-44b5-aece-dc430de15dcb"),
+                            Id = new Guid("e9481d57-90cf-4516-8117-5ed223c16f3e"),
                             Age = "10",
                             Email = "email696@gmail.com",
                             FirstName = "FirstName696",
@@ -8623,11 +9322,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName696",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("d0bd1812-d9f3-4358-aed7-0dc95a85745a"),
+                            Id = new Guid("bf03beda-9315-4e78-9a74-78cf199ef70a"),
                             Age = "10",
                             Email = "email697@gmail.com",
                             FirstName = "FirstName697",
@@ -8635,11 +9335,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName697",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("ffe9e14e-5294-4bf1-9c34-eee79b113af5"),
+                            Id = new Guid("e5e91b8a-9d3a-4b0f-9953-a6cf7d3deb53"),
                             Age = "10",
                             Email = "email698@gmail.com",
                             FirstName = "FirstName698",
@@ -8647,11 +9348,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName698",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("33b3012d-1735-4118-8fda-287a5a64dc53"),
+                            Id = new Guid("874de481-c321-4092-9b0f-899598a9652c"),
                             Age = "10",
                             Email = "email699@gmail.com",
                             FirstName = "FirstName699",
@@ -8659,11 +9361,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName699",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("5896c3b1-f1ba-4bb8-87d6-1ef193b6a2c9"),
+                            Id = new Guid("0f3a21ea-e6bb-48c6-9cf1-3dbad9073a9f"),
                             Age = "10",
                             Email = "email700@gmail.com",
                             FirstName = "FirstName700",
@@ -8671,11 +9374,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName700",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("c4eea66d-30a5-4c8d-af85-18115ea970ea"),
+                            Id = new Guid("872f0d61-8ee3-4b1b-9951-352f13ce195c"),
                             Age = "10",
                             Email = "email701@gmail.com",
                             FirstName = "FirstName701",
@@ -8683,11 +9387,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName701",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("507b7a34-454e-412b-bf0f-78e309641a26"),
+                            Id = new Guid("f2553b95-53f2-4478-962d-cb9a0effd10c"),
                             Age = "10",
                             Email = "email702@gmail.com",
                             FirstName = "FirstName702",
@@ -8695,11 +9400,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName702",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("3d77da1f-9911-4721-b95c-8cfb27f9b974"),
+                            Id = new Guid("02eea072-559d-4ad2-bb1a-83ec2193fd97"),
                             Age = "10",
                             Email = "email703@gmail.com",
                             FirstName = "FirstName703",
@@ -8707,11 +9413,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName703",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("a3d825f4-819d-4418-b19d-8cb2853a32cd"),
+                            Id = new Guid("e8347661-c756-4ca3-b863-59020653974c"),
                             Age = "10",
                             Email = "email704@gmail.com",
                             FirstName = "FirstName704",
@@ -8719,11 +9426,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName704",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("58ed8d1b-c97a-4fe2-9b8a-ffcd01711361"),
+                            Id = new Guid("005e4230-9406-42af-bd93-8c2acae18e49"),
                             Age = "10",
                             Email = "email705@gmail.com",
                             FirstName = "FirstName705",
@@ -8731,11 +9439,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName705",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("3ec21858-d5bc-4e5b-b7a2-3f2d8f889693"),
+                            Id = new Guid("f5712238-bca2-48ea-9aa5-ee77a3fd9962"),
                             Age = "10",
                             Email = "email706@gmail.com",
                             FirstName = "FirstName706",
@@ -8743,11 +9452,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName706",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("a2ec2694-d97d-497b-b64a-bd2c36a10354"),
+                            Id = new Guid("588deb2b-4a23-4094-b0d5-92a5331e1698"),
                             Age = "10",
                             Email = "email707@gmail.com",
                             FirstName = "FirstName707",
@@ -8755,11 +9465,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName707",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("fbae9fc2-543b-4669-9835-ed95f72aacf6"),
+                            Id = new Guid("3c06bfd0-ba37-48c1-9dfc-554a792dfb2a"),
                             Age = "10",
                             Email = "email708@gmail.com",
                             FirstName = "FirstName708",
@@ -8767,11 +9478,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName708",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("d1dddb79-3315-4844-98bf-02c472a61a24"),
+                            Id = new Guid("cdc5eec8-cd54-4189-bf5c-db7026f8d827"),
                             Age = "10",
                             Email = "email709@gmail.com",
                             FirstName = "FirstName709",
@@ -8779,11 +9491,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName709",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("d044fb91-8e83-4f19-8a08-d45f55c4ce52"),
+                            Id = new Guid("1498368f-557c-42f4-befb-f2db5449904e"),
                             Age = "10",
                             Email = "email710@gmail.com",
                             FirstName = "FirstName710",
@@ -8791,11 +9504,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName710",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("6f4ead63-f86f-4943-b3f0-7c2663e7d349"),
+                            Id = new Guid("7abfe22c-76e4-49dc-a400-47a75ce4dcbb"),
                             Age = "10",
                             Email = "email711@gmail.com",
                             FirstName = "FirstName711",
@@ -8803,11 +9517,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName711",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("b538eebe-3264-44df-8574-0b651bf043b3"),
+                            Id = new Guid("ee03fc26-a1fb-47d1-beb6-b841cd91854e"),
                             Age = "10",
                             Email = "email712@gmail.com",
                             FirstName = "FirstName712",
@@ -8815,11 +9530,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName712",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("5848e008-39ca-44b1-8a2e-bf9dfa0dde2c"),
+                            Id = new Guid("95e694a5-5196-45d9-8224-e9ac02d81188"),
                             Age = "10",
                             Email = "email713@gmail.com",
                             FirstName = "FirstName713",
@@ -8827,11 +9543,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName713",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("ff6ad0cc-34c1-4065-a3d8-b66d0d486d8e"),
+                            Id = new Guid("9391de2c-736d-4a67-993a-24841c051377"),
                             Age = "10",
                             Email = "email714@gmail.com",
                             FirstName = "FirstName714",
@@ -8839,11 +9556,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName714",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("1bcf1fd9-b74d-418f-979f-b1d92c4081d2"),
+                            Id = new Guid("e4bed900-0a54-4721-aff0-a548a77215e6"),
                             Age = "10",
                             Email = "email715@gmail.com",
                             FirstName = "FirstName715",
@@ -8851,11 +9569,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName715",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("17d71eba-0b72-43f4-aed7-45346f42b198"),
+                            Id = new Guid("99846909-1c0f-495b-b474-a704940ccc1b"),
                             Age = "10",
                             Email = "email716@gmail.com",
                             FirstName = "FirstName716",
@@ -8863,11 +9582,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName716",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("1e245e9b-2f11-4c7c-8692-a9978ee8d495"),
+                            Id = new Guid("5c2d9f90-df2f-406a-b4fd-8b6f7fb1bda0"),
                             Age = "10",
                             Email = "email717@gmail.com",
                             FirstName = "FirstName717",
@@ -8875,11 +9595,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName717",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("de591d0a-7b65-4937-a624-58f2f8370f50"),
+                            Id = new Guid("5fb8da32-afcd-4559-819c-1d250b3acb1f"),
                             Age = "10",
                             Email = "email718@gmail.com",
                             FirstName = "FirstName718",
@@ -8887,11 +9608,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName718",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("24c98096-3451-4b06-b674-4114a5c2c878"),
+                            Id = new Guid("b85023a1-a12a-4aaa-b659-2f5740f516b0"),
                             Age = "10",
                             Email = "email719@gmail.com",
                             FirstName = "FirstName719",
@@ -8899,11 +9621,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName719",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("0c08c758-a03d-4743-9e3b-e5276a7ce36e"),
+                            Id = new Guid("49b5dc84-302d-484b-a009-392d0d6b052e"),
                             Age = "10",
                             Email = "email720@gmail.com",
                             FirstName = "FirstName720",
@@ -8911,11 +9634,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName720",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("0adfa986-7e5f-42ad-bdc6-de674ada7d89"),
+                            Id = new Guid("f316e41b-9731-4ad4-990b-931a1b9e88bd"),
                             Age = "10",
                             Email = "email721@gmail.com",
                             FirstName = "FirstName721",
@@ -8923,11 +9647,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName721",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("751b34ab-a20f-44f4-8dff-f29d2bfdf1ec"),
+                            Id = new Guid("873725e0-3cb1-404f-9d00-f5acf2fee1b3"),
                             Age = "10",
                             Email = "email722@gmail.com",
                             FirstName = "FirstName722",
@@ -8935,11 +9660,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName722",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("ea1bebf9-1152-4818-910d-e87cf4f2498d"),
+                            Id = new Guid("12aa5985-47eb-4c6d-8059-023f4f605f82"),
                             Age = "10",
                             Email = "email723@gmail.com",
                             FirstName = "FirstName723",
@@ -8947,11 +9673,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName723",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("ce5af70b-6500-4e25-95c4-3820165e59f2"),
+                            Id = new Guid("c110d0a6-f360-424b-b3b1-696bfd5b56c3"),
                             Age = "10",
                             Email = "email724@gmail.com",
                             FirstName = "FirstName724",
@@ -8959,11 +9686,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName724",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("26605296-329f-49d1-9423-27a5789d2273"),
+                            Id = new Guid("cb57168e-f57b-4a1a-800d-dab134452775"),
                             Age = "10",
                             Email = "email725@gmail.com",
                             FirstName = "FirstName725",
@@ -8971,11 +9699,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName725",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("b59ba752-7215-48c2-82f2-7337e6cb423c"),
+                            Id = new Guid("7a8e6f21-791e-459d-87ee-5a29a8ee50a3"),
                             Age = "10",
                             Email = "email726@gmail.com",
                             FirstName = "FirstName726",
@@ -8983,11 +9712,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName726",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("e6aa602d-3e49-4517-a82d-d15aa6818ae9"),
+                            Id = new Guid("0118d429-476f-4fa9-8b17-04decec3b343"),
                             Age = "10",
                             Email = "email727@gmail.com",
                             FirstName = "FirstName727",
@@ -8995,11 +9725,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName727",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("838eb4ae-284d-46a5-9fed-864d27eaff0e"),
+                            Id = new Guid("17679ee3-5548-465f-8189-59c8810929c1"),
                             Age = "10",
                             Email = "email728@gmail.com",
                             FirstName = "FirstName728",
@@ -9007,11 +9738,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName728",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("7cf65b74-cc94-41af-ba0f-75e019d08a33"),
+                            Id = new Guid("6638b5dc-21e8-4692-947e-9fe7cf49f3a6"),
                             Age = "10",
                             Email = "email729@gmail.com",
                             FirstName = "FirstName729",
@@ -9019,11 +9751,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName729",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("ee5efd71-4d75-4c15-9a0d-50cb2fab7d1e"),
+                            Id = new Guid("dd22140e-f038-4a80-879f-c215b0e85741"),
                             Age = "10",
                             Email = "email730@gmail.com",
                             FirstName = "FirstName730",
@@ -9031,11 +9764,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName730",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("f54d902d-4fbb-4edb-b4e2-75622e82a04d"),
+                            Id = new Guid("21255f76-ca83-4ab0-a8e8-2adf801d93ee"),
                             Age = "10",
                             Email = "email731@gmail.com",
                             FirstName = "FirstName731",
@@ -9043,11 +9777,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName731",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("9c05c08a-4805-4833-83c8-3a071f2f298d"),
+                            Id = new Guid("810f3412-8ce6-444e-a986-46a294a14901"),
                             Age = "10",
                             Email = "email732@gmail.com",
                             FirstName = "FirstName732",
@@ -9055,11 +9790,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName732",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("f39414ef-dcb3-4d4f-b6dd-c9bda15e34f1"),
+                            Id = new Guid("3b9192c2-cc3e-494a-b0f5-5cc32e1953b0"),
                             Age = "10",
                             Email = "email733@gmail.com",
                             FirstName = "FirstName733",
@@ -9067,11 +9803,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName733",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("eb3b3b95-b9a5-4eb2-95cd-33ec12e38c76"),
+                            Id = new Guid("15b25136-029d-4698-93e8-620c73be539d"),
                             Age = "10",
                             Email = "email734@gmail.com",
                             FirstName = "FirstName734",
@@ -9079,11 +9816,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName734",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("7c0e7358-0383-44c0-88cf-7b092317dae1"),
+                            Id = new Guid("f8ed5ab5-25b6-4d7d-bc97-3e5a3cc3a49d"),
                             Age = "10",
                             Email = "email735@gmail.com",
                             FirstName = "FirstName735",
@@ -9091,11 +9829,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName735",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("5bec26e1-b8a7-472d-b759-c38f0f23a0ae"),
+                            Id = new Guid("83450f3b-d01d-43f2-9e8d-dfa608d9421d"),
                             Age = "10",
                             Email = "email736@gmail.com",
                             FirstName = "FirstName736",
@@ -9103,11 +9842,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName736",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("f8cb8ff8-8f22-413d-8ec1-5ec32cf8c72c"),
+                            Id = new Guid("48de91e6-356d-42af-bf42-34d5492afd87"),
                             Age = "10",
                             Email = "email737@gmail.com",
                             FirstName = "FirstName737",
@@ -9115,11 +9855,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName737",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("762e7d33-0d28-4c94-9561-9179a7317221"),
+                            Id = new Guid("7dafc41b-e6af-489e-9b31-7b59c2061b46"),
                             Age = "10",
                             Email = "email738@gmail.com",
                             FirstName = "FirstName738",
@@ -9127,11 +9868,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName738",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("ce5eeb61-29d8-44e8-8675-27638459e9d4"),
+                            Id = new Guid("3bacacd1-9bdd-49f3-94fe-224c440a0ac7"),
                             Age = "10",
                             Email = "email739@gmail.com",
                             FirstName = "FirstName739",
@@ -9139,11 +9881,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName739",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("f9cf3d17-85f9-472b-8d10-10b6fbcb4e58"),
+                            Id = new Guid("28b617e3-830b-42a6-9f0c-d210ec696261"),
                             Age = "10",
                             Email = "email740@gmail.com",
                             FirstName = "FirstName740",
@@ -9151,11 +9894,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName740",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("c69f9284-648d-4168-a494-aa52769ca59d"),
+                            Id = new Guid("caa3f713-8e03-46a8-afd7-20de7e1f718d"),
                             Age = "10",
                             Email = "email741@gmail.com",
                             FirstName = "FirstName741",
@@ -9163,11 +9907,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName741",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("7db7b8d4-5712-4f30-89cd-a1070bf59ef8"),
+                            Id = new Guid("0a85c43b-accc-44e1-9658-2f6c326bb59e"),
                             Age = "10",
                             Email = "email742@gmail.com",
                             FirstName = "FirstName742",
@@ -9175,11 +9920,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName742",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("06ad3b04-0594-458c-8046-96a64df4f4bb"),
+                            Id = new Guid("9437e9d2-9891-4d30-88fb-34c885908aa2"),
                             Age = "10",
                             Email = "email743@gmail.com",
                             FirstName = "FirstName743",
@@ -9187,11 +9933,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName743",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("53d6a026-a57a-4565-a2d6-2793677ce26a"),
+                            Id = new Guid("894c5058-80e9-43ac-95b5-be97040c80bf"),
                             Age = "10",
                             Email = "email744@gmail.com",
                             FirstName = "FirstName744",
@@ -9199,11 +9946,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName744",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("512230ec-a548-46a0-9b8a-ccef4f8ad9ab"),
+                            Id = new Guid("c952c4c3-c4cb-453c-a8cc-f90728355bf6"),
                             Age = "10",
                             Email = "email745@gmail.com",
                             FirstName = "FirstName745",
@@ -9211,11 +9959,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName745",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("a0e7bbc0-4dc7-417e-b713-250a9ef8bc8c"),
+                            Id = new Guid("2e231656-9d8b-430f-b743-99bbdbf87a5b"),
                             Age = "10",
                             Email = "email746@gmail.com",
                             FirstName = "FirstName746",
@@ -9223,11 +9972,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName746",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("d103f8ff-2dce-4955-a269-a3b742e0e496"),
+                            Id = new Guid("9430c2b1-e7d4-4e0f-b688-32687fcc298b"),
                             Age = "10",
                             Email = "email747@gmail.com",
                             FirstName = "FirstName747",
@@ -9235,11 +9985,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName747",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("af41c15f-a8f8-401d-9d03-85b84b556932"),
+                            Id = new Guid("45d06f4a-3990-4593-b0c2-8ed9bebcbfa0"),
                             Age = "10",
                             Email = "email748@gmail.com",
                             FirstName = "FirstName748",
@@ -9247,11 +9998,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName748",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("73664c9b-2b3e-4cdd-82d8-4e7bdf379fdb"),
+                            Id = new Guid("eab2a67b-b7cb-4872-aa47-557959adcae8"),
                             Age = "10",
                             Email = "email749@gmail.com",
                             FirstName = "FirstName749",
@@ -9259,11 +10011,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName749",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("c1941304-910c-4de5-b882-daf942168be9"),
+                            Id = new Guid("8597d9a4-f6cd-4700-91d8-cc03fd9b7918"),
                             Age = "10",
                             Email = "email750@gmail.com",
                             FirstName = "FirstName750",
@@ -9271,11 +10024,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName750",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("47a517a0-b50a-4014-9db1-cc3c46e58120"),
+                            Id = new Guid("1cde7421-8351-44d2-9e5c-6c7ffaebd8fc"),
                             Age = "10",
                             Email = "email751@gmail.com",
                             FirstName = "FirstName751",
@@ -9283,11 +10037,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName751",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("a51ad424-aef1-4fef-b260-74ff6196e1a3"),
+                            Id = new Guid("e7a750c4-e268-498e-a826-13e330134b87"),
                             Age = "10",
                             Email = "email752@gmail.com",
                             FirstName = "FirstName752",
@@ -9295,11 +10050,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName752",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("dd184b80-c311-4903-a5be-7d0234841343"),
+                            Id = new Guid("1016a59b-4533-4833-8673-3b5752ec8852"),
                             Age = "10",
                             Email = "email753@gmail.com",
                             FirstName = "FirstName753",
@@ -9307,11 +10063,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName753",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("546a1dbb-3abe-48cf-a5f4-e411b060c632"),
+                            Id = new Guid("9e4c6a3d-8a4a-4d7d-8d81-69f267d82937"),
                             Age = "10",
                             Email = "email754@gmail.com",
                             FirstName = "FirstName754",
@@ -9319,11 +10076,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName754",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("55d3d923-a58c-417a-90e5-be70dcbad807"),
+                            Id = new Guid("3390cb78-e014-4b98-b75f-cebb2ac458cf"),
                             Age = "10",
                             Email = "email755@gmail.com",
                             FirstName = "FirstName755",
@@ -9331,11 +10089,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName755",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("e3848e29-75ae-4a69-b265-3ae045fcc211"),
+                            Id = new Guid("aea5928e-a5a8-4ddf-9e19-216ed3d4180c"),
                             Age = "10",
                             Email = "email756@gmail.com",
                             FirstName = "FirstName756",
@@ -9343,11 +10102,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName756",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("b1185266-5de0-4426-bd8a-a32b777ced3a"),
+                            Id = new Guid("5a41ec1d-3a4d-48cb-bb3c-48d80d90d4aa"),
                             Age = "10",
                             Email = "email757@gmail.com",
                             FirstName = "FirstName757",
@@ -9355,11 +10115,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName757",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("44480e4a-8989-4664-bbb2-7679319c5303"),
+                            Id = new Guid("2e1e55c6-873e-42b0-903f-bc8d4045c4ad"),
                             Age = "10",
                             Email = "email758@gmail.com",
                             FirstName = "FirstName758",
@@ -9367,11 +10128,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName758",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("d56d1589-94a6-4f8c-bee4-6af11064fccc"),
+                            Id = new Guid("557fd0b0-2a6f-4700-bbc7-21cbf536446e"),
                             Age = "10",
                             Email = "email759@gmail.com",
                             FirstName = "FirstName759",
@@ -9379,11 +10141,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName759",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("6c42c078-e515-4d13-a9ad-c07790caef7c"),
+                            Id = new Guid("37f6654b-b69b-460d-9f23-e2002b1be3bd"),
                             Age = "10",
                             Email = "email760@gmail.com",
                             FirstName = "FirstName760",
@@ -9391,11 +10154,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName760",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("4b601453-5f6c-439c-aac9-424849f26f85"),
+                            Id = new Guid("ad5e3a4b-b1bb-49d1-a95b-dadb3f74b86f"),
                             Age = "10",
                             Email = "email761@gmail.com",
                             FirstName = "FirstName761",
@@ -9403,11 +10167,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName761",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("a9441f89-4489-4997-8cc8-5ba750b44434"),
+                            Id = new Guid("1fcf38aa-458a-4482-8aa8-cb1d74acdc09"),
                             Age = "10",
                             Email = "email762@gmail.com",
                             FirstName = "FirstName762",
@@ -9415,11 +10180,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName762",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("a75f9b24-3d15-48ee-8ef3-fd9eba0dd3e3"),
+                            Id = new Guid("45829019-1899-49a2-ab55-8611413ebb57"),
                             Age = "10",
                             Email = "email763@gmail.com",
                             FirstName = "FirstName763",
@@ -9427,11 +10193,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName763",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("f87fd6e5-56d0-48ed-96c3-b19e4581871a"),
+                            Id = new Guid("b2ac2aba-0a5d-4e6e-a3ff-cd22379e3ae4"),
                             Age = "10",
                             Email = "email764@gmail.com",
                             FirstName = "FirstName764",
@@ -9439,11 +10206,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName764",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("ac9752b1-7257-4e84-9a1f-ef1729c43498"),
+                            Id = new Guid("95d0ff22-b3ef-4eaa-a6e9-28824394a5d3"),
                             Age = "10",
                             Email = "email765@gmail.com",
                             FirstName = "FirstName765",
@@ -9451,11 +10219,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName765",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("675815ca-9d28-4bea-90f3-58f7a976e73a"),
+                            Id = new Guid("59623f27-fac5-4e3d-9136-e4cb5d32b65c"),
                             Age = "10",
                             Email = "email766@gmail.com",
                             FirstName = "FirstName766",
@@ -9463,11 +10232,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName766",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("5a206688-8e30-4509-9f58-44b05b0aac92"),
+                            Id = new Guid("dbc1545d-fddc-4cdb-b296-8da35420045a"),
                             Age = "10",
                             Email = "email767@gmail.com",
                             FirstName = "FirstName767",
@@ -9475,11 +10245,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName767",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("a4c7773b-5b1e-487b-8307-4560af4ad6bb"),
+                            Id = new Guid("d062a4f1-cc39-43cc-9c85-2ced368fd6c3"),
                             Age = "10",
                             Email = "email768@gmail.com",
                             FirstName = "FirstName768",
@@ -9487,11 +10258,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName768",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("e8d885a6-2442-48f1-b4d7-de14c201999d"),
+                            Id = new Guid("8ca404d4-15d0-481b-8dd3-240668c8ec00"),
                             Age = "10",
                             Email = "email769@gmail.com",
                             FirstName = "FirstName769",
@@ -9499,11 +10271,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName769",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("6aa94ecd-c33f-4ba2-9ce6-32b28d263f6f"),
+                            Id = new Guid("a6223387-4c1e-4401-b19f-cf2763b2ccc9"),
                             Age = "10",
                             Email = "email770@gmail.com",
                             FirstName = "FirstName770",
@@ -9511,11 +10284,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName770",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("a49a5fca-4aaf-497f-a6d6-96cfc0782796"),
+                            Id = new Guid("0f329281-c947-49b2-b657-5a9cf3ed7aca"),
                             Age = "10",
                             Email = "email771@gmail.com",
                             FirstName = "FirstName771",
@@ -9523,11 +10297,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName771",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("9e828c92-4fee-4eb1-ad55-121cf91cb752"),
+                            Id = new Guid("23546603-fb7f-4381-b8d6-46798e895ed7"),
                             Age = "10",
                             Email = "email772@gmail.com",
                             FirstName = "FirstName772",
@@ -9535,11 +10310,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName772",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("57300e4c-369d-4618-8405-77250075fc12"),
+                            Id = new Guid("181a7b89-6b0c-44bb-86a9-1d33b402ebf2"),
                             Age = "10",
                             Email = "email773@gmail.com",
                             FirstName = "FirstName773",
@@ -9547,11 +10323,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName773",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("ac442438-12f3-4e24-bae9-0ccd878391cc"),
+                            Id = new Guid("5ed44a7e-0f1f-475e-8273-0a63a99a8e14"),
                             Age = "10",
                             Email = "email774@gmail.com",
                             FirstName = "FirstName774",
@@ -9559,11 +10336,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName774",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("9da75912-a07c-4c41-aa8f-5eb5a850f264"),
+                            Id = new Guid("e318d670-c8b4-4c18-b541-27fba87ec4d6"),
                             Age = "10",
                             Email = "email775@gmail.com",
                             FirstName = "FirstName775",
@@ -9571,11 +10349,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName775",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("5296ae77-ea04-4277-aaec-265ac20c0553"),
+                            Id = new Guid("ac96affe-fd5b-4103-ba87-b314dcfd47b0"),
                             Age = "10",
                             Email = "email776@gmail.com",
                             FirstName = "FirstName776",
@@ -9583,11 +10362,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName776",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("25caa4a6-4cb4-4c32-bf76-9187f147de7f"),
+                            Id = new Guid("c1b5cfc4-48f4-4b54-b394-c02087836e8d"),
                             Age = "10",
                             Email = "email777@gmail.com",
                             FirstName = "FirstName777",
@@ -9595,11 +10375,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName777",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("530068cb-0673-4429-9bb9-2d75df27056c"),
+                            Id = new Guid("c393d147-d3a1-48e2-97b2-e2514d286681"),
                             Age = "10",
                             Email = "email778@gmail.com",
                             FirstName = "FirstName778",
@@ -9607,11 +10388,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName778",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("3ba13c10-a903-4a22-93ad-0eee05b9d676"),
+                            Id = new Guid("2f16ff01-4a09-4f94-8476-4e8e3822b20b"),
                             Age = "10",
                             Email = "email779@gmail.com",
                             FirstName = "FirstName779",
@@ -9619,11 +10401,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName779",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("700ba066-45a8-4c9b-9cbd-e93b6b805a58"),
+                            Id = new Guid("eb35a261-768f-456b-aaa5-655a97992a81"),
                             Age = "10",
                             Email = "email780@gmail.com",
                             FirstName = "FirstName780",
@@ -9631,11 +10414,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName780",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("f4afee9d-45ba-47fd-a39e-6a2c999e8b74"),
+                            Id = new Guid("76871e51-1d35-480f-ab0d-9ff513422adf"),
                             Age = "10",
                             Email = "email781@gmail.com",
                             FirstName = "FirstName781",
@@ -9643,11 +10427,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName781",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("32c09dcc-2a83-4c5b-98de-9109441f6ea1"),
+                            Id = new Guid("6853c5f2-32ef-4ab3-b33b-28341ec2af88"),
                             Age = "10",
                             Email = "email782@gmail.com",
                             FirstName = "FirstName782",
@@ -9655,11 +10440,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName782",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("a5fd28f6-3f80-45fb-b9ae-e1a90ebe4f3e"),
+                            Id = new Guid("a98f21f7-ab9b-4823-b2dc-5523b702638d"),
                             Age = "10",
                             Email = "email783@gmail.com",
                             FirstName = "FirstName783",
@@ -9667,11 +10453,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName783",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("b16e8bdb-95bf-4271-b03d-cd5edab99ddc"),
+                            Id = new Guid("02975798-6da5-47ca-b9c7-22b67d0ce78f"),
                             Age = "10",
                             Email = "email784@gmail.com",
                             FirstName = "FirstName784",
@@ -9679,11 +10466,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName784",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("b76f16e0-e058-438d-8b62-e84c2180001b"),
+                            Id = new Guid("d8df92bc-356f-4571-b84d-62af51bbceb9"),
                             Age = "10",
                             Email = "email785@gmail.com",
                             FirstName = "FirstName785",
@@ -9691,11 +10479,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName785",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("8ab8bd37-46ff-48f2-ac68-d72897f01846"),
+                            Id = new Guid("5196c58b-a04f-4597-bc26-7b7f40e523eb"),
                             Age = "10",
                             Email = "email786@gmail.com",
                             FirstName = "FirstName786",
@@ -9703,11 +10492,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName786",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("0d6217ba-b439-430d-b4f4-1931af55af84"),
+                            Id = new Guid("645004d8-8da4-4598-b70d-23c9c1cd78af"),
                             Age = "10",
                             Email = "email787@gmail.com",
                             FirstName = "FirstName787",
@@ -9715,11 +10505,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName787",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("5053923c-c9bd-4a37-b809-a27df890ccaa"),
+                            Id = new Guid("68c4fa62-8b2c-498a-8f3a-a0b24275595d"),
                             Age = "10",
                             Email = "email788@gmail.com",
                             FirstName = "FirstName788",
@@ -9727,11 +10518,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName788",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("b42ffc6d-c2bc-482e-a0de-ef9f8f23295b"),
+                            Id = new Guid("5a42922e-648e-4b27-bdef-d7d034af2f63"),
                             Age = "10",
                             Email = "email789@gmail.com",
                             FirstName = "FirstName789",
@@ -9739,11 +10531,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName789",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("380098f9-1e33-42d2-b04f-8350596ddcfd"),
+                            Id = new Guid("c4111210-72fa-4a24-8b84-a58be060f7d8"),
                             Age = "10",
                             Email = "email790@gmail.com",
                             FirstName = "FirstName790",
@@ -9751,11 +10544,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName790",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("4e1c5cf4-3edf-4e82-b838-c58e78c3b4a5"),
+                            Id = new Guid("db4f332e-c060-41a0-9a16-eaed24941aa3"),
                             Age = "10",
                             Email = "email791@gmail.com",
                             FirstName = "FirstName791",
@@ -9763,11 +10557,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName791",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("201143ed-c914-4604-ade6-4c95fce82f56"),
+                            Id = new Guid("f915a611-06cb-4b1d-ba3a-400f1f2e62d9"),
                             Age = "10",
                             Email = "email792@gmail.com",
                             FirstName = "FirstName792",
@@ -9775,11 +10570,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName792",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("11608506-83c0-4a97-b674-91009db91e72"),
+                            Id = new Guid("8f42a40e-4dc6-4485-8f97-5ac6165c33e7"),
                             Age = "10",
                             Email = "email793@gmail.com",
                             FirstName = "FirstName793",
@@ -9787,11 +10583,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName793",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("cc889abe-06f8-46c9-844a-9eff65185a1f"),
+                            Id = new Guid("4971806c-d8b4-4ad9-81be-b2dfbbf6f0ed"),
                             Age = "10",
                             Email = "email794@gmail.com",
                             FirstName = "FirstName794",
@@ -9799,11 +10596,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName794",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("629885f8-f01e-4e11-80dc-a1ca08e8deea"),
+                            Id = new Guid("1b3fe63b-ed34-4ba4-8abd-71596b6ddcd6"),
                             Age = "10",
                             Email = "email795@gmail.com",
                             FirstName = "FirstName795",
@@ -9811,11 +10609,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName795",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("90b5f113-7f1e-4ac7-a291-e388bbe76138"),
+                            Id = new Guid("e195c4a5-c2b1-48b5-9c97-41d3783aa87c"),
                             Age = "10",
                             Email = "email796@gmail.com",
                             FirstName = "FirstName796",
@@ -9823,11 +10622,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName796",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("adc6979d-e7a3-4417-afa0-9868d0780def"),
+                            Id = new Guid("e6180963-18be-4ef3-b64a-a03759339121"),
                             Age = "10",
                             Email = "email797@gmail.com",
                             FirstName = "FirstName797",
@@ -9835,11 +10635,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName797",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("2fd999cf-e8e4-49ca-890f-3a8f2aca5273"),
+                            Id = new Guid("4344d391-b857-44fb-9d6a-a1af836f7a93"),
                             Age = "10",
                             Email = "email798@gmail.com",
                             FirstName = "FirstName798",
@@ -9847,11 +10648,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName798",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("88c7ccd1-9cca-4667-8aac-bc3e5c8be3b4"),
+                            Id = new Guid("a88c1bdd-bd33-4ddb-a319-88578f2b8f1b"),
                             Age = "10",
                             Email = "email799@gmail.com",
                             FirstName = "FirstName799",
@@ -9859,11 +10661,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName799",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("245f11d8-3c0d-4c50-838a-32ac6a9d46f1"),
+                            Id = new Guid("45ff4369-2997-42a9-a965-d62096686e21"),
                             Age = "10",
                             Email = "email800@gmail.com",
                             FirstName = "FirstName800",
@@ -9871,11 +10674,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName800",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("8852ddec-e0cf-4ab9-a10a-2d8d9d903cf1"),
+                            Id = new Guid("c40321e1-9a7f-4676-b9c2-5f181410e45d"),
                             Age = "10",
                             Email = "email801@gmail.com",
                             FirstName = "FirstName801",
@@ -9883,11 +10687,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName801",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("69bd0d55-018b-4579-8f0b-174bbe44169e"),
+                            Id = new Guid("67ad83f3-91da-41f5-9b4b-025ad87736c5"),
                             Age = "10",
                             Email = "email802@gmail.com",
                             FirstName = "FirstName802",
@@ -9895,11 +10700,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName802",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("38069349-19cb-40d6-8a72-b124b8e32fbe"),
+                            Id = new Guid("ebf7e3b4-7939-482b-82d6-a3eabc6463f0"),
                             Age = "10",
                             Email = "email803@gmail.com",
                             FirstName = "FirstName803",
@@ -9907,11 +10713,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName803",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("a520687e-bfd7-470d-953c-c3c1e320c223"),
+                            Id = new Guid("2257655d-2d0e-410f-9362-eff6144af356"),
                             Age = "10",
                             Email = "email804@gmail.com",
                             FirstName = "FirstName804",
@@ -9919,11 +10726,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName804",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("eac8c3de-a4df-4a60-8c72-d363f703329d"),
+                            Id = new Guid("7dda4897-7756-4771-9ccc-4cef630b2635"),
                             Age = "10",
                             Email = "email805@gmail.com",
                             FirstName = "FirstName805",
@@ -9931,11 +10739,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName805",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("b14f93dd-c259-409f-b60a-5d96c4d434cf"),
+                            Id = new Guid("19241b25-bb2a-4ed1-aef3-64328e4c75f8"),
                             Age = "10",
                             Email = "email806@gmail.com",
                             FirstName = "FirstName806",
@@ -9943,11 +10752,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName806",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("dc5f9efa-d507-4c4f-91cb-e282269033e6"),
+                            Id = new Guid("23183e6c-492d-4c1a-808c-eeefbfe4243c"),
                             Age = "10",
                             Email = "email807@gmail.com",
                             FirstName = "FirstName807",
@@ -9955,11 +10765,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName807",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("ea9ac155-3ebe-4f14-b953-fe9647c9712a"),
+                            Id = new Guid("71a29f31-fc1a-4cbd-a248-830b6e417422"),
                             Age = "10",
                             Email = "email808@gmail.com",
                             FirstName = "FirstName808",
@@ -9967,11 +10778,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName808",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("da446a51-268e-4ea5-bd50-f035abd71a60"),
+                            Id = new Guid("3ce3b5c0-9afd-4912-b315-4bcada5964da"),
                             Age = "10",
                             Email = "email809@gmail.com",
                             FirstName = "FirstName809",
@@ -9979,11 +10791,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName809",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("597c3ef4-7817-41c9-97e7-0e67f05d3265"),
+                            Id = new Guid("51c75a2a-fc20-4493-a43d-3b89d15c8f8a"),
                             Age = "10",
                             Email = "email810@gmail.com",
                             FirstName = "FirstName810",
@@ -9991,11 +10804,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName810",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("0c3fd53b-1589-4d08-aa4f-f7860fd03f09"),
+                            Id = new Guid("2fd42639-7e16-4364-bb2c-0a6d2ed93fc8"),
                             Age = "10",
                             Email = "email811@gmail.com",
                             FirstName = "FirstName811",
@@ -10003,11 +10817,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName811",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("7e72dd05-505d-4879-b500-1b75241db6d3"),
+                            Id = new Guid("aa3d279f-cf1e-40da-bb2e-b65205d49c1f"),
                             Age = "10",
                             Email = "email812@gmail.com",
                             FirstName = "FirstName812",
@@ -10015,11 +10830,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName812",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("f897f3e8-f0f7-426a-ba45-4ffa21030bb1"),
+                            Id = new Guid("319666c7-5c45-4122-9915-1bcbb0b15c50"),
                             Age = "10",
                             Email = "email813@gmail.com",
                             FirstName = "FirstName813",
@@ -10027,11 +10843,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName813",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("3b2681c4-a198-48a3-9331-c9fa7d04c2e4"),
+                            Id = new Guid("f4b9e9b9-b5fe-46fe-a88a-8adec8eb33e9"),
                             Age = "10",
                             Email = "email814@gmail.com",
                             FirstName = "FirstName814",
@@ -10039,11 +10856,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName814",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("41175b90-9a25-4db0-9b04-d55019547195"),
+                            Id = new Guid("0c0d683f-6168-4d2f-beda-03f5a4057e37"),
                             Age = "10",
                             Email = "email815@gmail.com",
                             FirstName = "FirstName815",
@@ -10051,11 +10869,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName815",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("8d4148c1-c87f-49ea-a5fa-f2c71521a3f1"),
+                            Id = new Guid("fe90b3a9-c61c-48e1-b2ea-5021cecbca57"),
                             Age = "10",
                             Email = "email816@gmail.com",
                             FirstName = "FirstName816",
@@ -10063,11 +10882,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName816",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("8d839503-3e44-47ec-8962-25bc8831357a"),
+                            Id = new Guid("e40cd1da-f985-45ae-86d2-db723545b473"),
                             Age = "10",
                             Email = "email817@gmail.com",
                             FirstName = "FirstName817",
@@ -10075,11 +10895,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName817",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("bf5755bf-d1a2-4609-8526-5d288ce0fd61"),
+                            Id = new Guid("cb141b49-25ab-44e4-8814-32053f4b5681"),
                             Age = "10",
                             Email = "email818@gmail.com",
                             FirstName = "FirstName818",
@@ -10087,11 +10908,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName818",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("ec0874d2-ba20-4d45-979d-b91896f1d26f"),
+                            Id = new Guid("1a412040-532b-46e9-a88e-6e58a664311e"),
                             Age = "10",
                             Email = "email819@gmail.com",
                             FirstName = "FirstName819",
@@ -10099,11 +10921,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName819",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("7ff97545-944a-4ea5-8f97-4f6964e43517"),
+                            Id = new Guid("872261c1-fc99-41c1-94ef-4f8fbb77911c"),
                             Age = "10",
                             Email = "email820@gmail.com",
                             FirstName = "FirstName820",
@@ -10111,11 +10934,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName820",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("b93d0a8c-97c6-43ae-af64-64557cf9eafd"),
+                            Id = new Guid("dfd0cd9b-bade-4ba3-a745-7451a7cb6fa4"),
                             Age = "10",
                             Email = "email821@gmail.com",
                             FirstName = "FirstName821",
@@ -10123,11 +10947,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName821",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("7478272b-a6c5-448f-9f6c-f1b714835281"),
+                            Id = new Guid("70d532fc-d09b-4dfd-a91b-3a5442be1210"),
                             Age = "10",
                             Email = "email822@gmail.com",
                             FirstName = "FirstName822",
@@ -10135,11 +10960,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName822",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("6c753685-9f24-4309-9a7d-892418292c8c"),
+                            Id = new Guid("f0e780f2-d00d-43a3-874d-e91fc0ba8348"),
                             Age = "10",
                             Email = "email823@gmail.com",
                             FirstName = "FirstName823",
@@ -10147,11 +10973,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName823",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("11cfab07-15ea-464c-bbfe-34290895f99e"),
+                            Id = new Guid("8758d6e2-b7f0-4e15-afe3-fd95e40469f7"),
                             Age = "10",
                             Email = "email824@gmail.com",
                             FirstName = "FirstName824",
@@ -10159,11 +10986,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName824",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("db32d4f6-a6ec-49ab-9bbd-361cb13f4ad8"),
+                            Id = new Guid("7029d169-161b-4b6f-8fa2-319aadfd2425"),
                             Age = "10",
                             Email = "email825@gmail.com",
                             FirstName = "FirstName825",
@@ -10171,11 +10999,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName825",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("9f6a1c1b-6552-427d-a217-98b0a675330e"),
+                            Id = new Guid("c4ce2692-55b1-4e5c-8768-78155f470d47"),
                             Age = "10",
                             Email = "email826@gmail.com",
                             FirstName = "FirstName826",
@@ -10183,11 +11012,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName826",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("7710c105-9e62-467e-82f0-30f13f0d4fa2"),
+                            Id = new Guid("55242d58-857a-44df-8f9c-a8b76116805b"),
                             Age = "10",
                             Email = "email827@gmail.com",
                             FirstName = "FirstName827",
@@ -10195,11 +11025,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName827",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("8574f1ff-ff4a-4a44-b07e-6df6b88c9813"),
+                            Id = new Guid("6ea3d3af-e3e2-44cd-9e04-7b3601d5c506"),
                             Age = "10",
                             Email = "email828@gmail.com",
                             FirstName = "FirstName828",
@@ -10207,11 +11038,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName828",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("3cb22d8b-40fb-4a78-a664-d43ac26e1010"),
+                            Id = new Guid("247c1a8c-4a83-4157-bb6e-9d6a0412df50"),
                             Age = "10",
                             Email = "email829@gmail.com",
                             FirstName = "FirstName829",
@@ -10219,11 +11051,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName829",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("bcf504f7-f100-4e8a-8faf-85fdd3729a26"),
+                            Id = new Guid("fdf6523b-ba39-4f24-b1ac-baecf6ac0fba"),
                             Age = "10",
                             Email = "email830@gmail.com",
                             FirstName = "FirstName830",
@@ -10231,11 +11064,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName830",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("690ef1e4-c657-43af-bb81-804b05c76904"),
+                            Id = new Guid("73889efa-5409-4164-9899-fbac70bc003d"),
                             Age = "10",
                             Email = "email831@gmail.com",
                             FirstName = "FirstName831",
@@ -10243,11 +11077,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName831",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("280a1673-4df4-4a33-9d3f-d2bcb8542a03"),
+                            Id = new Guid("7676ddd2-8119-4a1d-8633-b1bd51c4ec3f"),
                             Age = "10",
                             Email = "email832@gmail.com",
                             FirstName = "FirstName832",
@@ -10255,11 +11090,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName832",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("04434b58-eb8d-4cb6-96ea-107da11e0c1f"),
+                            Id = new Guid("f7931ebf-c020-4a12-8463-295eaa68962c"),
                             Age = "10",
                             Email = "email833@gmail.com",
                             FirstName = "FirstName833",
@@ -10267,11 +11103,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName833",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("cb7c96c2-96d8-40f7-87b4-8bfc68cd13e8"),
+                            Id = new Guid("ed6825da-9d60-43b7-b590-dcdf4c9eadd6"),
                             Age = "10",
                             Email = "email834@gmail.com",
                             FirstName = "FirstName834",
@@ -10279,11 +11116,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName834",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("fe8dbafa-2df0-4b87-9aa9-67630aa1eb8b"),
+                            Id = new Guid("883a1945-7789-4633-875e-6d3ed99a62d0"),
                             Age = "10",
                             Email = "email835@gmail.com",
                             FirstName = "FirstName835",
@@ -10291,11 +11129,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName835",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("8ef8ae45-7ef1-44f5-a6d3-0ecb8da9b7a6"),
+                            Id = new Guid("b5f89b79-f184-4204-98f2-1b92f5c8ab6a"),
                             Age = "10",
                             Email = "email836@gmail.com",
                             FirstName = "FirstName836",
@@ -10303,11 +11142,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName836",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("ac9abe79-9357-4fe6-b291-f5a8bf0f71ee"),
+                            Id = new Guid("1ba18bd5-1d0f-4220-8ac8-e74cc92cfd45"),
                             Age = "10",
                             Email = "email837@gmail.com",
                             FirstName = "FirstName837",
@@ -10315,11 +11155,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName837",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("034f4276-4f4d-4548-96e3-92c668c0e8eb"),
+                            Id = new Guid("ff62e5c5-c0bb-480a-abbd-1461234d261b"),
                             Age = "10",
                             Email = "email838@gmail.com",
                             FirstName = "FirstName838",
@@ -10327,11 +11168,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName838",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("40e2dcf5-380f-4412-aa60-056e339c1bf1"),
+                            Id = new Guid("3f29276a-e638-40bc-827d-374b05d2cb4d"),
                             Age = "10",
                             Email = "email839@gmail.com",
                             FirstName = "FirstName839",
@@ -10339,11 +11181,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName839",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("49fae55a-d76d-496e-b231-aec0d1c9daad"),
+                            Id = new Guid("644cf768-de52-4def-adee-19518f7d2b5d"),
                             Age = "10",
                             Email = "email840@gmail.com",
                             FirstName = "FirstName840",
@@ -10351,11 +11194,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName840",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("9a9502b6-204c-49b2-98f6-50f006fd7fdd"),
+                            Id = new Guid("1a6e9812-686f-4760-a29b-f0d7c625a159"),
                             Age = "10",
                             Email = "email841@gmail.com",
                             FirstName = "FirstName841",
@@ -10363,11 +11207,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName841",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("b9455108-c3ba-4507-95a6-ce97b76fcb12"),
+                            Id = new Guid("b6098db7-dbeb-43db-aad4-cde62fdeaf72"),
                             Age = "10",
                             Email = "email842@gmail.com",
                             FirstName = "FirstName842",
@@ -10375,11 +11220,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName842",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("eb7b92c8-ab66-4e00-a9e2-2c65038680cf"),
+                            Id = new Guid("d1932c8a-86d6-467f-8a6b-f0b1ed95f94b"),
                             Age = "10",
                             Email = "email843@gmail.com",
                             FirstName = "FirstName843",
@@ -10387,11 +11233,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName843",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("09dea072-4edb-4da8-abd3-f8593581c0b9"),
+                            Id = new Guid("7aec70a9-8133-459b-962e-d3c9c27d8126"),
                             Age = "10",
                             Email = "email844@gmail.com",
                             FirstName = "FirstName844",
@@ -10399,11 +11246,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName844",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("b4389212-ca72-43ed-bfcf-330c17f5df00"),
+                            Id = new Guid("acab4ec7-e2ae-405d-b5b5-af8cb72a6f3f"),
                             Age = "10",
                             Email = "email845@gmail.com",
                             FirstName = "FirstName845",
@@ -10411,11 +11259,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName845",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("d4254478-5894-4b03-895d-f6ee7c0498de"),
+                            Id = new Guid("90fd96ae-91e7-498f-9f52-8f29003ad1a3"),
                             Age = "10",
                             Email = "email846@gmail.com",
                             FirstName = "FirstName846",
@@ -10423,11 +11272,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName846",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("3bd86d88-baca-4338-8da8-b151b974050b"),
+                            Id = new Guid("ab6ccdbb-b31e-416b-9f09-a5eae5ff1bd7"),
                             Age = "10",
                             Email = "email847@gmail.com",
                             FirstName = "FirstName847",
@@ -10435,11 +11285,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName847",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("60aecf01-fbdc-404c-a3f9-474fe674d2be"),
+                            Id = new Guid("31a1c579-cadc-4aa8-ab35-3d770a34437f"),
                             Age = "10",
                             Email = "email848@gmail.com",
                             FirstName = "FirstName848",
@@ -10447,11 +11298,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName848",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("36904baa-75e3-4a56-9ae2-0aee1eba5247"),
+                            Id = new Guid("0b33e487-6656-4b3f-9267-95223c8fd3b7"),
                             Age = "10",
                             Email = "email849@gmail.com",
                             FirstName = "FirstName849",
@@ -10459,11 +11311,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName849",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("a0a4470b-e13d-4a33-9397-cd345a91f8e7"),
+                            Id = new Guid("d491b734-dc7f-4a1a-bb88-3a7aae3ee5dc"),
                             Age = "10",
                             Email = "email850@gmail.com",
                             FirstName = "FirstName850",
@@ -10471,11 +11324,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName850",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("1bb1c5e4-feef-4c80-b7a7-4ac019a9d95b"),
+                            Id = new Guid("5b5406cc-ae49-415a-9737-8e7c27ad33e1"),
                             Age = "10",
                             Email = "email851@gmail.com",
                             FirstName = "FirstName851",
@@ -10483,11 +11337,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName851",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("c4ccb45d-52d1-4d69-a794-e35ed6dec284"),
+                            Id = new Guid("3cb9d98c-1c65-4c18-b147-87d81f779929"),
                             Age = "10",
                             Email = "email852@gmail.com",
                             FirstName = "FirstName852",
@@ -10495,11 +11350,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName852",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("ec92b18b-9cad-4a5b-841e-29b66f295c74"),
+                            Id = new Guid("7235eea4-3703-4f68-bcae-9a8b6613a712"),
                             Age = "10",
                             Email = "email853@gmail.com",
                             FirstName = "FirstName853",
@@ -10507,11 +11363,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName853",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("b55ce9b0-c43d-4b34-9e2e-0bfc4bf57883"),
+                            Id = new Guid("1896eb43-2975-47b0-9ded-f3ad7f629095"),
                             Age = "10",
                             Email = "email854@gmail.com",
                             FirstName = "FirstName854",
@@ -10519,11 +11376,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName854",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("01b200c0-3944-46fd-bdf0-8f2dc3d9492e"),
+                            Id = new Guid("002a5ff0-e54c-4db5-bf34-7c741f5ecff7"),
                             Age = "10",
                             Email = "email855@gmail.com",
                             FirstName = "FirstName855",
@@ -10531,11 +11389,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName855",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("0f581a30-8473-44b6-880d-7c33ea4e4485"),
+                            Id = new Guid("84955c5d-f9b7-4beb-88b1-88276d463dee"),
                             Age = "10",
                             Email = "email856@gmail.com",
                             FirstName = "FirstName856",
@@ -10543,11 +11402,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName856",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("32b446a2-594b-4260-995f-29d86fad170e"),
+                            Id = new Guid("ef7636cf-beab-4720-92fd-41add2af7f10"),
                             Age = "10",
                             Email = "email857@gmail.com",
                             FirstName = "FirstName857",
@@ -10555,11 +11415,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName857",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("2e2b28bc-8ddd-4cdd-b54d-4b456d8e924f"),
+                            Id = new Guid("7bc2b782-3661-4af4-bd76-6b611d2eaf9e"),
                             Age = "10",
                             Email = "email858@gmail.com",
                             FirstName = "FirstName858",
@@ -10567,11 +11428,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName858",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("15f2ad11-3fd4-44b1-9a24-1e9528410a2c"),
+                            Id = new Guid("1905d122-f9d3-4e5c-9de7-eccc4b90b151"),
                             Age = "10",
                             Email = "email859@gmail.com",
                             FirstName = "FirstName859",
@@ -10579,11 +11441,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName859",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("e40d3f40-05bf-4966-8d00-9de13faef22d"),
+                            Id = new Guid("758bcf04-2b3f-48ac-8893-4e8e949866f1"),
                             Age = "10",
                             Email = "email860@gmail.com",
                             FirstName = "FirstName860",
@@ -10591,11 +11454,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName860",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("afd63c6c-b5f2-45b0-aa9a-9e096de93844"),
+                            Id = new Guid("5481bb98-d756-4bbd-84eb-96a32719747f"),
                             Age = "10",
                             Email = "email861@gmail.com",
                             FirstName = "FirstName861",
@@ -10603,11 +11467,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName861",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("f3661c57-8094-4d93-acaa-5e5b32463b92"),
+                            Id = new Guid("0c1ae3cd-b153-44db-9313-3a906021462f"),
                             Age = "10",
                             Email = "email862@gmail.com",
                             FirstName = "FirstName862",
@@ -10615,11 +11480,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName862",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("704d9633-8da9-4872-b387-f83ec87507f3"),
+                            Id = new Guid("4563ea56-6cee-4995-8fa9-ee3e2d97090a"),
                             Age = "10",
                             Email = "email863@gmail.com",
                             FirstName = "FirstName863",
@@ -10627,11 +11493,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName863",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("fdbe50ad-a6cf-4ad3-a716-a7d38d2e18eb"),
+                            Id = new Guid("764d8ed9-984b-4e9c-b267-648dc4a718c5"),
                             Age = "10",
                             Email = "email864@gmail.com",
                             FirstName = "FirstName864",
@@ -10639,11 +11506,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName864",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("5b1065c0-a429-4e23-b39e-7fd45fbd19f6"),
+                            Id = new Guid("2eebbd6e-6049-4c2d-a1a5-a71a4406776e"),
                             Age = "10",
                             Email = "email865@gmail.com",
                             FirstName = "FirstName865",
@@ -10651,11 +11519,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName865",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("519bb99e-4a29-4133-bf1d-513bdd1340f6"),
+                            Id = new Guid("83363378-e21c-476f-9fcc-4949131a1aea"),
                             Age = "10",
                             Email = "email866@gmail.com",
                             FirstName = "FirstName866",
@@ -10663,11 +11532,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName866",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("f3d3eedc-9559-4384-8254-c2e51881c359"),
+                            Id = new Guid("64eda7fe-7ae8-43d9-a45f-a4ae91090602"),
                             Age = "10",
                             Email = "email867@gmail.com",
                             FirstName = "FirstName867",
@@ -10675,11 +11545,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName867",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("c815f5ac-5b64-4850-b228-487aa0f4468a"),
+                            Id = new Guid("e54d7010-6588-4142-9505-3a7ac6fdc444"),
                             Age = "10",
                             Email = "email868@gmail.com",
                             FirstName = "FirstName868",
@@ -10687,11 +11558,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName868",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("d2b8fc9b-4f15-4ba4-8f43-2961353f47bd"),
+                            Id = new Guid("94768821-e6ed-4bf0-93a7-315a8c6cf699"),
                             Age = "10",
                             Email = "email869@gmail.com",
                             FirstName = "FirstName869",
@@ -10699,11 +11571,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName869",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("34b58017-c367-4614-9239-7644d0f983a6"),
+                            Id = new Guid("3452502c-3eb5-42d7-9e50-af640f1e1d0d"),
                             Age = "10",
                             Email = "email870@gmail.com",
                             FirstName = "FirstName870",
@@ -10711,11 +11584,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName870",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("05c02a86-ea55-4935-add6-28fd8cc96d21"),
+                            Id = new Guid("bceef75e-36e1-43b3-90aa-6fa24bfdf0c0"),
                             Age = "10",
                             Email = "email871@gmail.com",
                             FirstName = "FirstName871",
@@ -10723,11 +11597,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName871",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("cf8d7079-be1c-4edd-8547-cbc7e2019c3f"),
+                            Id = new Guid("8a388380-1216-419d-b2bd-63d018e3ec76"),
                             Age = "10",
                             Email = "email872@gmail.com",
                             FirstName = "FirstName872",
@@ -10735,11 +11610,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName872",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("f425c2ec-f77b-4322-b2ff-1c1f9b8a2c0f"),
+                            Id = new Guid("4e9edd2f-2504-488e-a14f-ae0dd58cd633"),
                             Age = "10",
                             Email = "email873@gmail.com",
                             FirstName = "FirstName873",
@@ -10747,11 +11623,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName873",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("b98f13f1-cd44-49b0-81d2-38e4757d25ae"),
+                            Id = new Guid("af02693d-e256-409b-916e-7fbf481a29bd"),
                             Age = "10",
                             Email = "email874@gmail.com",
                             FirstName = "FirstName874",
@@ -10759,11 +11636,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName874",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("5e10afcd-c37e-4b1d-bb67-92eac4ade7de"),
+                            Id = new Guid("841868c8-95ba-4c94-aba7-c2e7a8af3417"),
                             Age = "10",
                             Email = "email875@gmail.com",
                             FirstName = "FirstName875",
@@ -10771,11 +11649,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName875",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("83462c05-da7a-44f4-9bef-77063d65b331"),
+                            Id = new Guid("65abddee-9984-4cdb-8c61-b2e03d82e7db"),
                             Age = "10",
                             Email = "email876@gmail.com",
                             FirstName = "FirstName876",
@@ -10783,11 +11662,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName876",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("cbb69cfe-6f81-40e1-bf80-c165cd9fa187"),
+                            Id = new Guid("ac09ab8c-a95e-48bd-beab-3843eb0b5c32"),
                             Age = "10",
                             Email = "email877@gmail.com",
                             FirstName = "FirstName877",
@@ -10795,11 +11675,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName877",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("80bb70fe-b389-4420-983d-92b6b188aa10"),
+                            Id = new Guid("b29084b5-bcb7-4be8-bcfd-00f6318314d7"),
                             Age = "10",
                             Email = "email878@gmail.com",
                             FirstName = "FirstName878",
@@ -10807,11 +11688,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName878",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("bf45fb06-b848-4eaa-bb75-50be4c276622"),
+                            Id = new Guid("2a40bdb1-dcbd-4dfb-9cb0-6bb5210380f4"),
                             Age = "10",
                             Email = "email879@gmail.com",
                             FirstName = "FirstName879",
@@ -10819,11 +11701,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName879",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("4697ab0c-78f0-4c9a-a075-e42f77015ed5"),
+                            Id = new Guid("754159cb-b629-4be5-9387-674b38653f94"),
                             Age = "10",
                             Email = "email880@gmail.com",
                             FirstName = "FirstName880",
@@ -10831,11 +11714,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName880",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("57ead129-9196-47c7-a377-6cba6c0d859c"),
+                            Id = new Guid("6ef67d02-0edc-4555-ac2a-a2be6c50aaaf"),
                             Age = "10",
                             Email = "email881@gmail.com",
                             FirstName = "FirstName881",
@@ -10843,11 +11727,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName881",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("8bb0f9af-c87c-4940-b43a-983eece459fb"),
+                            Id = new Guid("ffe1a624-01b6-408e-914b-c65fe677c86e"),
                             Age = "10",
                             Email = "email882@gmail.com",
                             FirstName = "FirstName882",
@@ -10855,11 +11740,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName882",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("b12d530c-9627-4a8c-877e-127074e352c5"),
+                            Id = new Guid("a2dc1bc5-cec5-4f82-8a44-1b9c6d9b3560"),
                             Age = "10",
                             Email = "email883@gmail.com",
                             FirstName = "FirstName883",
@@ -10867,11 +11753,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName883",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("330d1250-3258-49f3-926a-75367ed20963"),
+                            Id = new Guid("e02ee279-4856-400a-900b-572adf19f513"),
                             Age = "10",
                             Email = "email884@gmail.com",
                             FirstName = "FirstName884",
@@ -10879,11 +11766,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName884",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("8009a7ce-a7bc-4544-97e5-9936cbaa4d92"),
+                            Id = new Guid("31461d98-3a52-4702-a1cb-3cb4dd24aece"),
                             Age = "10",
                             Email = "email885@gmail.com",
                             FirstName = "FirstName885",
@@ -10891,11 +11779,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName885",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("1d27e6f3-1b44-4bee-aa9e-439df000d25b"),
+                            Id = new Guid("59f9c5dc-ee7c-46e3-9fe9-17a7d9cf1d84"),
                             Age = "10",
                             Email = "email886@gmail.com",
                             FirstName = "FirstName886",
@@ -10903,11 +11792,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName886",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("91167b97-9b85-4151-b1e1-949344e6331c"),
+                            Id = new Guid("07fd5936-a4e3-4200-a9f5-fda0d4fa93cc"),
                             Age = "10",
                             Email = "email887@gmail.com",
                             FirstName = "FirstName887",
@@ -10915,11 +11805,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName887",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("8f5814a4-3e77-476f-98fc-bdeb02538748"),
+                            Id = new Guid("ae73a08b-1f38-4fff-912a-7b21f19076b9"),
                             Age = "10",
                             Email = "email888@gmail.com",
                             FirstName = "FirstName888",
@@ -10927,11 +11818,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName888",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("36dbc2e8-5e1e-479c-bf50-de4a16948825"),
+                            Id = new Guid("c436fb75-4306-4a99-863c-863b78a17cb9"),
                             Age = "10",
                             Email = "email889@gmail.com",
                             FirstName = "FirstName889",
@@ -10939,11 +11831,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName889",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("047d4efa-f53c-44ef-a67b-cab6d8ebc051"),
+                            Id = new Guid("e03a5259-987a-4d5b-9200-f87fa4ab795e"),
                             Age = "10",
                             Email = "email890@gmail.com",
                             FirstName = "FirstName890",
@@ -10951,11 +11844,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName890",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("ddcdd9ff-8dbe-4a20-b11e-ed4a47d1060d"),
+                            Id = new Guid("7db35d58-bc3e-49d5-a35c-31498c7fbdbc"),
                             Age = "10",
                             Email = "email891@gmail.com",
                             FirstName = "FirstName891",
@@ -10963,11 +11857,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName891",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("28887260-6e56-40e1-a25d-f3fba28bec28"),
+                            Id = new Guid("4963b065-1b63-43be-9802-f392bb42f963"),
                             Age = "10",
                             Email = "email892@gmail.com",
                             FirstName = "FirstName892",
@@ -10975,11 +11870,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName892",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("bd4e3a5d-4a2b-4699-b991-f75db06c54a5"),
+                            Id = new Guid("5668c1a6-0980-443f-a5ab-9b5012d36e0f"),
                             Age = "10",
                             Email = "email893@gmail.com",
                             FirstName = "FirstName893",
@@ -10987,11 +11883,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName893",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("897c0756-88a7-40ce-83a4-84f5852a13be"),
+                            Id = new Guid("2309d838-6368-4bef-a3d1-0a79b92c705f"),
                             Age = "10",
                             Email = "email894@gmail.com",
                             FirstName = "FirstName894",
@@ -10999,11 +11896,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName894",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("63a2f904-fdf9-45a6-8ad1-1694fc100985"),
+                            Id = new Guid("d4a621ae-7da8-46d4-bb44-fa4db1d5392d"),
                             Age = "10",
                             Email = "email895@gmail.com",
                             FirstName = "FirstName895",
@@ -11011,11 +11909,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName895",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("f50de098-9d8d-49db-9ff0-8b95dbb916ff"),
+                            Id = new Guid("9ca71725-87c0-4047-af6d-905c04c05179"),
                             Age = "10",
                             Email = "email896@gmail.com",
                             FirstName = "FirstName896",
@@ -11023,11 +11922,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName896",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("f90f793d-eec6-4964-a0b9-9efaaf14a4be"),
+                            Id = new Guid("6c73df3f-e307-45ac-9b2b-e37ce0a0bb0d"),
                             Age = "10",
                             Email = "email897@gmail.com",
                             FirstName = "FirstName897",
@@ -11035,11 +11935,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName897",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("282a1eae-58be-4476-8616-c7cd89a2ac4a"),
+                            Id = new Guid("a0bef7f9-4cad-4cab-b334-dc94389caccf"),
                             Age = "10",
                             Email = "email898@gmail.com",
                             FirstName = "FirstName898",
@@ -11047,11 +11948,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName898",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("21625a97-af9b-467e-bf41-89292548f209"),
+                            Id = new Guid("ec0e8eab-9698-495a-b372-143d1c5df83e"),
                             Age = "10",
                             Email = "email899@gmail.com",
                             FirstName = "FirstName899",
@@ -11059,11 +11961,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName899",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("9bddc344-4e9c-48b1-a06c-4d21703edbc7"),
+                            Id = new Guid("7058abfb-2ea8-4af3-b70a-f1f843f0f50d"),
                             Age = "10",
                             Email = "email900@gmail.com",
                             FirstName = "FirstName900",
@@ -11071,11 +11974,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName900",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("dae66ef7-58b4-4d1e-bd94-d407fb6db871"),
+                            Id = new Guid("35f76ebb-b6a5-4e9a-a684-cb7672e377fd"),
                             Age = "10",
                             Email = "email901@gmail.com",
                             FirstName = "FirstName901",
@@ -11083,11 +11987,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName901",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("09ca4dbc-43b6-4c6d-996f-024d1326beb8"),
+                            Id = new Guid("cdff3e89-28a5-48ec-bf95-1adf7b86d870"),
                             Age = "10",
                             Email = "email902@gmail.com",
                             FirstName = "FirstName902",
@@ -11095,11 +12000,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName902",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("dc75e1ad-a7df-44a6-a2ee-3f665efd7d67"),
+                            Id = new Guid("5128ad7b-f73b-44cc-8175-ff2bd9e642f7"),
                             Age = "10",
                             Email = "email903@gmail.com",
                             FirstName = "FirstName903",
@@ -11107,11 +12013,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName903",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("6302c1ca-50dc-48ac-bf28-7250e0116ed8"),
+                            Id = new Guid("3825a9a6-7bfc-427b-9635-e73f9644030f"),
                             Age = "10",
                             Email = "email904@gmail.com",
                             FirstName = "FirstName904",
@@ -11119,11 +12026,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName904",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("425bd01e-111a-47af-b58c-8737a0428eb2"),
+                            Id = new Guid("44473a4d-3177-4ad6-a348-a0169a8a53ab"),
                             Age = "10",
                             Email = "email905@gmail.com",
                             FirstName = "FirstName905",
@@ -11131,11 +12039,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName905",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("1d422dbf-23ae-472c-9575-29b055079504"),
+                            Id = new Guid("dd93ac6f-eb2e-4a1e-87d6-c7defe8e2486"),
                             Age = "10",
                             Email = "email906@gmail.com",
                             FirstName = "FirstName906",
@@ -11143,11 +12052,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName906",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("c06ea422-7a0b-43ba-b322-da961eae7e55"),
+                            Id = new Guid("66e4cb6c-6fd2-4325-baaf-59a7ba56d100"),
                             Age = "10",
                             Email = "email907@gmail.com",
                             FirstName = "FirstName907",
@@ -11155,11 +12065,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName907",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("c5888097-fa1b-4800-9eb6-a7953ba45bb1"),
+                            Id = new Guid("f8787561-105b-419d-9e24-6dd91c068dcf"),
                             Age = "10",
                             Email = "email908@gmail.com",
                             FirstName = "FirstName908",
@@ -11167,11 +12078,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName908",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("986fc820-04a3-4796-b47e-3ef97424ecdd"),
+                            Id = new Guid("23fdfca7-8236-4032-9713-dd78f95cd35b"),
                             Age = "10",
                             Email = "email909@gmail.com",
                             FirstName = "FirstName909",
@@ -11179,11 +12091,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName909",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("a34335e6-eeb6-4b3d-9cfc-f5fad389a434"),
+                            Id = new Guid("fee2d097-17d0-4862-821e-683d47fb6dfa"),
                             Age = "10",
                             Email = "email910@gmail.com",
                             FirstName = "FirstName910",
@@ -11191,11 +12104,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName910",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("eda2c586-cd87-42ce-ab5f-90f422aa2f19"),
+                            Id = new Guid("b71dda31-d86f-471a-86ec-1f3744c76c25"),
                             Age = "10",
                             Email = "email911@gmail.com",
                             FirstName = "FirstName911",
@@ -11203,11 +12117,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName911",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("d9faa7a9-ad6d-462e-be27-5fa8048f7bea"),
+                            Id = new Guid("0bcfc5c3-9d45-498e-86a5-12199b8701ed"),
                             Age = "10",
                             Email = "email912@gmail.com",
                             FirstName = "FirstName912",
@@ -11215,11 +12130,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName912",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("c71681c5-fc8d-4973-ae93-854400ee5c21"),
+                            Id = new Guid("c7fcc93b-f0ab-4b14-83c6-c491fce8fded"),
                             Age = "10",
                             Email = "email913@gmail.com",
                             FirstName = "FirstName913",
@@ -11227,11 +12143,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName913",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("568a9c43-5833-4bac-871c-cacf3ac6017c"),
+                            Id = new Guid("e2f77484-151f-4449-87f5-d3764cb6c792"),
                             Age = "10",
                             Email = "email914@gmail.com",
                             FirstName = "FirstName914",
@@ -11239,11 +12156,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName914",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("ebe443d6-22f7-42b2-b31a-69bb3a1de3e5"),
+                            Id = new Guid("831e8570-5e66-4aef-a6d3-f75567536ab6"),
                             Age = "10",
                             Email = "email915@gmail.com",
                             FirstName = "FirstName915",
@@ -11251,11 +12169,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName915",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("41654024-a852-4436-9076-19b7a77175ae"),
+                            Id = new Guid("78cf4a30-d70f-49a1-b990-d9f6fdc574a8"),
                             Age = "10",
                             Email = "email916@gmail.com",
                             FirstName = "FirstName916",
@@ -11263,11 +12182,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName916",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("0f106f11-4e74-43d0-80fe-2939f20081d3"),
+                            Id = new Guid("80f91ea5-672d-4fad-b3d0-3108a6aba89f"),
                             Age = "10",
                             Email = "email917@gmail.com",
                             FirstName = "FirstName917",
@@ -11275,11 +12195,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName917",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("c51d1bd6-5075-49ef-9539-2babe0918dfd"),
+                            Id = new Guid("1e692ad4-98e0-435d-ba8f-2aa8c7179d93"),
                             Age = "10",
                             Email = "email918@gmail.com",
                             FirstName = "FirstName918",
@@ -11287,11 +12208,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName918",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("39e37d92-d9b5-4987-9805-a493f7ed8067"),
+                            Id = new Guid("ae6047e9-7246-41d1-8ea4-a1256c64094f"),
                             Age = "10",
                             Email = "email919@gmail.com",
                             FirstName = "FirstName919",
@@ -11299,11 +12221,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName919",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("8ef6d429-41da-4e41-8a8b-5abb3442cbf2"),
+                            Id = new Guid("75dd1850-2352-41d9-bf57-5a08680bceea"),
                             Age = "10",
                             Email = "email920@gmail.com",
                             FirstName = "FirstName920",
@@ -11311,11 +12234,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName920",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("117cbe53-1016-4a37-bc33-4d59283ae724"),
+                            Id = new Guid("779ec2f5-691c-484d-b4d9-d56d1873af15"),
                             Age = "10",
                             Email = "email921@gmail.com",
                             FirstName = "FirstName921",
@@ -11323,11 +12247,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName921",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("179ee988-93d2-4b54-a7e1-b8d1bf3a451f"),
+                            Id = new Guid("6f8f3f0b-2cb5-4cac-89e6-9897d6b37a02"),
                             Age = "10",
                             Email = "email922@gmail.com",
                             FirstName = "FirstName922",
@@ -11335,11 +12260,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName922",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("d233ce77-dc04-4abc-a3c9-dc78b420ff00"),
+                            Id = new Guid("3242cc4b-826b-4ef7-ac9f-922bd3f46b45"),
                             Age = "10",
                             Email = "email923@gmail.com",
                             FirstName = "FirstName923",
@@ -11347,11 +12273,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName923",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("55f8bbf4-f2b3-4e79-acd3-ae3b570435e2"),
+                            Id = new Guid("c1d6a1ae-447e-46db-8656-728058b68cab"),
                             Age = "10",
                             Email = "email924@gmail.com",
                             FirstName = "FirstName924",
@@ -11359,11 +12286,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName924",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("b489fdd0-fafd-4a9e-b2e8-054a6d3a7812"),
+                            Id = new Guid("6ed1c982-c4d5-43c5-939d-a43f390f0e2b"),
                             Age = "10",
                             Email = "email925@gmail.com",
                             FirstName = "FirstName925",
@@ -11371,11 +12299,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName925",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("e9408867-ffea-44bf-ad21-81631fe289ff"),
+                            Id = new Guid("fbdacca4-a129-4be0-aed4-2ac103f8383e"),
                             Age = "10",
                             Email = "email926@gmail.com",
                             FirstName = "FirstName926",
@@ -11383,11 +12312,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName926",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("5db18429-55fe-4e2a-be87-edc7d1644747"),
+                            Id = new Guid("b9a5caf7-b6c1-47ed-93d1-2395ba197d94"),
                             Age = "10",
                             Email = "email927@gmail.com",
                             FirstName = "FirstName927",
@@ -11395,11 +12325,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName927",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("0529b3cb-ffbf-46c3-8a1b-a88e211df035"),
+                            Id = new Guid("96671716-5e30-4ac2-980d-11c8653753b3"),
                             Age = "10",
                             Email = "email928@gmail.com",
                             FirstName = "FirstName928",
@@ -11407,11 +12338,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName928",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("2cb749d2-8bcf-43a1-8d78-463bd38583e9"),
+                            Id = new Guid("d62955dd-ebfd-44fc-af18-294c5575640c"),
                             Age = "10",
                             Email = "email929@gmail.com",
                             FirstName = "FirstName929",
@@ -11419,11 +12351,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName929",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("ec453318-6433-46b6-9edb-e146acea03db"),
+                            Id = new Guid("4954a42e-b18e-4f0e-9947-a16964fc4a32"),
                             Age = "10",
                             Email = "email930@gmail.com",
                             FirstName = "FirstName930",
@@ -11431,11 +12364,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName930",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("85d3ea54-cd23-4f8a-ba4a-967df4cd36be"),
+                            Id = new Guid("295d4e2d-6a20-43a3-b47d-c27aa13072fa"),
                             Age = "10",
                             Email = "email931@gmail.com",
                             FirstName = "FirstName931",
@@ -11443,11 +12377,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName931",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("f2bf14f9-561c-473a-9576-52b3df6e1bd2"),
+                            Id = new Guid("b06d8f00-72c7-470e-97bf-0f04199cd6ab"),
                             Age = "10",
                             Email = "email932@gmail.com",
                             FirstName = "FirstName932",
@@ -11455,11 +12390,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName932",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("55dbc4f1-306d-4708-a8ff-2ff9e9003e1f"),
+                            Id = new Guid("dab08e6f-f439-481e-b106-9a2385140574"),
                             Age = "10",
                             Email = "email933@gmail.com",
                             FirstName = "FirstName933",
@@ -11467,11 +12403,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName933",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("c2d3a056-177c-4e59-bd85-ed6a0125e7dd"),
+                            Id = new Guid("54844385-cdc1-4cac-82e6-9ed20be2395d"),
                             Age = "10",
                             Email = "email934@gmail.com",
                             FirstName = "FirstName934",
@@ -11479,11 +12416,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName934",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("425bb3b4-94ee-4484-a845-0665334e1bbf"),
+                            Id = new Guid("1c3fd2bd-57c0-4dfc-9ee9-b7350e15a961"),
                             Age = "10",
                             Email = "email935@gmail.com",
                             FirstName = "FirstName935",
@@ -11491,11 +12429,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName935",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("340cfcb7-7f97-4e63-a203-28c09f836a13"),
+                            Id = new Guid("be3242b2-244b-404b-b7a2-7d66aa942de2"),
                             Age = "10",
                             Email = "email936@gmail.com",
                             FirstName = "FirstName936",
@@ -11503,11 +12442,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName936",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("5dd05368-e49a-4df3-b626-1eb196fcf517"),
+                            Id = new Guid("cb753a7f-7b90-4855-8e92-857cf205f887"),
                             Age = "10",
                             Email = "email937@gmail.com",
                             FirstName = "FirstName937",
@@ -11515,11 +12455,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName937",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("cf75b949-c0be-454c-843a-0fa994208e0c"),
+                            Id = new Guid("fa19fc74-2612-42a6-8353-f88a9d46d05a"),
                             Age = "10",
                             Email = "email938@gmail.com",
                             FirstName = "FirstName938",
@@ -11527,11 +12468,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName938",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("f05162d5-6e56-4f7e-a98e-9d579b32574f"),
+                            Id = new Guid("79724148-9011-415d-b786-3b1940c5e49d"),
                             Age = "10",
                             Email = "email939@gmail.com",
                             FirstName = "FirstName939",
@@ -11539,11 +12481,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName939",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("1e2b823b-6df0-4adc-b5b6-3c4dccdce5df"),
+                            Id = new Guid("09564bc5-621a-4772-b171-4a281a5df7a6"),
                             Age = "10",
                             Email = "email940@gmail.com",
                             FirstName = "FirstName940",
@@ -11551,11 +12494,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName940",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("eb33c781-71a1-43f3-b2fe-e9c8ed32f89b"),
+                            Id = new Guid("96ada138-73e8-4e2a-9bed-e8fc92eae2fe"),
                             Age = "10",
                             Email = "email941@gmail.com",
                             FirstName = "FirstName941",
@@ -11563,11 +12507,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName941",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("afbb3dee-09b9-4f84-a448-3bd68a4805f3"),
+                            Id = new Guid("cc25604d-df70-404c-b57a-78a489064dff"),
                             Age = "10",
                             Email = "email942@gmail.com",
                             FirstName = "FirstName942",
@@ -11575,11 +12520,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName942",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("ecbea973-3bd1-4bf5-8d0a-72f2fc484714"),
+                            Id = new Guid("9c64ea21-6642-41cc-8b08-a3315e578a5e"),
                             Age = "10",
                             Email = "email943@gmail.com",
                             FirstName = "FirstName943",
@@ -11587,11 +12533,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName943",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("36baf15f-089d-4418-b89c-f4780a72a599"),
+                            Id = new Guid("1e539a7c-ba5b-4552-b2dd-34a15d5a80d8"),
                             Age = "10",
                             Email = "email944@gmail.com",
                             FirstName = "FirstName944",
@@ -11599,11 +12546,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName944",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("7d836084-c619-497a-b5c9-b4522c3e7333"),
+                            Id = new Guid("14cf10c6-65cd-4a7c-a087-7fad543741f9"),
                             Age = "10",
                             Email = "email945@gmail.com",
                             FirstName = "FirstName945",
@@ -11611,11 +12559,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName945",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("754a900e-e033-4ec9-96d7-d23d119cad55"),
+                            Id = new Guid("20b42029-c652-4277-a96c-943940689d17"),
                             Age = "10",
                             Email = "email946@gmail.com",
                             FirstName = "FirstName946",
@@ -11623,11 +12572,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName946",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("c20fd499-4493-4b96-8cf9-e3e305fadbe7"),
+                            Id = new Guid("e3405735-b7bd-48ba-9887-1594591a5662"),
                             Age = "10",
                             Email = "email947@gmail.com",
                             FirstName = "FirstName947",
@@ -11635,11 +12585,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName947",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("951ad151-3ab0-4906-b7b9-1e783cb8932c"),
+                            Id = new Guid("82c53d5b-68b7-4437-8a40-2a853ac94c16"),
                             Age = "10",
                             Email = "email948@gmail.com",
                             FirstName = "FirstName948",
@@ -11647,11 +12598,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName948",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("2228d639-c983-431c-8901-334611829ee4"),
+                            Id = new Guid("c67f69c7-c214-47eb-95aa-2119b0e98fd6"),
                             Age = "10",
                             Email = "email949@gmail.com",
                             FirstName = "FirstName949",
@@ -11659,11 +12611,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName949",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("73cfd10d-a705-44ee-89e8-917d3d734cea"),
+                            Id = new Guid("facf7e4f-21b1-4aac-8b0a-6f4bed4bd4e4"),
                             Age = "10",
                             Email = "email950@gmail.com",
                             FirstName = "FirstName950",
@@ -11671,11 +12624,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName950",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("dfb00bac-2f64-4e90-808f-52662877dd63"),
+                            Id = new Guid("89370efd-ab53-440d-8da2-2e3e27223a17"),
                             Age = "10",
                             Email = "email951@gmail.com",
                             FirstName = "FirstName951",
@@ -11683,11 +12637,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName951",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("4df2daff-fdca-4419-bbad-47e24408abbd"),
+                            Id = new Guid("2356221f-2eea-4a5e-9008-ac998d97180b"),
                             Age = "10",
                             Email = "email952@gmail.com",
                             FirstName = "FirstName952",
@@ -11695,11 +12650,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName952",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("a7de6588-9aac-4791-afbc-34fee06a3da6"),
+                            Id = new Guid("1520c1b1-f1cb-4b11-a904-c7aceeb47343"),
                             Age = "10",
                             Email = "email953@gmail.com",
                             FirstName = "FirstName953",
@@ -11707,11 +12663,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName953",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("878433d2-a05c-432a-8c99-5e6b0325fa70"),
+                            Id = new Guid("139023ab-43af-465b-85da-ac3fa5e0449c"),
                             Age = "10",
                             Email = "email954@gmail.com",
                             FirstName = "FirstName954",
@@ -11719,11 +12676,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName954",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("4d36020b-7c8c-4620-bc05-239059230081"),
+                            Id = new Guid("7ba343d4-c56b-4311-b1b5-ee15faaf1917"),
                             Age = "10",
                             Email = "email955@gmail.com",
                             FirstName = "FirstName955",
@@ -11731,11 +12689,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName955",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("121f2ca2-aa25-431c-b619-b068bd852ffb"),
+                            Id = new Guid("2117ab48-b0c7-416f-a706-6e144a707ef1"),
                             Age = "10",
                             Email = "email956@gmail.com",
                             FirstName = "FirstName956",
@@ -11743,11 +12702,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName956",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("3d2dfd6a-f4ff-414b-b38c-43d68afbbfb2"),
+                            Id = new Guid("14abb281-1039-4b6c-b91c-d9bd0261b51a"),
                             Age = "10",
                             Email = "email957@gmail.com",
                             FirstName = "FirstName957",
@@ -11755,11 +12715,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName957",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("f1dd7800-481b-408c-bc3f-1fb9c044ad0f"),
+                            Id = new Guid("e3c2046a-7709-4bc3-8f14-cc0ae6d57875"),
                             Age = "10",
                             Email = "email958@gmail.com",
                             FirstName = "FirstName958",
@@ -11767,11 +12728,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName958",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("888bdd13-73a1-448e-9f18-e6fae1ca8c29"),
+                            Id = new Guid("0237ad2b-0e34-48d7-8a7b-69812c9241b8"),
                             Age = "10",
                             Email = "email959@gmail.com",
                             FirstName = "FirstName959",
@@ -11779,11 +12741,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName959",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("96800e5d-2f42-4f03-a3ec-479ce4e5d9a2"),
+                            Id = new Guid("6372ef39-4d12-4102-9539-c31c52982e44"),
                             Age = "10",
                             Email = "email960@gmail.com",
                             FirstName = "FirstName960",
@@ -11791,11 +12754,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName960",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("67a8d0d5-96cf-403e-b71a-2513e56b2404"),
+                            Id = new Guid("94818933-b321-45b1-a83b-6c07f17b24eb"),
                             Age = "10",
                             Email = "email961@gmail.com",
                             FirstName = "FirstName961",
@@ -11803,11 +12767,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName961",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("ea214aa4-6dcc-4f09-bb58-bfe49d46867d"),
+                            Id = new Guid("67af423b-8242-432a-9425-278eb7ba9773"),
                             Age = "10",
                             Email = "email962@gmail.com",
                             FirstName = "FirstName962",
@@ -11815,11 +12780,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName962",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("71a7989d-83dc-411d-90eb-9bb07b7d9fae"),
+                            Id = new Guid("07d13d83-11be-451a-a977-ae157b61a3f1"),
                             Age = "10",
                             Email = "email963@gmail.com",
                             FirstName = "FirstName963",
@@ -11827,11 +12793,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName963",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("5d938688-4e45-460a-a00b-a57ad8fba50a"),
+                            Id = new Guid("f51415cb-5fb0-49e9-9e8d-08536dfaa77a"),
                             Age = "10",
                             Email = "email964@gmail.com",
                             FirstName = "FirstName964",
@@ -11839,11 +12806,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName964",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("86a9508a-6795-47f4-a0b2-c3b07e8f31b1"),
+                            Id = new Guid("3969ae71-bf1b-4d36-9f7b-4e727f258590"),
                             Age = "10",
                             Email = "email965@gmail.com",
                             FirstName = "FirstName965",
@@ -11851,11 +12819,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName965",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("2009ac8e-ae1b-4c2a-a048-08f0aa5028dd"),
+                            Id = new Guid("7bd99bb9-aeda-4f30-bfc2-0d33168e87bb"),
                             Age = "10",
                             Email = "email966@gmail.com",
                             FirstName = "FirstName966",
@@ -11863,11 +12832,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName966",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("0f8d4ba4-476d-4765-981b-cd61e637b050"),
+                            Id = new Guid("56a7072b-40a0-4cbe-80ad-24563602e902"),
                             Age = "10",
                             Email = "email967@gmail.com",
                             FirstName = "FirstName967",
@@ -11875,11 +12845,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName967",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("c5087ff6-0bb5-4825-bb35-901bcff83c7d"),
+                            Id = new Guid("4b20a78b-6909-423a-b8f7-a459a2046698"),
                             Age = "10",
                             Email = "email968@gmail.com",
                             FirstName = "FirstName968",
@@ -11887,11 +12858,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName968",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("31b99034-9f54-4216-bc35-44bcaab4aa56"),
+                            Id = new Guid("643e66b1-8cd6-4c34-aebb-56f47db0b8b9"),
                             Age = "10",
                             Email = "email969@gmail.com",
                             FirstName = "FirstName969",
@@ -11899,11 +12871,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName969",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("96eb98e1-6e81-45b4-8ab2-aa881c7e5baa"),
+                            Id = new Guid("60e82467-9899-445e-837c-ee6783a7f99c"),
                             Age = "10",
                             Email = "email970@gmail.com",
                             FirstName = "FirstName970",
@@ -11911,11 +12884,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName970",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("b6d7a1e7-f1c2-4fb1-8399-2f75e11bbf42"),
+                            Id = new Guid("fd05028d-9433-4b78-97a8-28dba3f34bd1"),
                             Age = "10",
                             Email = "email971@gmail.com",
                             FirstName = "FirstName971",
@@ -11923,11 +12897,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName971",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("ae58b258-1f0b-439e-8d2a-ff25d40ead93"),
+                            Id = new Guid("f72ffd2b-1a67-4125-9bf4-0383f1c3239c"),
                             Age = "10",
                             Email = "email972@gmail.com",
                             FirstName = "FirstName972",
@@ -11935,11 +12910,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName972",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("11ea95a2-25bf-4a64-b3c2-45bb6a64d0b6"),
+                            Id = new Guid("99eb0f70-54e3-4c1b-ac3c-1d5c6d8a2846"),
                             Age = "10",
                             Email = "email973@gmail.com",
                             FirstName = "FirstName973",
@@ -11947,11 +12923,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName973",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("c93ab5c6-377c-4813-8cbe-71023362c81c"),
+                            Id = new Guid("723b2157-f873-42d9-aee8-4b138b83683d"),
                             Age = "10",
                             Email = "email974@gmail.com",
                             FirstName = "FirstName974",
@@ -11959,11 +12936,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName974",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("4cd468ce-ba2c-43db-a167-d00fcb038620"),
+                            Id = new Guid("c8e8b657-4ea3-40a1-9ac0-aae036d16f5a"),
                             Age = "10",
                             Email = "email975@gmail.com",
                             FirstName = "FirstName975",
@@ -11971,11 +12949,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName975",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("623824b3-ca26-42e6-ae7d-6852e20e7648"),
+                            Id = new Guid("5cfb0846-ce0e-410d-882a-8e1a90ac8f3c"),
                             Age = "10",
                             Email = "email976@gmail.com",
                             FirstName = "FirstName976",
@@ -11983,11 +12962,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName976",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("330b417d-35d9-4f63-a3e6-94679f5e6fb3"),
+                            Id = new Guid("547facf9-114d-42c9-a803-fe19734fa8be"),
                             Age = "10",
                             Email = "email977@gmail.com",
                             FirstName = "FirstName977",
@@ -11995,11 +12975,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName977",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("661be1d6-4e5d-4b87-ab2c-d9957baa1d79"),
+                            Id = new Guid("bdf73def-3285-4b67-998d-2e009c328a5e"),
                             Age = "10",
                             Email = "email978@gmail.com",
                             FirstName = "FirstName978",
@@ -12007,11 +12988,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName978",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("0adee895-e71c-4f99-8a88-7ae76a43a9ae"),
+                            Id = new Guid("21896a01-5824-4a27-972b-9994a542423d"),
                             Age = "10",
                             Email = "email979@gmail.com",
                             FirstName = "FirstName979",
@@ -12019,11 +13001,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName979",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("628be8d1-b9a6-40f0-b5c4-383aedca5175"),
+                            Id = new Guid("fa6717ba-7e1e-4681-b6c7-b9c0da74e710"),
                             Age = "10",
                             Email = "email980@gmail.com",
                             FirstName = "FirstName980",
@@ -12031,11 +13014,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName980",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("e1d0a61d-bba4-4783-80d0-3ba9bf871946"),
+                            Id = new Guid("43467580-602c-429a-b04c-dcaa6b06de50"),
                             Age = "10",
                             Email = "email981@gmail.com",
                             FirstName = "FirstName981",
@@ -12043,11 +13027,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName981",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("d7ef4f4d-8796-4830-ae08-2f24a8e9a80b"),
+                            Id = new Guid("b6a42561-4857-4193-b4d9-71c0df0b9c39"),
                             Age = "10",
                             Email = "email982@gmail.com",
                             FirstName = "FirstName982",
@@ -12055,11 +13040,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName982",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("59705b71-41b1-4f36-8ae9-6552ed64b078"),
+                            Id = new Guid("9ee3da09-6517-4a0b-bf38-2c9ae18f0909"),
                             Age = "10",
                             Email = "email983@gmail.com",
                             FirstName = "FirstName983",
@@ -12067,11 +13053,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName983",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("0dc9eda3-839e-476c-a8d2-1cb6bbc0a091"),
+                            Id = new Guid("38d03556-631a-4dcd-9477-cf747f8ce566"),
                             Age = "10",
                             Email = "email984@gmail.com",
                             FirstName = "FirstName984",
@@ -12079,11 +13066,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName984",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("32b28db1-8a7c-4421-9904-00e54f08ef48"),
+                            Id = new Guid("213b3ccc-4a2a-4e86-b39b-9e87451badd3"),
                             Age = "10",
                             Email = "email985@gmail.com",
                             FirstName = "FirstName985",
@@ -12091,11 +13079,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName985",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("9b50ff97-2c0e-4290-acb9-eb5edf1e8908"),
+                            Id = new Guid("7037a5ff-4d2f-45ee-9355-d94728275e88"),
                             Age = "10",
                             Email = "email986@gmail.com",
                             FirstName = "FirstName986",
@@ -12103,11 +13092,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName986",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("f0e2ea77-cad9-4abf-9df5-27b892571fd5"),
+                            Id = new Guid("580da72e-cfd7-414d-bb14-8f36da351b92"),
                             Age = "10",
                             Email = "email987@gmail.com",
                             FirstName = "FirstName987",
@@ -12115,11 +13105,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName987",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("00d08c7e-550b-4b5d-803c-ef261feeaf33"),
+                            Id = new Guid("06c94e63-8053-4d8c-b9f6-989a422e62bc"),
                             Age = "10",
                             Email = "email988@gmail.com",
                             FirstName = "FirstName988",
@@ -12127,11 +13118,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName988",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("0ba812ac-e476-48ff-83a3-a96cbe8ea8eb"),
+                            Id = new Guid("229dc60f-ef99-49c9-9a60-d63422ec45b9"),
                             Age = "10",
                             Email = "email989@gmail.com",
                             FirstName = "FirstName989",
@@ -12139,11 +13131,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName989",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("73a942ee-312f-41ee-875f-733673fe8137"),
+                            Id = new Guid("69ba5745-d44a-467a-9a89-35780ac822ed"),
                             Age = "10",
                             Email = "email990@gmail.com",
                             FirstName = "FirstName990",
@@ -12151,11 +13144,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName990",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("a073c21e-ea13-4f0a-af0c-3bda2faf7ee0"),
+                            Id = new Guid("7a2e2797-4a46-4300-b2bc-63c79f0f8821"),
                             Age = "10",
                             Email = "email991@gmail.com",
                             FirstName = "FirstName991",
@@ -12163,11 +13157,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName991",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("fd992331-21e4-40dd-a3d0-afa7ec787b5c"),
+                            Id = new Guid("c83740b4-c4fe-4ec3-b24a-4dfe16229638"),
                             Age = "10",
                             Email = "email992@gmail.com",
                             FirstName = "FirstName992",
@@ -12175,11 +13170,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName992",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("ce0c233e-1729-4ba1-ae33-a0fdc5580c99"),
+                            Id = new Guid("df725b30-4a3b-4335-ae4c-66c7897ef3d3"),
                             Age = "10",
                             Email = "email993@gmail.com",
                             FirstName = "FirstName993",
@@ -12187,11 +13183,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName993",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("66f6771e-3b77-482c-92dc-e1dccbde4b15"),
+                            Id = new Guid("8fe3dd53-8e98-420d-a039-171a1978a981"),
                             Age = "10",
                             Email = "email994@gmail.com",
                             FirstName = "FirstName994",
@@ -12199,11 +13196,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName994",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("3c96c066-101e-4842-b7e7-43ce5d37560f"),
+                            Id = new Guid("9bb42f01-e110-4fc4-ade7-88d0c8c95eb0"),
                             Age = "10",
                             Email = "email995@gmail.com",
                             FirstName = "FirstName995",
@@ -12211,11 +13209,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName995",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("3c17be4f-70cd-4455-889d-fa61622aa2f7"),
+                            Id = new Guid("d61eea6b-9eb3-4f3b-a771-b3a6fe4e9a2a"),
                             Age = "10",
                             Email = "email996@gmail.com",
                             FirstName = "FirstName996",
@@ -12223,11 +13222,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName996",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("c0928b45-8037-400a-ba76-2e2266818842"),
+                            Id = new Guid("2effc4b6-6fad-48e7-b40e-0635008bbcb7"),
                             Age = "10",
                             Email = "email997@gmail.com",
                             FirstName = "FirstName997",
@@ -12235,11 +13235,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName997",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("96cfd25d-bea2-45b7-ab30-25e568f9d117"),
+                            Id = new Guid("384821d6-68c4-4a91-aa3a-439087f82eb7"),
                             Age = "10",
                             Email = "email998@gmail.com",
                             FirstName = "FirstName998",
@@ -12247,11 +13248,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName998",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("b3932f39-b18c-4278-96ee-f414f45b8693"),
+                            Id = new Guid("b2634a9c-352c-4576-96c6-b87b2298b618"),
                             Age = "10",
                             Email = "email999@gmail.com",
                             FirstName = "FirstName999",
@@ -12259,11 +13261,12 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName999",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         },
                         new
                         {
-                            Id = new Guid("396eeb95-9343-4470-a664-27d3291e1d3d"),
+                            Id = new Guid("6d1fb6ec-10cb-4d3a-a332-df126c353ca8"),
                             Age = "10",
                             Email = "email1000@gmail.com",
                             FirstName = "FirstName1000",
@@ -12271,7 +13274,8 @@ namespace piedteam_net1_2_hocmienphi.repository.Migrations
                             LastName = "LastName1000",
                             Password = "123123",
                             Phone = "123123",
-                            Role = "Student"
+                            Role = "Student",
+                            SendDate = new DateOnly(1, 1, 1)
                         });
                 });
 
